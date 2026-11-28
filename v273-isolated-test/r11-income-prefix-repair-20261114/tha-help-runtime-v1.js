@@ -104,9 +104,8 @@
     ['THA-HLP-0039', '#report .actions > button[onclick="printReport()"]'],
     ['THA-HLP-0063', '#factoryResetPage .factory-reset-button[onclick="openFactoryReset()"]'],
     ['THA-HLP-0074', '.pr-sidebar > button[data-pr-nav="workspace"]'],
-    ['THA-HLP-0075', '#prPage-workspace .pr-list > button[onclick="prPage(\\'project-hub\\')"]'],
-    ['THA-HLP-0076', '#prPage-workspace .pr-list > button[onclick="prOpenCompanyHubFromWorkspace()"]'],
-    ['THA-HLP-0077', '#prPage-workspace .pr-list > button[onclick="prPage(\\'control\\')"]'],
+    ['THA-HLP-0078', '#prPage-workspace .pr-list > button.pr-project-card:nth-child(1)'],
+    ['THA-HLP-0080', '#prPage-workspace .pr-list > button.pr-project-card:nth-child(3)'],
     ['THA-HLP-0076', '.pr-sidebar > button[data-pr-nav="company-hub"]'],
     ['THA-HLP-0078', '.pr-sidebar > button[data-pr-nav="project-hub"]'],
     ['THA-HLP-0080', '.pr-sidebar > button[data-pr-nav="control"]'],
@@ -209,6 +208,8 @@
       '.tha-help-control-wrap{display:inline-flex;align-items:center;gap:5px;max-width:100%;vertical-align:middle}' +
       '.tha-help-control-wrap[hidden]{display:none!important}' +
       '.accountancy-nav .tha-help-control-wrap{width:100%}' +
+      '.pr-list > .tha-help-control-wrap{display:flex;width:100%;min-width:0}' +
+      '.pr-list > .tha-help-control-wrap > .pr-project-card{width:100%}' +
       '.tha-help-control-wrap > [data-help-id]{flex:1 1 auto;min-width:0}' +
       '.tha-help-trigger{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 28px!important;width:28px!important;height:28px!important;min-width:28px!important;min-height:28px!important;padding:0!important;border:1px solid #cbd4df!important;border-radius:50%!important;background:#edf1f6!important;color:#142b4a!important;font-size:16px!important;font-weight:800!important;line-height:1!important;box-shadow:none!important}' +
       '.tha-help-trigger:focus{outline:3px solid #8db9f5;outline-offset:1px}' +
