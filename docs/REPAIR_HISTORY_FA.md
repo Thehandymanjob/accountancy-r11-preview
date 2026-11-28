@@ -1293,3 +1293,12 @@
 - **فایل‌های تغییرکرده:** `v273-isolated-test/r11-income-prefix-repair-20261114/index.html`، `v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js`، `VERSION-AUTHORITY.json`، `docs/REPAIR_INDEX_FA.md` و `docs/REPAIR_HISTORY_FA.md`.
 - **Build ID هدف:** `THA-273-R11-PREVIEW-20261128-R87`؛ **Runtime:** R71؛ **Canonical URL هدف:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R87`.
 - **وضعیت:** static source review pending؛ Version Authority Gate pending؛ Preview Pages deployment pending؛ iPhone Safari not tested؛ Production promotion not authorized.
+
+
+#### نتیجه بازبینی و ادغام R87 — 2026-11-28
+- PR #128 با موفقیت در Preview main ادغام شد؛ merge commit: `6f7ebfa8ab80fb2322b492264d3541373e2a6e97`؛ سر شاخه development پس از ادغام با main همگام شد.
+- Version Authority Gate روی سر PR #128 در اجرای [46175941570](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46175941570) موفق شد. مرحله اعتبارسنجی repository، baseline، Build ID، canonical URL و تمام ۲۴ فایل پین‌شده PASS شد.
+- بررسی ایستا: هر ۲۸ بلوک JavaScript داخل index و فایل Help Runtime R71 با V8 syntax compilation بدون خطا عبور کردند؛ SHA فایل‌های index و runtime با Version Authority تطبیق دارند.
+- Build ID: `THA-273-R11-PREVIEW-20261128-R87`؛ Runtime: `R71`؛ PR: [#128](https://github.com/Thehandymanjob/accountancy-r11-preview/pull/128).
+- وضعیت GitHub Pages deployment برای merge commit هنوز مستقلاً تأیید نشده است؛ iPhone Safari نیز هنوز آزمایش نشده است. این دو مورد pending باقی می‌مانند.
+- Production R12، پایگاه‌های مالی و داده‌های IndexedDB، Backup و Restore بدون تغییر باقی ماندند.
