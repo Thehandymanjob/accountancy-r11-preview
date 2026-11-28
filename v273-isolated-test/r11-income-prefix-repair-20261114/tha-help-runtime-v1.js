@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  if (window.THAHelpRuntime && window.THAHelpRuntime.version === 'R69') return;
+  if (window.THAHelpRuntime && window.THAHelpRuntime.version === 'R70') return;
   const payload = window.THAHelpContentV1;
   if (!payload || !payload.entries) {
     console.error('[THA Help] Content bundle is missing; contextual help was not started.');
@@ -104,6 +104,9 @@
     ['THA-HLP-0039', '#report .actions > button[onclick="printReport()"]'],
     ['THA-HLP-0063', '#factoryResetPage .factory-reset-button[onclick="openFactoryReset()"]'],
     ['THA-HLP-0074', '.pr-sidebar > button[data-pr-nav="workspace"]'],
+    ['THA-HLP-0075', '#prPage-workspace .pr-list > button[onclick="prPage(\\'project-hub\\')"]'],
+    ['THA-HLP-0076', '#prPage-workspace .pr-list > button[onclick="prOpenCompanyHubFromWorkspace()"]'],
+    ['THA-HLP-0077', '#prPage-workspace .pr-list > button[onclick="prPage(\\'control\\')"]'],
     ['THA-HLP-0076', '.pr-sidebar > button[data-pr-nav="company-hub"]'],
     ['THA-HLP-0078', '.pr-sidebar > button[data-pr-nav="project-hub"]'],
     ['THA-HLP-0080', '.pr-sidebar > button[data-pr-nav="control"]'],
@@ -398,7 +401,7 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialise,{once:true});
   else initialise();
   window.THAHelpRuntime=Object.freeze({
-    version:'R70',open:openHelp,openFullGuide,attach:activateRoots,setEnabled:setHelpIconsEnabled,isEnabled:helpIconsEnabled,
+    version:'R71',open:openHelp,openFullGuide,attach:activateRoots,setEnabled:setHelpIconsEnabled,isEnabled:helpIconsEnabled,
     getLastHelpId:()=>lastHelpId,getPublishableCount:()=>Object.keys(payload.entries).length
   });
 })();
