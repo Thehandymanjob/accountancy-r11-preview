@@ -1280,3 +1280,16 @@
 - V8 syntax compilation برای فایل Runtime PASS؛ Version Authority تمام ۲۴ فایل پین‌شده را تأیید کرد.
 - iPhone Safari: not tested؛ قفل‌نشدن کل برنامه و رفتار checkbox هنوز باید توسط کاربر روی دستگاه واقعی تأیید شود.
 - Production R12، IndexedDB و اطلاعات مالی بدون تغییر باقی ماندند.
+
+
+#### بازنگری R87 — پوشش Business Workspace و پیش‌فرض زبان انگلیسی — 2026-11-28
+- **نوع تغییر:** ادامه پرونده HELP-GUIDE-001؛ شناسه تعمیر جدید ایجاد نشد.
+- **علائم کاربر:** پس از اصلاح Settings، در Business Workspace فقط یک کارت از سه کارت اصلی علامت راهنما داشت؛ همچنین User Guide در شروع برنامه به‌جای English با Persian باز می‌شد.
+- **علت ریشه‌ای اول:** جدول STATIC_BINDINGS در Help Runtime فقط دکمه‌های منوی کناری Projects، Company Contracts & Jobs و Control Panel را هدف می‌گرفت و برای سه کارت واقعی داخل صفحه اصلی Business Workspace selector مستقل نداشت.
+- **اصلاح اول:** سه binding دقیق برای کارت‌های Projects، Company Contracts & Jobs و Control Panel به ترتیب با شناسه‌های تکمیل‌شده THA-HLP-0075، THA-HLP-0076 و THA-HLP-0077 اضافه شد. Runtime از R70 به R71 ارتقا یافت. wrapper راهنما همان handler اصلی کارت را حفظ می‌کند.
+- **علت ریشه‌ای دوم:** fallback پایگاه داده English بود، اما startup هر مقدار ذخیره‌شده در support.preferences را بر fallback اولویت می‌داد؛ بنابراین مقدار قدیمی fa همچنان Persian را انتخاب می‌کرد. metadata نسخه ترجیح زبان در ذخیره‌سازی 264 بود.
+- **اصلاح دوم:** فقط اگر مقدار ذخیره‌شده قبلی fa و preferenceMeta قدیمی‌تر از 265 باشد، در شروع R87 ترجیح زبان User Guide یک‌بار به en مهاجرت می‌کند. انتخاب زبان دستی از این پس با metadata 265 ذخیره می‌شود و در بارگذاری‌های بعدی حفظ خواهد شد. این تغییر فقط دامنه support.preferences و support.preferenceMeta را هدف می‌گیرد.
+- **ایمنی داده:** هیچ داده مالی، مشتری، فاکتور، پروژه، قرارداد، IndexedDB حسابداری، Backup یا Restore تغییر داده یا اجرا نشده است. هیچ LocalStorage migration اضافه نشده است. Production دست‌نخورده می‌ماند.
+- **فایل‌های تغییرکرده:** `v273-isolated-test/r11-income-prefix-repair-20261114/index.html`، `v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js`، `VERSION-AUTHORITY.json`، `docs/REPAIR_INDEX_FA.md` و `docs/REPAIR_HISTORY_FA.md`.
+- **Build ID هدف:** `THA-273-R11-PREVIEW-20261128-R87`؛ **Runtime:** R71؛ **Canonical URL هدف:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R87`.
+- **وضعیت:** static source review pending؛ Version Authority Gate pending؛ Preview Pages deployment pending؛ iPhone Safari not tested؛ Production promotion not authorized.
