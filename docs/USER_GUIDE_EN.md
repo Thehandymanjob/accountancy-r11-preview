@@ -1,193 +1,217 @@
-# The Handyman Accountancy — User Guide (English Master)
+# The Handyman Accountancy — User Guide
 
-**Status:** English authoring draft — not yet approved for in-app publication  
-**Audience:** Business owners and operators using The Handyman Accountancy  
-**Application interface:** English, left-to-right (LTR). Changing the guide language changes this guide only.  
-**Scope:** The 12 user-facing chapters below are the intended help content. The Help ID Registry and button inventory are editorial/source references; they are not the user-facing guide.
+**App language:** The app menus, buttons and forms are English and left-to-right (LTR). Changing the guide language changes this guide only.
 
-> **Important:** The guide describes the current application workflows. It does not perform accounting, submit tax returns, send support requests, or replace professional tax or legal advice. Labels may vary slightly by screen or build. If a control is not visible in your installed version, do not assume it is available.
+**Important:** The app helps you record and review business information. It does not submit tax returns to HMRC, make tax payments or send support requests. Get professional advice for tax or legal decisions. Button names may vary slightly by build. If a control is not visible in your version, do not assume it is available.
 
 ---
 
 ## 1. Getting Started and Main Menu
 
-### What this area is for
-The application separates general bookkeeping, job-level project tracking, and company contract/job administration. Choose the area that matches the record you are creating. Do not enter the same transaction in multiple areas unless the workflow explicitly links the records.
+Choose the correct area for the work you are doing:
 
-### Open the correct workspace
-1. Open the application and enter the main menu.
-2. Select **Accountancy** for general business income, expenses, customers, invoices and financial reports.
-3. Select **Projects** when you need to track the agreed value, costs, payments and profit of a particular job.
-4. Select **Company Contracts & Jobs** for work organised under a company and its jobs/work packages.
-5. Open **Settings** for business profile, backups, guide language, software update and diagnostics.
+1. **Accountancy** — general business income, expenses, customers, invoices and reports.
+2. **Projects** — the agreed value, costs, payments and profit for a specific job.
+3. **Company Contracts & Jobs** — company contracts, jobs and work packages.
+4. **Settings** — business details, backups, guide language, software updates and diagnostics.
 
-### Navigation controls
-- **Back** returns to the parent page shown by the application. Use it instead of repeatedly using the browser Back control.
-- **Main Menu** returns to the application launcher when that control is shown.
-- A section button opens that workspace; it does not itself create or save a record.
+**Back** returns to the previous page in the app. **Main Menu** opens the main menu. Opening a section does not create or save a record.
 
-### Before entering information
-- Confirm that you are in the correct workspace.
-- Check the customer, project or company/job to which the information belongs.
+Before entering information:
+
+- Check that you are in the correct area.
+- Check the customer, project, company or job linked to the information.
 - Use the correct date and reporting period.
-- Wait for a visible save confirmation before leaving a form.
+- Wait for the save confirmation before leaving a form.
 
-**Common mistake:** Recording a project cost only in general Accountancy, or recording it in both places without understanding the intended relationship. Project-level and general accounting figures are separate workspaces; follow the workflow for the record you are creating.
+**Avoid duplicate records.** Projects, Accountancy and Company Contracts & Jobs are separate areas. Do not enter the same transaction in more than one area unless you deliberately need separate records and understand how they are handled.
 
 ---
 
 ## 2. Accountancy — Dashboard and Entries
 
-### Dashboard
-The Dashboard summarises general accounting records for the selected date range. It displays Total income, Cash income, Bank transfer income, Total expenses, Calculated balance and Number of entries. Calculated balance is recorded income minus recorded expenses; it is not necessarily taxable profit or a final benefit figure.
+### Check the Dashboard
 
 1. Open **Accountancy → Dashboard**.
 2. Set **From date** and **To date**.
-3. Select **Refresh** to update the figures.
-4. **Set period (13th–12th)** applies the application's 13th-to-12th reporting period.
-5. If figures look unexpected, inspect underlying records and confirm dates, types and filters.
+3. Select **Refresh**.
+4. Use **Set period (13th–12th)** to apply the app's period from the 13th of one month to the 12th of the next.
+5. If a figure looks wrong, check the records, dates, types and filters behind it.
 
-### Add an income or expense entry
+The Dashboard shows Total income, Cash income, Bank transfer income, Total expenses, Calculated balance and Number of entries. Calculated balance is recorded income minus recorded expenses. It is not necessarily taxable profit or your final take-home amount.
+
+### Add income or an expense
+
 1. Open **Add Entry**.
-2. Choose the correct transaction type: **Income** or **Expense**.
+2. Select **Income** or **Expense**.
 3. Enter the transaction date.
-4. Select the most accurate available category.
-5. Enter the amount using the correct numeric value.
-6. Add a clear description and any reference needed to identify the transaction later.
-7. Complete any additional fields displayed for the selected type/category.
-8. Review the type, date, category and amount.
-9. Select **Save** and wait for the confirmation.
+4. Select the correct category when one is required.
+5. Enter the amount.
+6. Add a clear description and a reference if needed.
+7. Complete any extra fields shown for the selected type or category.
+8. Select the payment method: **Cash**, **Bank transfer**, **Card** or **Other**.
+9. Check the details and select **Save**.
+10. Wait for the save confirmation.
 
 ### Form controls
-- **Payment method** is required and offers **Cash**, **Bank transfer**, **Card** or **Other**.
-- **Save Entry** stores the entered record. Wait for the saved-and-verified confirmation before leaving the form.
-- **Clear Form** clears the current form inputs; it is not a way to delete previously saved records.
-- An optional **Take a Photo** control may be available for receipt evidence. Receipt photos are included in backups for their data area and are not printed in reports.
-- Category selectors open the available category choices. Expense entries require a category; income entries do not show the expense-category picker. Select the intended category and check that it appears on the form before saving.
-- When the Contractor / subcontractor expense category is selected, the contractor/subcontractor name field appears and is required.
-- Conditional fields appear only for relevant transaction types or categories. Complete them when they are shown and applicable.
 
-### Correcting an entry
-Open the saved record through the records area and use the available edit workflow. Recheck the saved result afterwards. Do not create a second entry merely to correct the first one unless the application’s correction workflow specifically requires it.
+- **Save Entry** saves the record. Wait for the saved confirmation before leaving.
+- **Clear Form** clears the current form only. It does not delete saved records.
+- **Take a Photo** may be available to add receipt evidence. Receipt photos are included in backups for their data area but are not printed in reports.
+- Expense entries require a category. Income entries do not show the expense-category picker. Check that the selected category appears on the form before saving.
+- If you select **Contractor / subcontractor** as the expense category, you must enter the contractor/subcontractor name.
+- Complete conditional fields when they appear and apply to your entry.
 
-**Additional record controls**
+### Correct an entry
 
-- In **Records**, use **Search records** to search category, notes or amount, and **Filter by type** to show all records, income, expenses or invoices.
-- Deleting an ordinary entry moves it to **Deleted Records**; the record number remains reserved. Invoice-linked income must be managed from **Invoices**, not edited or deleted as a normal entry.
-- The Records page also displays **Third-Party Money** separately. These amounts belong to another person and are excluded from normal income and expense totals.
+Open the saved record through **Records** and use the available edit process. Check the result afterwards. Do not create a second entry just to correct the first one unless the app's correction process requires it.
 
-**Important:** An invoice marked unpaid is not money received. Do not record unpaid invoice value as received income. Invoice status and actual receipt of money are distinct.
+### Find and manage records
+
+- Use **Search records** to search by category, notes or amount.
+- Use **Filter by type** to show All records, Income, Expense or Invoices.
+- Deleting an ordinary entry moves it to **Deleted Records**. Its record number stays reserved and is not reused.
+- Manage invoice-linked income from **Invoices**. Do not edit or delete it as an ordinary entry.
+- **Third-Party Money** is money that belongs to another person. It is shown separately and is not included in normal income or expense totals.
+
+**Important:** An invoice marked **Unpaid** is not money received. Do not record its value as received income.
 
 ---
 
 ## 3. Expenses and Categories
 
 ### Record an expense
-1. Open the expense-entry workflow.
-2. Confirm that the transaction type is **Expense**.
-3. Enter the date the expense occurred or was paid, following your bookkeeping method consistently.
-4. Choose the closest matching expense category.
-5. Enter the amount and supplier/payee details where requested.
-6. Add a description that explains what was purchased and, where relevant, which job it belongs to.
-7. Complete any conditional details displayed, such as contractor/subcontractor information.
-8. Attach or add receipt information if the screen provides that option.
-9. Check the details and select **Save**.
 
-### Choose categories carefully
-Use the category that best describes the nature of the cost. The expense-category picker groups choices under **Materials**, **Car Expenses**, **Tools** and **Others**. Built-in examples include supplier-specific materials, vehicle road tax/insurance/fuel/repairs, tools and workwear, tool hire, advertising, accountancy, pension, National Insurance, public liability insurance, training and contractor/subcontractor. Keep similar purchases consistently classified so reports are meaningful.
+1. Open the expense-entry form.
+2. Confirm that the type is **Expense**.
+3. Enter the date the expense occurred or was paid. Use the same method consistently.
+4. Choose the category that best describes the cost.
+5. Enter the amount and supplier/payee details when requested.
+6. Describe what you bought and, where useful, which job it belongs to.
+7. Complete any contractor/subcontractor fields shown.
+8. Add receipt details or a photo if the form offers that option.
+9. Check the information and select **Save**.
 
-If the category picker contains an **Add New One** option:
-1. Open the expense category picker and choose the correct group.
-2. Select **Add New One** (or the add-item action shown for that list).
-3. Enter a clear store or expense name.
-4. Select **Add to list**.
-5. Confirm the item appears in that group.
+### Choose the right category
 
-### Contractor-related expenses
-When the selected expense category or workflow displays contractor fields, enter the correct contractor/subcontractor details. Do not enter a supplier as a contractor merely because they issued an invoice; use the field according to its label and purpose.
+The expense picker groups categories under **Materials**, **Car Expenses**, **Tools** and **Others**. Examples include materials from suppliers, vehicle road tax, insurance, fuel and repairs, tools, workwear, tool hire, advertising, accountancy, pension, National Insurance, public liability insurance, training and contractor/subcontractor costs.
 
-### Receipt and evidence
-Keep the original receipt or invoice outside the application as well where required. An image attached to an entry is supporting evidence, not proof that the amount or category is correct.
+Use the same category for similar purchases. This makes reports easier to understand.
 
-**Before saving:** Check the date, amount, category, supplier and job description. A wrong category or date can affect period reports.
+### Add a new store or category
+
+If **Add New One** is available:
+
+1. Open the expense category picker.
+2. Choose the correct group.
+3. Select **Add New One**.
+4. Enter a clear store or expense name.
+5. Select **Add to list**.
+6. Check that the new item appears in the correct group.
+
+### Contractor expenses and receipts
+
+When the form asks for contractor/subcontractor details, enter the correct person's details. Do not enter a supplier as a contractor just because they issued an invoice.
+
+Keep the original receipt or invoice outside the app where required. A photo is supporting evidence; it does not prove that the amount or category is correct.
+
+**Before saving:** Check the date, amount, category, supplier and job description. A wrong date or category can affect reports.
 
 ---
 
 ## 4. Records, Customers and Invoices
 
-### Review saved records
+### Review records
+
 1. Open **Records**.
-2. Use **Search records** to search by category, notes or amount.
+2. Search by category, notes or amount using **Search records**.
 3. Use **Filter by type** to show All records, Income, Expense or Invoices.
-4. Review the record number, date, type, category, amount and reference/notes.
-5. Lists are paginated when they contain more than 10 records; use the page controls to move through results.
+4. Check the record number, date, type, category, amount and reference/notes.
+5. If there are more than 10 records, use the page controls to move through the list.
 
-### Save customer details
+### Add a customer
+
 1. Open **Customers**.
-2. Choose the new-customer workflow.
+2. Choose the option to add a new customer.
 3. Enter the customer's name and the contact/address details requested.
-4. Check spelling and contact information.
+4. Check the spelling and contact information.
 5. Select **Save Customer**.
-6. Confirm that the customer appears in the customer list.
+6. Confirm that the customer appears in the list.
 
-Use an existing customer record where appropriate rather than creating duplicates with slightly different spellings.
+Use an existing customer record when appropriate. Avoid creating duplicates with slightly different spellings.
 
 ### Create an invoice
-1. Open **Invoices** and choose the new-invoice workflow.
-2. Select the correct customer.
-3. Confirm the recipient and billing details.
+
+1. Open **Invoices** and select the new-invoice option.
+2. Choose the correct customer.
+3. Check the recipient and billing details.
 4. Add each work description as a separate line where appropriate.
-5. Enter quantities, rates/prices and any other requested line details.
-6. Review line totals, invoice total, dates and payment information.
+5. Enter the quantity, rate/price and other requested details.
+6. Check the line totals, invoice total, dates and payment information.
 7. Check the invoice number and recipient.
-8. Choose the available save or issue action.
+8. Select the available save or issue action.
 
-### Save, issue and payment are different
-- **Save Invoice** stores the invoice using the selected status. **Save & Print / PDF** saves it and opens the print/PDF workflow; inspect the preview before printing or sharing.
-- Saving a draft stores an invoice in the application; it does not mean the invoice has been issued or paid.
-- Issuing an invoice makes it an issued document. It does not mean the customer has paid.
-- Marking an invoice as paid must reflect an actual payment. Confirm the payment date and method when requested.
-- An unpaid invoice is not received income. Do not count it as cash received simply because an invoice exists.
+### Understand invoice status
 
-The invoice list provides **New Invoice**, **Search invoices** (invoice number or customer) and a filter for All invoices, Issued, Draft, Paid or Unpaid. The list shows invoice number, date, customer, total, invoice status and payment status.
+- **Save Invoice** saves the invoice with the selected status.
+- **Save & Print / PDF** saves the invoice and opens the print/PDF process. Check the preview before printing or sharing.
+- **Draft** means the invoice is saved as a draft. It has not been issued or paid.
+- **Issued** means the invoice has been issued. It does not mean the customer has paid.
+- **Paid** must only be selected after the payment has actually been received. Enter the payment date and method when requested.
+- **Unpaid** means payment has not been recorded as received. Do not count it as cash received.
 
-The current invoice editor supports up to **four separately priced work items**. Enter a description and price for each item; at least one priced item is required. The invoice also has VAT choices (**Not charged**, **20%**, **5%** or **0%**) and an invoice status of **Draft** or **Issued**. Payment fields appear for an issued invoice. The payment choices are **Paid** or **Unpaid**; when marking paid, enter the payment date and method where requested.
+The invoice list includes **New Invoice**, **Search invoices** (by invoice number or customer) and filters for All invoices, Issued, Draft, Paid and Unpaid. It shows the invoice number, date, customer, total, invoice status and payment status.
 
-When an issued invoice is marked paid, the application records the paid invoice as income in Accountancy. Check the linked income record before entering any separate receipt, otherwise you may duplicate the income.
+The current invoice editor allows up to **four separately priced work items**. Enter a description and price for each item. At least one priced item is required. VAT choices are **Not charged**, **20%**, **5%** and **0%**. Invoice status can be **Draft** or **Issued**. Payment fields appear for an issued invoice; choose **Paid** or **Unpaid**. When marking an invoice Paid, enter the payment date and method when requested.
 
-### Print or PDF
-Use the invoice's available preview/print/PDF workflow. Before sharing:
-- Confirm customer and work details.
-- Confirm invoice number, date and total.
-- Check that the document is the intended draft or final version.
-- Review the generated preview before printing or sharing.
+When an issued invoice is marked Paid, the app records it as income in Accountancy. Check the linked income record before adding a separate receipt. Otherwise, you may count the same income twice.
+
+### Print or save a PDF
+
+Before printing or sharing, check the customer, work details, invoice number, date and total. Confirm that you are using the intended draft or final version. Review the full preview.
 
 ---
 
 ## 5. Reports, Tax and Reminders
 
 ### Prepare a report
+
 1. Open **Accountancy → Reports & Tax → Prepare a report**.
-2. Choose a **Report type / period**: current cumulative MTD quarterly update, MTD periods 1–4, annual tax-year summary (6 April–5 April), accounting-year summary (1 April–31 March), or custom report.
+2. Choose a **Report type / period**:
+   - Current cumulative MTD quarterly update.
+   - MTD periods 1–4.
+   - Annual tax-year summary: 6 April–5 April.
+   - Accounting-year summary: 1 April–31 March.
+   - Custom report.
 3. For a custom report, enter **From date** and **To date**.
-4. Choose optional report details: receipt image, invoice/expense date and company/shop name.
-5. Select **Print Preview** and inspect the report before printing or saving.
-6. Use **Saved reports archive** to reopen snapshots; filter by report type and search by period/date.
+4. Choose optional details such as receipt image, invoice/expense date and company/shop name.
+5. Select **Print Preview** and check the report before printing or saving.
+6. Use **Saved reports archive** to reopen saved snapshots. Filter by report type and search by period/date.
 
-A report is only as accurate as the records and filters used to prepare it. Confirm that the period and included record types are correct before relying on the result.
+A report is only as accurate as the records, dates and filters used to prepare it. Check these before relying on the result.
 
-The report area also includes a **Notifications inbox** (Unread, All or Read), **Tax calendar** and **Accountant email** settings. The calendar offers calendar quarters (1 April–31 March accounting year) or standard HMRC periods ending 5 July, 5 October, 5 January and 5 April. Confirm the correct mode for your setup. The report workflow offers **Confirm records complete** and **Check reminders now**; after confirmation, the app says it will remind you to review after 10 days. Reminders are checked when the app is opened; push notifications while it is closed are not guaranteed. The accountant-email screen currently states that email sending is not connected: saving recipient details does not send an email.
+### Notifications, calendar and reminders
 
-### Tax information and calendar
-Use the tax-related screens and reminders to organise information and keep track of dates. They are planning and record-keeping tools.
+The report area also includes a **Notifications inbox** (Unread, All or Read), **Tax calendar** and **Accountant email** settings.
 
-- The application does **not** automatically submit a Self Assessment return to HMRC.
-- A tax calendar entry does **not** file a return or make a payment.
-- A reminder does **not** guarantee that HMRC has received anything.
-- Check official HMRC records and deadlines independently and obtain professional advice where needed.
+The Tax calendar offers calendar quarters (1 April–31 March accounting year) or standard HMRC periods ending on 5 July, 5 October, 5 January and 5 April. Choose the mode that matches your setup.
 
-### Print Preview
-Open the report preview and inspect all pages before printing or saving. Check that tables, totals and date ranges are visible. If the preview appears incomplete, do not treat it as a complete report; return to the report and verify the selected period and records.
+The report workflow includes **Confirm records complete** and **Check reminders now**. After confirmation, the app says it will remind you to review after 10 days. Reminders are checked when you open the app. Push notifications while the app is closed are not guaranteed.
+
+The **Accountant email** screen currently says email sending is not connected. Saving recipient details does not send an email.
+
+### Tax information
+
+Use the tax screens and reminders to organise information and track dates. They are planning and record-keeping tools only.
+
+- The app does **not** automatically submit a Self Assessment return to HMRC.
+- A Tax calendar entry does **not** file a return or make a payment.
+- A reminder does **not** prove that HMRC has received anything.
+- Check official HMRC records and deadlines separately. Get professional advice when needed.
+
+### Check the report preview
+
+Open the preview and inspect every page before printing or saving. Check that tables, totals and date ranges are visible. If the preview looks incomplete, do not treat it as a complete report. Return to the report and check the selected period and records.
 
 ---
 
@@ -195,256 +219,305 @@ Open the report preview and inspect all pages before printing or saving. Check t
 
 ### Create a backup
 
-**On iPhone:** when the backup file is ready, use the share/download panel to save the JSON file to **Files** and select a folder you can locate later. Reopen Files to confirm that the downloaded backup is present before relying on it.
-
 1. Open **Settings → Backup & Restore**.
-2. Select **Backup** to create one complete database backup.
+2. Select **Backup**.
 3. Wait for the completion message and download to finish.
-4. Confirm that the JSON backup file exists and can be retained.
-5. Store a copy somewhere separate from the device.
+4. Save the JSON backup file.
+5. On iPhone, use the share/download panel and save the file to **Files** in a folder you can find later.
+6. Open Files and confirm that the backup file is there.
+7. Keep another copy somewhere separate and safe.
 
-The current Backup & Restore page describes a complete backup covering all 17 database domains, including accounting, invoices, projects, company contracts, settings, photos and logo. Project and Accountancy records remain separate inside the backup; they are not merged into one set of financial records.
+The current Backup & Restore page describes a complete backup covering all **17 database domains**, including Accountancy, invoices, projects, company contracts, settings, photos and logo. Project and Accountancy records stay separate inside the backup; they are not merged.
 
-Create backups before significant maintenance or data changes. Keep more than one dated backup where practical and do not overwrite your only known-good copy.
+Create a backup before important maintenance or data changes. Keep dated copies where practical. Do not overwrite your only known-good backup.
 
 ### Restore data — read carefully
-Restore is a replacement operation, not a routine refresh.
 
-1. Locate the intended complete JSON backup file.
-2. Verify that it belongs to the correct business and application data set.
-3. Read the confirmation screen: **Restore replaces the entire current database** with the selected backup.
-4. Proceed only when full replacement is intentional and you have first created and safely stored a current backup.
-5. Wait for the restore process and its confirmation to finish.
-6. Review the restored records and totals in the relevant modules.
+**Restore replaces the entire current database with the selected backup.** It is not a normal refresh.
 
-**Do not restore just because a screen looks empty or a total appears wrong.** First check the selected module, filters, date range and diagnostics. Restoring the wrong backup can replace valid current records.
+1. Find the complete JSON backup you intend to use.
+2. Check that it belongs to the correct business and app data.
+3. Read the confirmation screen carefully.
+4. First create and safely store a backup of the current data.
+5. Continue only if you intend to replace the whole database.
+6. Wait for Restore and its confirmation to finish.
+7. Check the restored records and totals in the relevant areas.
+
+**Do not Restore just because a page looks empty or a total looks wrong.** First check the selected module, filters, date range and diagnostics. The wrong backup can replace valid current records.
 
 ---
 
 ## 7. Monitor and Diagnostics
 
-### Purpose
-**Monitor & Diagnostics** helps inspect application version information, activity information and available storage/integrity checks. Use it to investigate a problem; it is not an accounting-entry screen.
+Use **Monitor & Diagnostics** to check the app version, activity and available storage/integrity checks. This is not a screen for entering accounting records.
 
 ### Basic checks
 
-The version panel has **Show version details**. The **Activity archive** is initially collapsed; select **Show activity archive** to reveal it. Search by event, record ID, action or error; filter by event type (**All events**, **Activity**, **Errors**, **Data integrity**, **Storage**) and period (**All dates**, **Today**, **Last 7 days**, **Last 30 days**).
-
 1. Open **Settings → Monitor & Diagnostics**.
-2. Review the displayed version/build details.
-3. Check the activity information and any error messages.
-4. Run the local self-check when troubleshooting.
-5. Read the result and note any reported failure.
-6. Export an activity log only when it is useful for diagnosis.
+2. Review the version and build details.
+3. The Activity archive starts collapsed. Select **Show activity archive** to open it.
+4. Search by event, record ID, action or error.
+5. Filter by event type: **All events**, **Activity**, **Errors**, **Data integrity** or **Storage**.
+6. Filter by period: **All dates**, **Today**, **Last 7 days** or **Last 30 days**.
+7. Run **Run Local Self-check** when investigating a problem.
+8. Read the result and note any failure.
 
-### Exporting diagnostic information
+### Diagnostic tools
 
-The available actions include **Download Diagnostic Report (JSON)**, **Run Full Storage Audit (Read-only)**, **Export Activity Log (CSV)** and **Run Local Self-check**. The activity archive is device-local and is not automatically sent to a server.
+Available actions include:
 
-An exported log or diagnostic report may contain business or operational information. Store it securely and share it only with a person who needs it to investigate the issue.
+- **Download Diagnostic Report (JSON)**
+- **Run Full Storage Audit (Read-only)**
+- **Export Activity Log (CSV)**
+- **Run Local Self-check**
+- **Test IndexedDB Storage**
+- **Compare Accounting Storage (Read-only)**
 
-The **Test IndexedDB Storage** control runs a temporary write, read, key-list and delete test against the new storage layer; the application states that this does not migrate, overwrite or delete existing application data. **Compare Accounting Storage (Read-only)** is a comparison action, while **Run Full Storage Audit (Read-only)** is labelled read-only. A diagnostic PASS is evidence only for the checks actually run; it does not prove every workflow or every saved record is correct.
+**Test IndexedDB Storage** runs a temporary write, read, key-list and delete test against the storage layer. The app states that this test does not migrate, overwrite or delete existing app data. **Compare Accounting Storage (Read-only)** is a comparison action. **Run Full Storage Audit (Read-only)** is labelled read-only.
 
-The developer diagnostic JSON is described as excluding personal names, addresses, phone numbers, bank details and invoice line descriptions. Activity logs remain on the device until exported. Review any exported file before sharing it.
+A diagnostic **PASS** only confirms that the checks actually run have passed. It does not prove that every workflow or every saved record is correct.
 
-**Do not:** edit database files, delete records, reset storage or restore a backup as an experiment.
+The Activity archive is stored on the device and is not automatically sent to a server. An exported log or diagnostic report may contain business or operational information. Review it, store it securely and share it only with someone who needs it to investigate the issue.
+
+The developer diagnostic JSON is described as excluding personal names, addresses, phone numbers, bank details and invoice line descriptions. Activity logs remain on the device until exported.
+
+**Do not** edit database files, delete records, reset storage or Restore a backup as an experiment.
 
 ---
 
 ## 8. Business Workspace and Projects
 
-### Create and organise a project
+### Create a project
 
-Open **Business Workspace → Projects → New Project**. Enter the project name, customer/owner, site address and phone; choose **Labour + Materials** or **Labour Only**; add an optional photo and notes; and, if partners are involved, enter shares totalling 100%. Save, then locate the project in **Projects List**. The parent total is calculated from agreed sub-project prices rather than entered directly on the parent form.
+1. Open **Business Workspace → Projects → New Project**.
+2. Enter the project name, customer/owner, site address and phone.
+3. Choose **Labour + Materials** or **Labour Only**.
+4. Add a project photo and notes if needed.
+5. If there are partners, enter their shares. The total must be **100%**.
+6. Save the project and find it in **Projects List**.
 
-1. Open **Projects**.
-2. Choose the new-project action.
-3. Enter the project name and the details requested by the form.
-4. Enter the agreed project price/value where requested.
-5. Review the customer/job information and save.
-6. Open the project and add sub-projects or work sections when the job needs separate cost tracking.
+The New Project form includes the project name, customer/owner, site address, phone, contract type, optional photo and notes. The parent project total is calculated from the agreed prices entered on its sub-projects. You do not enter the parent total directly on the parent form.
 
-The **New Project** form includes project name, customer/owner, site address, phone, contract type (**Labour + Materials** or **Labour Only**), optional project photo and notes. If the project has partners, add the partner shares and make sure all shares total **100%** before saving. The parent project total is calculated from the agreed prices entered on its sub-projects; it is not entered directly on the parent form.
-
-Use one project per distinct job or contract where that reflects the real work. Give sub-projects clear names so that costs and payments can be traced.
+Use one project for each separate job or contract where that matches the real work. Give sub-projects clear names so you can track costs and payments.
 
 ### Record project activity
 
-Use **Projects List** to search, open and manage existing projects. Confirm the project and sub-project before adding any financial activity.
-
-Within the correct project or sub-project:
-1. Open the relevant income, expense, payment or cost workflow.
-2. Confirm the project and sub-project shown.
-3. Enter the date, description and amount.
-4. Complete partner-share, worker or contractor details when the workflow requests them.
-5. Review the entry and save.
-6. Reopen the project summary and confirm that the entry appears in the intended place.
+1. Find and open the project in **Projects List**.
+2. Check that you have the correct project and sub-project.
+3. Open the relevant income, expense, payment or cost form.
+4. Enter the date, description and amount.
+5. Complete partner-share, worker or contractor details when requested.
+6. Review the entry and save it.
+7. Reopen the project summary and check that the entry appears in the correct place.
 
 ### Review project performance
-Check the agreed value, recorded income, expenses, payments and any displayed profit calculation. Confirm that all relevant costs have been entered and that amounts are assigned to the correct project/sub-project.
 
-**Important:** Project financial records are stored only in Projects. The application states that project income, expenses and profit/loss are never transferred to or combined with Accountancy. Do not enter the same transaction in both areas unless you deliberately need separate records and have a clear reconciliation method.
+Check the agreed value, recorded income, expenses, payments and displayed profit calculation. Make sure all relevant costs are entered and assigned to the correct project or sub-project.
+
+**Important:** Project financial records stay in Projects. Project income, expenses and profit/loss are not transferred to or combined with Accountancy. Do not enter the same transaction in both areas unless you deliberately need separate records and have a clear way to reconcile them.
 
 ---
 
-## 9. Company Contracts and Jobs
+## 9. Company Contracts & Jobs
+
+Use this area to manage companies, their jobs and work packages.
 
 ### Set up a company and job
 
-Open **Business Workspace → Company Contracts & Jobs**. A company can store its reference/registration number, contact details, contract dates, payment terms and an optional contract PDF/image. A job stores customer, site address, dates, agreed base amount, status, optional partner/worker assignment, notes and attachment.
-
-1. Open **Company Contracts & Jobs**.
-2. Select an existing company or use the available company-creation action.
-3. Check the company identity and details.
-4. Create or select the relevant job under that company.
+1. Open **Business Workspace → Company Contracts & Jobs**.
+2. Select an existing company or use the available option to create one.
+3. Check the company details.
+4. Create or select the job under that company.
 5. Enter the job details and save.
-6. Add work packages/sections where the job needs to be divided into manageable parts.
+6. Add work packages/sections if the job needs to be divided into parts.
 
-The company record can hold its reference/registration number, contact details, contract dates, contract/payment terms and an optional contract PDF or image. A job has its own customer, site address, dates, agreed base amount, status, optional partner/worker assignment, notes and optional attachment.
+A company record can include its reference/registration number, contact details, contract dates, payment terms and an optional contract PDF/image.
 
-A work package can be a **Base scope** or an **Additional work / variation**. It has an amount, approval status (**Approved**, **Awaiting approval**, **Rejected**) and execution status. Only **approved additional-work variations** are added to the agreed job total. Keep evidence of customer approval with the work package where appropriate.
+A job has its own customer, site address, dates, agreed base amount, status, optional partner/worker assignment, notes and optional attachment.
 
-Keep company, job and work-package names clear and consistent. Confirm the selected company and job before entering costs or payments.
+### Work packages and variations
 
-### Record costs and payments
+A work package can be **Base scope** or **Additional work / variation**. It has an amount, approval status (**Approved**, **Awaiting approval** or **Rejected**) and execution status.
 
-For a work-package expense, enter date, amount, category (**Materials**, **Labour / Worker**, **Contractor**, **Tool hire**, **Travel** or **Other**), supplier/payee and description; an optional receipt can be attached. Select **Add Expense**.
+Only **Approved additional-work variations** are added to the agreed job total. **Awaiting approval** and **Rejected** variations are not added. Keep evidence of customer approval with the work package where appropriate.
 
-For a company-job payment, record only money actually received. Enter date, gross amount, deduction type/amount, tax/VAT treatment, net amount, reference and notes; attach proof of payment if available. Select **Record Payment** and review the payment history. If gross minus deduction does not equal net, the app asks for confirmation and flags the discrepancy for accountant review. These payments stay in Company Contracts & Jobs and are not posted to Accountancy.
+Keep company, job and work-package names clear. Before adding a cost or payment, check the selected company and job.
+
+### Record an expense
 
 1. Open the correct job or work package.
-2. Choose the relevant expense, payment or income action.
-3. Enter the date, description and amount.
-4. Add the supplier, worker, contractor or other details requested by the form.
-5. Save and check that the record appears under the correct job/work package.
+2. Enter the date, amount, category, supplier/payee and description.
+3. Choose the category: **Materials**, **Labour / Worker**, **Contractor**, **Tool hire**, **Travel** or **Other**.
+4. Attach a receipt if available.
+5. Select **Add Expense**.
+6. Check that the expense appears under the correct job/work package.
+
+### Record a payment
+
+Record only money that has actually been received.
+
+1. Open the correct company job.
+2. Enter the date, gross amount, deduction type and amount, tax/VAT treatment, net amount, reference and notes.
+3. Attach proof of payment if available.
+4. Select **Record Payment**.
+5. Review the payment history.
+
+The form checks the date, positive gross and net amounts, and that deductions are not greater than the gross amount. If gross minus deductions does not equal net, the app asks for confirmation and flags the difference for accountant review.
+
+These payments and expenses stay in **Company Contracts & Jobs**. They are not posted to Accountancy.
 
 ### Review a job
-Review the job's work packages, recorded costs, payments and totals. Resolve missing or misallocated entries before marking work complete. A completion status is an administrative record; it does not itself confirm that every supplier or worker has been paid.
+
+Review the work packages, recorded costs, payments and totals. Correct missing or wrongly assigned records before marking work complete. A completed status is an administrative record; it does not prove that every supplier or worker has been paid.
+
+### Financial safeguards for company jobs
+
+- Company Contracts & Jobs is a separate financial area. Its receipts, deductions, expenses and profit/loss stay in that area. They are not transferred to or combined with Accountancy.
+- Do not enter the same company-job transaction in Accountancy unless you intentionally keep a separate record and understand the risk of counting it twice.
+- Company-job payments record gross amount, deductions, deduction type, net received, tax/VAT treatment, reference, notes and optional attachment.
+- Work-package expenses have their own date, amount, category, payee, description and optional receipt.
+- The company-job profit calculation uses the job's base amount, approved variations and recorded net receipts. Check payment history and deductions before relying on the displayed balance.
 
 ---
 
-
-
-### Interface-specific safeguards confirmed against the current source
-
-- **Company Contracts & Jobs is a separate financial area.** Its receipts, deductions, expenses and profit/loss remain inside that area; they are not transferred to or combined with the Accountancy module. Do not enter the same company-job transaction in Accountancy unless you intentionally maintain a separate accounting record and understand the duplication risk.
-- A company-job payment records gross, deduction, deduction type, net received, tax/VAT treatment, reference, notes and optional attachment. The form checks the date, positive gross and net amounts, and that deductions are not greater than gross. If gross minus deduction does not equal net, the application asks for confirmation and flags the discrepancy for accountant review.
-- Work-package expenses have their own date, amount, category, payee, description and optional receipt. Categories include Materials, Labour / Worker, Contractor, Tool hire, Travel and Other.
-- The company-job profit calculation uses the job's base amount plus approved variations and its recorded net receipts. Review the payment history and any deductions before relying on the displayed balance.
-
 ## 10. Contract Management
 
-### Create a contract
+### Create a contract or quotation
+
 1. Open **Contract Management**.
-2. Start a new contract or open the relevant existing contract.
-3. Enter or select the customer/party details.
+2. Start a new document or open the relevant existing one.
+3. Select or enter the customer/party details.
 4. Enter the job/property details and scope of work.
-5. Review the contract terms, dates, amounts and payment stages.
-6. Save the contract.
-7. Reopen the saved contract and check that the details are correct.
+5. Check the terms, dates, amounts and payment stages.
+6. Select **Save Contract**.
+7. Reopen the saved document and check the details.
 
-### Review before issuing
-Check all party names, addresses, job scope, exclusions, prices, payment stages, dates and other terms. Do not rely on an automatically drafted clause without understanding it. Obtain appropriate legal advice for important or disputed contractual terms.
+In **Document type**, choose **Contract** or **Quotation (price offer)**. The editor also includes contract title, contract date, customer name, optional phone/email, project address, agreed price, estimated start date and **Scope of work and contract terms**.
 
-The contract editor includes **Document type** choices for **Contract** and **Quotation (price offer)**, a contract title, contract date, customer name, optional phone/email, project address, agreed price, estimated start date, and a large **Scope of work and contract terms** field. Describe the work and any materials, exclusions, payment stages, schedule, variations, waste removal and guarantees that have actually been agreed.
+Describe only the work and terms that have actually been agreed. This may include materials, exclusions, payment stages, schedule, variations, waste removal and guarantees.
 
-- **Save Contract** stores the document in the application.
-- **Help me write with ChatGPT** opens the writing-assistance workflow. Treat generated wording as a draft and verify every term.
-- **Preview / Print / Save PDF** lets you review the document and produce a printable/PDF copy. Check the full preview before sharing.
+### Check before issuing or sharing
 
-The contract printout uses the business name and logo saved in **Settings → Profile & Logo**. If those details are wrong, correct the profile before generating the final document.
+Check the names and addresses of all parties, job scope, exclusions, prices, payment stages, dates and other terms. Do not accept an automatically drafted clause unless you understand it. Get legal advice for important or disputed terms.
 
+- **Save Contract** stores the document in the app.
+- **Help me write with ChatGPT** opens the writing-assistance tool. Treat its text as a draft and check every term, price and date.
+- **Preview / Print / Save PDF** lets you review and create a printable/PDF copy. Check the full preview before sharing.
 
-### Amendments
-Do not silently overwrite an agreed contract in a way that hides what changed. Follow the available edit/version process and keep a separate record of material variations or approvals where appropriate.
+The printed contract uses the business name and logo saved in **Settings → Profile & Logo**. Correct the profile before making the final document if those details are wrong.
+
+### Changes to an agreed contract
+
+Do not silently overwrite an agreed contract in a way that hides changes. Use the available edit/version process and keep a separate record of important variations or approvals where appropriate.
 
 ---
 
 ## 11. Settings, Profile and Software Update
 
 ### Business profile and logo
+
 1. Open **Settings → Profile & Logo**.
-2. Review **Business name**, **Owner name**, **Phone** and **Email**.
+2. Check **Business name**, **Owner name**, **Phone** and **Email**.
 3. Enter or correct the details.
-4. Complete **Invoice payment / bank details** only with the details intended to appear at the bottom of issued invoices. Never enter card PINs or online-banking passwords.
-5. Add or replace the business logo. The current form accepts common image formats and optimises the logo to a maximum of 1 MB; the recommended image size is 600 × 300 px.
-6. Check the logo preview.
-7. Select **Save Profile** and wait for the saved confirmation.
+4. Complete **Invoice payment / bank details** only with details you want shown at the bottom of issued invoices.
+5. Never enter card PINs or online-banking passwords.
+6. Add or replace the business logo and check its preview.
+7. Select **Save Profile** and wait for confirmation.
 
-Use accurate business details because they may appear on invoices and other generated documents. Use **Remove Logo** only when you intentionally want to remove the saved logo; the removal is saved to the business profile.
+The current form accepts common image formats and optimises the logo to a maximum of 1 MB. The recommended image size is 600 × 300 px. Use **Remove Logo** only if you really want to remove the saved logo.
 
-### User Guide language
+### Change the User Guide language
+
 1. Open **Settings → Help**.
 2. Open **User Guide language**.
-3. Select the preferred guide language.
+3. Select the language you want.
 4. Wait for the saved-status message.
-5. Open **User Guide** to view the selected language.
+5. Open **User Guide**.
 
-This setting changes the guide only. Application menus, forms, accounting records, projects and reports remain English and left-to-right.
+This changes the guide only. App menus, forms, accounting records, projects and reports stay in English and LTR.
 
 ### Software Update
+
 1. Open **Settings → Software Update**.
-2. Read the installed version/build shown.
-3. In the current test build, **Check for Updates** and **Update Now** are disabled. The page states that the updater will be re-enabled only after final verification and production release.
-4. Do not try to force an update through this screen while the controls are disabled. Use the version information in **Monitor & Diagnostics** to identify the build currently running.
+2. Read the installed version and build.
+3. In the current test build, **Check for Updates** and **Update Now** are disabled. The page says the updater will be enabled only after final verification and production release.
+4. Do not try to force an update while these controls are disabled.
+5. To identify the build currently running, check **Monitor & Diagnostics**.
 
-When a later released build enables updating, follow the on-screen instructions and verify the resulting version/build after reopening the application.
+When a later released build enables updates, follow the on-screen instructions. Reopen the app and check the new version/build.
 
-### Factory Reset
-**Factory Reset is a destructive recovery procedure, not a normal troubleshooting step.** The current flow is designed to replace the IndexedDB database with a specifically approved legacy backup and requires a separate emergency snapshot first. It uses multiple warning/confirmation steps.
+### Factory Reset — read before using
 
-Do not start it unless you have been explicitly instructed to perform that recovery, have verified the approved source backup, have saved the emergency snapshot somewhere safe, and understand that current records will be replaced. If data appear missing, use the non-destructive checks in Chapter 12 first. Do not substitute an arbitrary JSON backup for the approved reset source.
+**Factory Reset is a destructive recovery process, not a normal troubleshooting step.** The current process is designed to replace the IndexedDB database with a specifically approved legacy backup. A separate emergency snapshot is required first, and the process includes several warning and confirmation steps.
+
+Do not start Factory Reset unless you have been clearly instructed to do so, have checked the approved source backup, have safely stored the emergency snapshot and understand that current records will be replaced.
+
+If information appears to be missing, use the safe checks in Chapter 12 first. Do not use an arbitrary JSON backup as the approved Factory Reset source.
 
 ---
 
 ## 12. Data Safety and Troubleshooting
 
 ### Text entry and language restriction
-The current application includes a text-input guard that accepts ASCII characters only in text fields. This means English letters and ordinary keyboard characters are accepted, while Persian, Arabic, Urdu, Kurdish, Punjabi, Pashto and accented Latin letters may be rejected. The guide-language setting does not change this restriction or translate the application interface. If you see the **English text required** warning, return to the field and enter the information using accepted English/ASCII characters. Do not assume that choosing a translated guide changes the language accepted by data-entry forms.
 
-### If a record appears missing
-1. Do not immediately reset or restore.
+The current app accepts ASCII characters only in text fields. English letters and ordinary keyboard characters are accepted. Persian, Arabic, Urdu, Kurdish, Punjabi, Pashto and accented Latin letters may be rejected.
+
+Changing the guide language does not change this restriction or translate the app interface. If you see **English text required**, enter the information in that field using accepted English/ASCII characters.
+
+### If a record appears to be missing
+
+1. Do not immediately use Reset or Restore.
 2. Refresh the page once.
-3. Confirm that you opened the correct workspace (Accountancy, Projects or Company Contracts & Jobs).
-4. Check the selected date range, filters and record type.
+3. Check that you are in the correct area: Accountancy, Projects or Company Contracts & Jobs.
+4. Check the date range, filters and record type.
 5. Search the relevant customer, project, job or record list.
-6. Open Monitor & Diagnostics and review available checks.
-7. Preserve existing backups while investigating.
+6. Open **Monitor & Diagnostics** and review the available checks.
+7. Keep existing backups safe while you investigate.
 
-### If saving appears to fail
+### If Save appears to fail
+
 - Wait for the save process to finish.
-- Read any message displayed by the application.
-- Check whether the record is already present before trying again; repeated taps can create duplicate entries in some workflows.
-- If the record is not present and an error is shown, note the exact message and the steps that led to it.
-- Do not delete or reset data to clear an error.
+- Read the message shown by the app.
+- Before trying again, check whether the record has already been saved. Repeated taps can create duplicate entries in some workflows.
+- If the record is missing and an error appears, write down the exact message and the steps you took.
+- Do not delete data or reset the app to clear an error.
 
 ### If a report or PDF looks incomplete
-- Recheck the reporting period and filters.
-- Confirm the underlying records are present.
-- Reopen the preview and inspect every page.
-- If the output remains incomplete, keep the original records unchanged and report the issue with the relevant screen, date range and error details.
+
+1. Check the reporting period and filters.
+2. Confirm that the original records are present.
+3. Open the preview again and inspect every page.
+4. If the output is still incomplete, leave the original records unchanged.
+5. Note the screen, date range and error details when reporting the problem.
 
 ### Contact Us
 
-The form asks for your name, email address, subject and message. Select **Save Support Message** to save the message locally as a draft. **Clear Form** clears the current inputs. No support message is sent to the developer or support team.
+The **Contact Us** form asks for your name, email address, subject and message.
 
-### Safe troubleshooting information to provide
-When reporting a problem, include:
-- The page/workspace where it happened.
+- **Save Support Message** saves the message as a local draft on the device.
+- **Clear Form** clears the current form fields.
+
+**The form does not send a message to the developer or support team.** Saving the draft does not mean a support request has been submitted.
+
+### Information to include when reporting a problem
+
+Provide:
+
+- The page or workspace where the problem happened.
 - The action you selected and the steps immediately before the problem.
 - The date/time and reporting period, if relevant.
 - The exact error message.
-- The application version/build shown in Monitor or Software Update.
-- Whether the problem repeats after one refresh.
+- The app version/build shown in Monitor or Software Update.
+- Whether the problem happens again after one refresh.
 
-Do not include passwords, full bank details or unnecessary personal/customer information in a diagnostic message.
+Do not include passwords, full bank details or personal/customer information that is not needed to investigate the problem.
 
 ---
 
-## Editorial and translation rules
+## Guide and translation rules
 
-1. This English document is the master source for the 12 user-facing guide chapters.
-2. After the English master is approved, translate from this document; do not translate the Help ID Registry as though it were the guide.
-3. Preserve button labels and menu names in English because the application interface remains English/LTR.
-4. Do not mark a translation complete until all 12 chapters have been translated and checked against the English master.
-5. If application behaviour changes, verify the relevant workflow in the source before changing this guide and then realign translations.
+1. This English guide is the master source for the 12 user-facing chapters.
+2. Translate from this guide. Do not treat the Help ID Registry or button inventory as user-facing guide content.
+3. Keep button labels and menu names in English so users can find them in the English app.
+4. A translation is not complete until all 12 chapters have been translated and checked against this English guide.
+5. If app behaviour changes, verify the workflow before changing this guide. Then update the translations to match.
