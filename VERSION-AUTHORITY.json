@@ -3871,27 +3871,29 @@
         "docs/REPAIR_INDEX_FA.md",
         "docs/REPAIR_HISTORY_FA.md"
       ],
-      "previewDevelopmentCommitSha": "9fff2b082b2c86b03d73cac5e255f47c223cb48d",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
-      "previewMergeCommitSha": "pending",
+      "previewDevelopmentCommitSha": "6d2620074ce8cc306ab9f9bd80c4e7b3e2edc2cc",
+      "previewPullRequestNumber": 130,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/130",
+      "previewMergeCommitSha": "c15b6ad2f494f36e93769b205b9bd7364ccb528b",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": 46176588992,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46176588992",
+        "details": "R11 Version Authority Gate passed on PR #130 head; repository, approved baseline, R88 identity, canonical URL and all 24 pinned runtime assets validated."
       },
       "staticChecks": {
-        "result": "pending",
-        "details": "Pending exact source assertions, HTML/JavaScript syntax checks, and Version Authority Gate."
+        "result": "PASS",
+        "details": "All 9 inline JavaScript blocks compiled in V8; all 11 language options have flags and unique existing language codes; HTML Build ID/canonical URL and manifest SHA pins match."
       },
       "previewPagesDeployment": {
         "result": "pending",
         "runId": "pending",
-        "url": "pending"
+        "url": "pending",
+        "details": "Waiting for independent evidence of GitHub Pages deployment for merge commit c15b6ad2f494f36e93769b205b9bd7364ccb528b."
       },
       "userSafariTest": {
         "result": "not tested",
-        "details": "Awaiting user verification of all flags and language selection in iPhone Safari."
+        "details": "Awaiting user verification of all flags in the live R88 Preview on iPhone Safari."
       },
       "userApproval": {
         "result": "authorized for Preview only",
