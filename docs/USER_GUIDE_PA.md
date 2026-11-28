@@ -179,11 +179,11 @@ Tax calendar ਵਿੱਚ Calendar quarters ਜਾਂ HMRC ਦੇ ਆਮ Periods
 5. مسئلہ ہو تو **Run Local Self-check** چلائیں۔
 6. نتیجہ پڑھیں اور ناکامی کی تفصیل نوٹ کریں۔
 
-دستیاب Tools میں **Download Diagnostic Report (JSON)**، **Run Full Storage Audit (Read-only)**، **Export Activity Log (CSV)** اور **Run Local Self-check** شامل ہیں۔ **Test IndexedDB Storage** عارضی Write، Read، Key-list اور Delete ٹیسٹ کرتا ہے؛ اس کی وضاحت کے مطابق یہ موجودہ Data کو Migrate، Overwrite یا Delete نہیں کرتا۔
+موجودہ Tools میں **Download Diagnostic Report (JSON)**، **Run Full Storage Audit (Read-only)**، **Export Activity Log (CSV)** اور **Run Local Self-check** شامل ہیں۔ **Test IndexedDB Storage** عارضی Write، Read، Key-list ਅਤੇ Delete ٹیسٹ چلاتا ہے۔ ایپ کے مطابق یہ موجودہ Data کو Migrate، Overwrite یا Delete نہیں کرتا۔
 
-**PASS** صرف انہی Checks کے کامیاب ہونے کا مطلب ہے جو واقعی چلائے گئے۔ یہ ہر Record یا ہر Feature کی ضمانت نہیں۔
+**PASS** صرف انہی Checks کی کامیابی بتاتا ہے جو واقعی چلائے گئے۔ اس کا مطلب یہ نہیں کہ ہر Record یا ہر Feature لازماً درست ہے۔
 
-Export کی گئی Log میں Business معلومات ہو سکتی ہیں۔ اسے محفوظ رکھیں اور صرف ضرورت کے وقت Share کریں۔ Database Files خود Edit نہ کریں، Storage Delete نہ کریں اور تجربے کے طور پر Restore نہ کریں۔
+Export کی گئی Log میں کاروبار کی معلومات ہو سکتی ہیں۔ اسے محفوظ رکھیں اور صرف ضرورت کے وقت Share کریں۔ Database Files خود Edit نہ کریں، Storage Delete نہ کریں اور تجربے کے طور پر Restore نہ کریں۔
 
 ---
 
