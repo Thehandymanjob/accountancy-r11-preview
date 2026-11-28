@@ -6,7 +6,7 @@
 
 | اگر این مشکل را دیدی | ابتدا این مورد را باز کن | بررسی اولیه |
 |---|---|---|
-| User Guide و علامت‌های راهنمای کنار دکمه‌ها و زبان پیش‌فرض | [HELP-GUIDE-001](./REPAIR_HISTORY_FA.md#help-guide-001--خطای-نحوی-در-تعریف-زبانها-و-فصلهای-راهنما) | R88: پرچم نماینده کنار هر ۱۱ زبان اضافه شد؛ انتخاب زبان و کدهای آن بدون تغییر. Gate/Pages/Safari pending؛ Production unchanged. |
+| User Guide و علامت‌های راهنمای کنار دکمه‌ها و زبان پیش‌فرض | [HELP-GUIDE-001](./REPAIR_HISTORY_FA.md#help-guide-001--خطای-نحوی-در-تعریف-زبانها-و-فصلهای-راهنما) | R88: پرچم کنار هر ۱۱ زبان اضافه شد؛ PR #130 merged و Version Authority Gate PASS؛ Pages/Safari pending؛ Production unchanged. |
 | متن فارسی/عربی در User Guide با واژه انگلیسی یا عدد به‌هم می‌ریزد و شماره فهرست‌ها از متن فاصله دارد | [UI-BIDI-001](./REPAIR_HISTORY_FA.md#ui-bidi-001--اصلاح-نمایش-متن-ترکیبی-در-راهنمای-راستبهچپ) | R65: dir/lang صریح برای فصل و محتوا؛ فهرست RTL با تراز و padding سمت راست؛ کدها LTR و ایزوله؛ تغییرات در development؛ PR #104 باز و Gate/Safari pending |
 | انتخاب Category هزینه بعد از لمس گزینه روی «Select a category» می‌ماند یا مقدار انتخابی نمایش داده نمی‌شود | [ACC-CAT-002](./REPAIR_HISTORY_FA.md#acc-cat-002--انتخاب-دستهبندی-هزینه-در-دکمه-ثبت-نمیماند) | در `syncCategoryPicker()`، گروه را از خروجی `getExpenseCategoryGroups()` پیدا کن؛ تعریف ثابت گروه‌ها `items` ندارد و فقط `base` دارد |
 | گزینه‌های Category هزینه‌ها در یک فهرست مخلوط هستند یا مورد جدید در همه گروه‌ها قاطی می‌شود | [ACC-CAT-001](./REPAIR_HISTORY_FA.md#acc-cat-001--تفکیک-و-نگهداری-مستقل-دستهبندی-هزینهها) | فهرست‌های مستقل Materials، Car Expenses، Tools و Others؛ Add New One در هر گروه؛ ذخیره در expenseCategoryLists داخل Accounting IndexedDB state |
