@@ -1302,3 +1302,15 @@
 - Build ID: `THA-273-R11-PREVIEW-20261128-R87`؛ Runtime: `R71`؛ PR: [#128](https://github.com/Thehandymanjob/accountancy-r11-preview/pull/128).
 - وضعیت GitHub Pages deployment برای merge commit هنوز مستقلاً تأیید نشده است؛ iPhone Safari نیز هنوز آزمایش نشده است. این دو مورد pending باقی می‌مانند.
 - Production R12، پایگاه‌های مالی و داده‌های IndexedDB، Backup و Restore بدون تغییر باقی ماندند.
+
+
+#### بازنگری R88 — نمایش پرچم کنار همه زبان‌های User Guide
+
+- **تاریخ:** 2026-11-28
+- **نوع تغییر:** ادامه همان پرونده HELP-GUIDE-001؛ پرونده تکراری ایجاد نشد.
+- **علائم:** در فهرست انتخاب زبان User Guide فقط گزینه فارسی پرچم داشت و سایر زبان‌ها بدون پرچم نمایش داده می‌شدند.
+- **اصلاح:** برای هر ۱۱ گزینه زبان، پرچم کشور/منطقه نماینده اضافه شد: English 🇬🇧، Persian 🇮🇷، Arabic 🇸🇦، Kurdish Sorani 🇮🇶، Kurmanji 🇹🇷، Turkish 🇹🇷، Polish 🇵🇱، Urdu 🇵🇰، Punjabi 🇮🇳، Dari 🇦🇫 و Pashto 🇦🇫. برای زبان‌هایی که در چند کشور رایج‌اند، پرچم انتخاب‌شده صرفاً نماینده است و محدودکننده محل استفاده زبان نیست.
+- **مرز تغییر:** فقط متن نمایشی ۱۱ گزینه در عنصر `#appLanguageSelect` تغییر کرده است؛ کدهای زبان، محتوای ترجمه، منطق ذخیره و بازیابی انتخاب، زبان پیش‌فرض انگلیسی، چیدمان RTL متن راهنما و زبان رابط اصلی تغییر نکرده‌اند.
+- **ایمنی داده:** هیچ داده حسابداری، IndexedDB، مشتری، فاکتور، پروژه، Backup یا Restore دست‌کاری نشده است؛ Production بدون تغییر است.
+- **Build هدف:** `THA-273-R11-PREVIEW-20261128-R88`؛ **Canonical URL:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R88`.
+- **وضعیت:** تغییر سورس در development انجام شد؛ بررسی ایستا، Version Authority Gate، ادغام، Pages deployment و تست iPhone Safari هنوز pending هستند.
