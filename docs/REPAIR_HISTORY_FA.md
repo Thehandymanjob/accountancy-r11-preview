@@ -1313,4 +1313,8 @@
 - **مرز تغییر:** فقط متن نمایشی ۱۱ گزینه در عنصر `#appLanguageSelect` تغییر کرده است؛ کدهای زبان، محتوای ترجمه، منطق ذخیره و بازیابی انتخاب، زبان پیش‌فرض انگلیسی، چیدمان RTL متن راهنما و زبان رابط اصلی تغییر نکرده‌اند.
 - **ایمنی داده:** هیچ داده حسابداری، IndexedDB، مشتری، فاکتور، پروژه، Backup یا Restore دست‌کاری نشده است؛ Production بدون تغییر است.
 - **Build هدف:** `THA-273-R11-PREVIEW-20261128-R88`؛ **Canonical URL:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R88`.
-- **وضعیت:** تغییر سورس در development انجام شد؛ بررسی ایستا، Version Authority Gate، ادغام، Pages deployment و تست iPhone Safari هنوز pending هستند.
+- **وضعیت:** PR #130 در Preview main ادغام شد؛ Version Authority Gate PASS (run 46176588992)؛ بررسی ایستا PASS. Pages deployment و تست iPhone Safari هنوز pending هستند.
+
+- **نتیجه انتشار سورس:** PR #130 با موفقیت در Preview main ادغام شد؛ merge commit: `c15b6ad2f494f36e93769b205b9bd7364ccb528b`.
+- **Version Authority Gate:** PASS؛ run [46176588992](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46176588992). تمام ۲۴ فایل پین‌شده و هویت R88 تأیید شدند.
+- **Pages / iPhone Safari:** deployment هنوز مستقلاً تأیید نشده و تست واقعی Safari در انتظار بررسی کاربر است.
