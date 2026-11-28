@@ -48,7 +48,7 @@
     "stopOnAnyMismatch": true,
     "doNotChangeCanonicalUrls": true
   },
-  "note": "Preview R86 is the last deployed build. R87 is being prepared on the permanent Preview development branch to add contextual help to all three Business Workspace cards and migrate the previous Persian User Guide startup preference to English once. Version Authority Gate, Preview Pages deployment and iPhone Safari verification are pending. Production and financial records remain untouched.",
+  "note": "Preview R87 was merged to Preview main after the R11 Version Authority Gate passed. The app includes contextual Help on all three Business Workspace cards and a one-time migration of the legacy Persian User Guide preference to English. Pages deployment and iPhone Safari verification remain pending/not verified. Production and financial records remain untouched.",
   "operatingProcedure": {
     "purpose": "Mandatory operating procedure for every future R11 application change. Read and follow this section before any repository or app modification.",
     "repositoryRoles": {
@@ -3829,33 +3829,33 @@
         "docs/REPAIR_INDEX_FA.md",
         "docs/REPAIR_HISTORY_FA.md"
       ],
-      "previewDevelopmentCommitSha": "pending",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
-      "previewMergeCommitSha": "pending",
+      "previewDevelopmentCommitSha": "dee3aea61b744882012d622f01380fefa701b043",
+      "previewPullRequestNumber": 128,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/128",
+      "previewMergeCommitSha": "6f7ebfa8ab80fb2322b492264d3541373e2a6e97",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending",
-        "details": "Awaiting PR and Preview main gate execution."
+        "result": "PASS",
+        "runId": 46175941570,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46175941570",
+        "details": "The R11 Version Authority Gate completed successfully on PR #128 head dee3aea61b744882012d622f01380fefa701b043. The workflow's validation step passed."
       },
       "staticChecks": {
-        "result": "pending",
-        "details": "Awaiting JavaScript syntax checks, binding audit and authority pin verification."
+        "result": "PASS",
+        "details": "All 28 inline JavaScript blocks in index.html and the R71 Help Runtime passed V8 syntax compilation. Updated index/runtime blob SHAs match the Version Authority pins; all 24 pinned assets were validated by the passing Gate."
       },
       "previewPagesDeployment": {
         "result": "pending",
         "runId": "pending",
         "url": "pending",
-        "details": "Awaiting merge and GitHub Pages deployment."
+        "details": "The Pages deployment after merge commit 6f7ebfa8ab80fb2322b492264d3541373e2a6e97 has not yet been independently verified through available GitHub deployment evidence."
       },
       "userSafariTest": {
         "result": "not tested",
-        "details": "Awaiting user verification of all three Business Workspace help icons and English default / saved language selection on iPhone Safari."
+        "details": "Awaiting user verification on iPhone Safari."
       },
       "userApproval": {
         "result": "authorized for Preview only",
-        "details": "User directed continuation of the two reported Preview fixes."
+        "details": "User directed the Preview-only fixes; no Production promotion was authorized."
       },
       "productionPromotionStatus": "not authorized",
       "productionPullRequestUrl": "not applicable",
