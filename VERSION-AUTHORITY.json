@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-PREVIEW-20261128-R86",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R86",
-    "indexBlobSha": "ae7280fcbc43be0d3fdfa43dac2bdefe9fc6a3c1",
+    "buildId": "THA-273-R11-PREVIEW-20261128-R87",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R87",
+    "indexBlobSha": "0f55faf76f151fe65da0399ec378080eb2dfe9c6",
     "approvedBaseCommitSha": "6e335a7c84fdf4b372c9fe5d07276b6e40df9b88",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,11 +30,11 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "ae7280fcbc43be0d3fdfa43dac2bdefe9fc6a3c1",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "0f55faf76f151fe65da0399ec378080eb2dfe9c6",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "964b1ca647c373b2168d33fe31e1b90507734751",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "701bc4d8a47f54d2a3443a8b8f7808023cf1dbd7",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "15e5631c3f1c2de6de25cf39ca2fd8fb9fefa008"
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "28dc0b6c5de887601d95844ece6a5a01771d7f63"
     }
   },
   "rules": {
@@ -48,7 +48,7 @@
     "stopOnAnyMismatch": true,
     "doNotChangeCanonicalUrls": true
   },
-  "note": "Preview R82 repairs the R81 PDF string continuation syntax error that prevented the main application script from loading, and repairs malformed multiline English/Persian User Guide chapter 12 strings. All 9 inline JavaScript blocks pass V8 syntax compilation. Preview Safari runtime testing remains pending. Production and all financial/IndexedDB data remain untouched.",
+  "note": "Preview R86 is the last deployed build. R87 is being prepared on the permanent Preview development branch to add contextual help to all three Business Workspace cards and migrate the previous Persian User Guide startup preference to English once. Version Authority Gate, Preview Pages deployment and iPhone Safari verification are pending. Production and financial records remain untouched.",
   "operatingProcedure": {
     "purpose": "Mandatory operating procedure for every future R11 application change. Read and follow this section before any repository or app modification.",
     "repositoryRoles": {
@@ -3817,6 +3817,49 @@
       "productionPromotionStatus": "pending",
       "productionPullRequestUrl": "pending",
       "productionCommitSha": "pending"
+    },
+    {
+      "changeId": "THA-2026-11-28-BUSINESS-WORKSPACE-HELP-EN-DEFAULT-001",
+      "dateStarted": "2026-11-28",
+      "purpose": "Attach contextual help to all three Business Workspace cards and migrate the previous Persian User Guide startup preference to English once while preserving subsequent explicit user language choices.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js",
+        "VERSION-AUTHORITY.json",
+        "docs/REPAIR_INDEX_FA.md",
+        "docs/REPAIR_HISTORY_FA.md"
+      ],
+      "previewDevelopmentCommitSha": "pending",
+      "previewPullRequestNumber": "pending",
+      "previewPullRequestUrl": "pending",
+      "previewMergeCommitSha": "pending",
+      "versionAuthorityGate": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending",
+        "details": "Awaiting PR and Preview main gate execution."
+      },
+      "staticChecks": {
+        "result": "pending",
+        "details": "Awaiting JavaScript syntax checks, binding audit and authority pin verification."
+      },
+      "previewPagesDeployment": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending",
+        "details": "Awaiting merge and GitHub Pages deployment."
+      },
+      "userSafariTest": {
+        "result": "not tested",
+        "details": "Awaiting user verification of all three Business Workspace help icons and English default / saved language selection on iPhone Safari."
+      },
+      "userApproval": {
+        "result": "authorized for Preview only",
+        "details": "User directed continuation of the two reported Preview fixes."
+      },
+      "productionPromotionStatus": "not authorized",
+      "productionPullRequestUrl": "not applicable",
+      "productionCommitSha": "not applicable"
     }
   ],
   "history": [
