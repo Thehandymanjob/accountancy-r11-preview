@@ -341,3 +341,32 @@ Date range اور Filters چیک کریں۔ Preview کے تمام صفحات د�
 
 
 بلڈرز اور ہینڈی مین کے لیے سادہ اور سیدھی زبان استعمال کریں۔ جملے مختصر اور ہر کام کے مراحل واضح رکھیں۔ بٹن اور مینو کے اصل انگریزی نام برقرار رکھیں۔ حفاظت سے متعلق تنبیہات مختصر یا حذف نہ کریں۔
+
+
+## Vehicle History — گاڑی کا الگ ریکارڈ
+
+**Vehicle History** ہر گاڑی کا الگ ریکارڈ رکھنے کے لیے ہے۔ اس کا **Accountancy** سے کوئی تعلق نہیں اور یہ آمدنی، اخراجات، انوائس، کسٹمر یا پروجیکٹ لاگت نہیں بناتا۔
+
+### گاڑی شامل کریں
+**Main Menu** سے **Vehicle History** کھولیں اور **Add New Vehicle** منتخب کریں۔ گاڑی کا نام اور رجسٹریشن نمبر درج کریں۔ Make، Model، Year، VIN، Fuel، Colour، موجودہ Mileage اور واضح Cover Photo شامل کریں۔ **Save Vehicle** دبائیں۔
+
+### گاڑی کا خلاصہ
+گاڑی کا کارڈ کھول کر موجودہ Mileage، آخری Service، Insurance ختم ہونے کی تاریخ اور MOT کی تاریخ دیکھیں۔ معلومات درست کرنے کے لیے **Edit Details** استعمال کریں۔
+
+### سروس کی تاریخ
+**Service History** کھولیں اور **Add Service** منتخب کریں۔ تاریخ، Mileage، Garage یا Mechanic، کیے گئے کام اور Notes درج کریں۔ Invoice یا Receipt تصویر یا PDF کی صورت میں منسلک کریں۔ اگلی سروس کی تاریخ یا Mileage معلوم ہو تو وہ بھی درج کریں۔
+
+### Mileage Log
+تاریخ اور Odometer Reading محفوظ کریں۔ پرانی ریڈنگز تاریخ میں رہتی ہیں۔ موجودہ Mileage صرف اس وقت بدلے گا جب نئی ریڈنگ محفوظ موجودہ ریڈنگ سے کم نہ ہو۔
+
+### دستاویزات اور بیمہ
+Insurance Policy، Insurance Contract، MOT Certificate، V5C/Registration، Purchase Contract، Warranty اور دوسری فائلیں اپ لوڈ کریں۔ ضرورت کے مطابق Issue Date، Expiry Date، Provider اور Policy Number درج کریں۔ فائل کھولنے یا ڈاؤن لوڈ کرنے کے لیے **View / Download** استعمال کریں۔
+
+### یاددہانیاں
+تاریخ، Mileage یا دونوں کے مطابق یاددہانی بنائیں۔ Service، MOT، Insurance Renewal، Road Tax، Tyres اور Warranty کے لیے استعمال کریں۔ کام مکمل ہونے پر **Mark Complete** کریں۔
+
+### تصاویر کی گیلری
+گاڑی، مرمت اور تبدیل کیے گئے پرزوں کی تصاویر اپ لوڈ کریں۔ Gallery کی تصویر کو مرکزی تصویر بنانے کے لیے **Set as cover** استعمال کریں۔
+
+### الگ محفوظ کرنا
+Vehicle History اس ڈیوائس پر اپنا الگ IndexedDB ڈیٹا بیس استعمال کرتا ہے، جو Accountancy ڈیٹا بیس سے الگ ہے۔ اہم گاڑی دستاویزات کا الگ Backup رکھیں۔ Site Data صاف کرنے یا ڈیوائس بدلنے سے مقامی فائلیں ضائع ہو سکتی ہیں۔
