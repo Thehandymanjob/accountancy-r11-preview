@@ -1403,3 +1403,6 @@
 - فقط Preview و مستندات آن تغییر می‌کنند؛ Production فعلاً بدون تغییر می‌ماند.
 - هیچ منطق حسابداری، IndexedDB، رکورد مالی، فاکتور، مشتری، Backup، Restore یا Factory Reset اجرا یا تغییر داده نمی‌شود.
 - **Build هدف:** `THA-273-R11-PREVIEW-20261129-R93`؛ آزمون Gate، Pages و iPhone Safari پس از آماده‌سازی PR انجام می‌شود.
+
+
+- **نتیجه انتشار Preview R93:** PR #139 ادغام شد؛ commit نهایی `86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9`. Version Authority Gate پس از ادغام PASS (run `46258869808`) و GitHub Pages Build/Deploy/Report PASS (run `46258869196`). همه ۲۴ فایل پین‌شده بررسی شدند. آزمایش iPhone Safari برای چک‌باکس و Settings هنوز منتظر تأیید کاربر است؛ Production تغییر نکرده است.
