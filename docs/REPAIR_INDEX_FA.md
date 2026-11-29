@@ -102,3 +102,9 @@
 - PR #121 merged to Preview main; Version Authority Gate PASS on PR head and merge commit; GitHub Pages build/deploy PASS.
 - Six Settings cards and the User Guide language selector are connected to seven completed 11-language help entries. Runtime R69.
 - iPhone Safari verification remains pending. Production and financial/IndexedDB data unchanged.
+
+
+## R92 — اصلاح چیدمان دوجهته User Guide فارسی
+- عنوان فصل‌ها به شماره، عنوان و نشانگر مستقل تقسیم شد تا ترتیب RTL/LTR و فلش باز/بسته ثابت بماند.
+- متن لاتین داخل پاراگراف‌ها و مراحل فارسی با عنصر bdi و جهت LTR ایزوله می‌شود؛ کدها نیز LTR هستند.
+- متن و ترجمه فصل‌ها و منطق برنامه تغییر نمی‌کنند. تغییر Preview-only است؛ Gate، Pages و آزمایش iPhone Safari باید PASS شوند.
