@@ -48,7 +48,7 @@
     "stopOnAnyMismatch": true,
     "doNotChangeCanonicalUrls": true
   },
-  "note": "Preview R89 stages the simplified 12-chapter User Guide in all 11 supported guide languages. Static checks PASS. Version Authority Gate, Preview Pages deployment and iPhone Safari verification are pending. The guide content change does not alter accounting data, IndexedDB, business workflows or Production.",
+  "note": "Preview R89 User Guide is merged and deployed to GitHub Pages in all 11 supported languages, with 12 chapters per language. Version Authority Gate and Pages deployment PASS. iPhone Safari verification remains pending. Production and financial/IndexedDB data remain untouched.",
   "operatingProcedure": {
     "purpose": "Mandatory operating procedure for every future R11 application change. Read and follow this section before any repository or app modification.",
     "repositoryRoles": {
@@ -3927,25 +3927,26 @@
       "previewDevelopmentCommitSha": "c494373d2dbe76a3480775525f329d1bf80332b3",
       "previewPullRequestNumber": 131,
       "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/131",
-      "previewMergeCommitSha": "pending",
+      "previewMergeCommitSha": "3bd63f6a72171f2cf3ed5df57b6246d741b82afb",
       "versionAuthorityGate": {
         "result": "PASS",
-        "runId": 46204521458,
-        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46204521458",
-        "details": "R11 Version Authority Gate passed on PR #131 head c494373d2dbe76a3480775525f329d1bf80332b3. Repository, approved baseline, R89 identity, canonical URL, index SHA and all 24 pinned runtime assets validated."
+        "runId": 46204587715,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46204587715",
+        "details": "R11 Version Authority Gate passed on Preview main merge commit 3bd63f6a72171f2cf3ed5df57b6246d741b82afb; R89 identity and all 24 pinned runtime assets validated."
       },
       "staticChecks": {
         "result": "PASS",
         "details": "All 9 inline JavaScript blocks compile in V8. GUIDE_CONTENT parses successfully and contains exactly 11 supported languages × 12 non-empty chapters. English tax, Restore, Factory Reset, support-message and data-safety topics are present. HTML Build ID, canonical URL and SHA pins match."
       },
       "previewPagesDeployment": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": 46204586546,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46204586546",
+        "details": "GitHub Pages build, deploy and report-build-status completed successfully for Preview R89 merge commit 3bd63f6a72171f2cf3ed5df57b6246d741b82afb."
       },
       "userSafariTest": {
         "result": "not tested",
-        "details": "After Preview Pages deployment, user must verify language selection, chapter expansion/collapse, RTL/LTR rendering and mobile layout in iPhone Safari."
+        "details": "Awaiting user verification on iPhone Safari: language selection, chapter expand/collapse, RTL/LTR mixed text and mobile layout."
       },
       "userApproval": {
         "result": "authorized for Preview only",
