@@ -243,5 +243,5 @@ window.vhRestoreBackup=async function(file){
   alert('Vehicle History backup restored successfully. Accountancy data was not changed.');
  }catch(e){alert('Vehicle History backup could not be restored: '+e.message);}
 };
-window.THAVehicleHistoryV1=Object.freeze({database:DB_NAME,version:DB_VERSION,open:openDB,list:listVehicles,getBundle:bundle,stores:STORE_NAMES.slice(),isolated:true});
+window.THAVehicleHistoryV1=Object.freeze({version:'R95',database:DB_NAME,version:DB_VERSION,open:openDB,list:listVehicles,getBundle:bundle,stores:STORE_NAMES.slice(),isolated:true});
 })();
