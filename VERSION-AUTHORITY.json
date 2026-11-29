@@ -4243,33 +4243,39 @@
         "docs/REPAIR_HISTORY_FA.md",
         "docs/REPAIR_INDEX_FA.md"
       ],
-      "previewDevelopmentCommitSha": "pending",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
-      "previewMergeCommitSha": "pending",
+      "previewDevelopmentCommitSha": "4f013d15ee2e3826ae41bda788251352ca0b7162",
+      "previewPullRequestNumber": 143,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/143",
+      "previewMergeCommitSha": "894c163cd2547f5203a2aee17849e2d85acfbd6a",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": "46279319934",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46279319934",
+        "postMerge": {
+          "result": "PASS",
+          "runId": "46279381319",
+          "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46279381319"
+        }
       },
       "staticChecks": {
-        "result": "pending",
-        "details": "PR Gate previously found an inline quote error in the Restore Backup file input handler. The handler has been corrected; rerun node --check for all three modules and the full 28-asset Version Authority Gate before merge."
+        "result": "PASS",
+        "details": "node --check passed for all three Vehicle History JavaScript modules. The R11 Version Authority Gate validated the approved repository, branch, baseline, R95 Build ID, canonical URL and all 28 runtime asset pins. Source review confirms backup format tha-vehicle-history-backup-v1 serializes all six stores and Blob attachments; restore validates IDs and vehicle references, confirms replacement, and writes only the independent tha_vehicle_history_v1 stores in one transaction. No Accountancy storage calls are made."
       },
       "previewPagesDeployment": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": "46279381044",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46279381044",
+        "details": "Preview R95 GitHub Pages build, deploy and report-build-status all completed successfully on merge commit 894c163cd2547f5203a2aee17849e2d85acfbd6a."
       },
       "userSafariTest": {
         "result": "not tested",
-        "details": "R95 requires iPhone Safari testing of Export Backup, file saved to Files, Restore Backup confirmation, and verification that only Vehicle History data is replaced and all photos/PDF attachments remain readable."
+        "details": "Awaiting iPhone Safari verification of adding/editing a vehicle, photo upload, service record and invoice, mileage history, insurance/document upload and replacement, reminders, gallery, Export Backup to Files, Restore Backup confirmation and attachment integrity, and all 11 User Guide languages/contextual Help."
       },
       "userApproval": {
         "result": "approved for Preview implementation",
-        "details": "This is an addition to the user-approved Vehicle History Preview implementation. Production promotion remains unauthorized."
+        "details": "User approved the Vehicle History proposal and instructed implementation in Preview. R95 adds the independent backup/restore safeguard. This does not authorize Production promotion."
       },
-      "productionPromotionStatus": "not authorized — Preview only",
+      "productionPromotionStatus": "not authorized — Preview R95 only; wait for iPhone Safari verification and separate explicit Production approval",
       "productionPullRequestUrl": "not applicable",
       "productionCommitSha": "not applicable",
       "previewBuildId": "THA-273-R11-PREVIEW-20261129-R95",

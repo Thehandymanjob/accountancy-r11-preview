@@ -1459,3 +1459,14 @@
 - پیش از Restore تأیید صریح نمایش داده می‌شود. متن هشدار روشن می‌کند که فقط Vehicle History جایگزین می‌شود و داده‌های Accountancy تغییر نمی‌کنند.
 - راهنمای پشتیبان‌گیری و بازیابی در هر ۱۱ زبان User Guide و contextual Help اضافه شد.
 - **Build هدف:** `THA-273-R11-PREVIEW-20261129-R95`. PR/Gate/Pages/Safari برای R95 هنوز pending هستند؛ Production دست‌نخورده است.
+
+
+### نتیجه انتشار Preview R95 — Backup/Restore مستقل
+- PR #143 ادغام شد؛ merge commit: `894c163cd2547f5203a2aee17849e2d85acfbd6a`.
+- `node --check` برای هر سه فایل JavaScript جدید PASS شد.
+- Version Authority Gate روی PR head PASS: [run 46279319934](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46279319934).
+- Version Authority Gate پس از ادغام PASS: [run 46279381319](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46279381319)؛ تمام ۲۸ فایل runtime پین‌شده معتبر هستند.
+- GitHub Pages Build، Deploy و Report PASS: [run 46279381044](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46279381044).
+- Build ID: `THA-273-R11-PREVIEW-20261129-R95`؛ [آدرس Preview R95](https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R95).
+- Export/Restore مستقل شامل شش Object Store و Blobهای عکس/PDF است؛ Restore با تأیید صریح فقط دیتابیس Vehicle History را جایگزین می‌کند.
+- آزمایش واقعی Safari آیفون برای Export، Restore، فایل‌ها و تمام صفحات هنوز pending است. Production R14 و اطلاعات مالی بدون تغییر مانده‌اند.

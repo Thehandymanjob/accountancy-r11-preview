@@ -21,7 +21,7 @@
 | عنوان بخش‌ها یا جدول‌ها در PDF گزارش کامل پروژه از محتوای مربوط جدا می‌شود | [PRJ-PDF-001](./REPAIR_HISTORY_FA.md#prj-pdf-001--صفحه‌بندی-گزارش-کامل-پروژه-و-جلوگیری-از-جداافتادن-عنوان-بخشها) | صفحه‌بندی مستقل html2pdf در Project Workspace؛ h3/h4، خلاصه بخش، thead و ردیف‌های جدول |
 
 | دکمه Factory Reset پیش از تأیید واقعی همه پیش‌نیازها فعال می‌شود یا فایل Snapshot/Import اعتبارسنجی نمی‌شود | [SEC-RESET-001](./REPAIR_HISTORY_FA.md#sec-reset-001--گردشکار-factory-reset-ناقص-است-و-دکمه-نهایی-زودهنگام-فعال-میشود) | R1/R2 در Preview development؛ native HTML و reset runtime fail-closed؛ هش Snapshot مطابق قرارداد Recovery اصلاح شد؛ R45 Version Authority Gate PASS. Pages deploy و Safari pending هستند. |
-| افزودن Vehicle History برای خودرو، سرویس، مایلج، بیمه/مدارک، یادآوری، گالری و Backup/Restore مستقل | [VEH-001](./REPAIR_HISTORY_FA.md#veh-001--vehicle-history-workspace-r94) | R94 منتشر شد؛ R95 پشتیبان‌گیری JSON مستقل با Blobها و Restore تراکنشی شش Object Store اضافه می‌کند؛ ۱۱ زبان؛ R95 Gate/Deploy/Safari pending؛ Production بدون تغییر |
+| افزودن Vehicle History برای خودرو، سرویس، مایلج، بیمه/مدارک، یادآوری، گالری و Backup/Restore مستقل | [VEH-001](./REPAIR_HISTORY_FA.md#veh-001--vehicle-history-workspace-r94) | R94/R95 در Preview منتشر شدند؛ ۲۸ pin، JS syntax، Gate و Pages PASS؛ Backup/Restore شش-store با Blobها؛ iPhone Safari pending؛ Production بدون تغییر |
 
 ## قاعده نگهداری بدون تکرار
 
