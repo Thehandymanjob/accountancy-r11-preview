@@ -14,6 +14,12 @@ jobs:
     name: R11 Version Authority Gate
     runs-on: ubuntu-latest
     steps:
+      - name: Validate Vehicle History JavaScript syntax
+        run: |
+          set -euo pipefail
+          node --check v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js
+          node --check v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js
+          node --check v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js
       - name: Check out repository history
         uses: actions/checkout@v4
         with:
@@ -52,7 +58,7 @@ jobs:
           for (const key of canonicalUrl.searchParams.keys()) if (!['build','utm_source'].includes(key)) fail('unexpected canonical URL parameter: ' + key);
           if (canonicalUrl.searchParams.has('utm_source') && canonicalUrl.searchParams.get('utm_source') !== 'chatgpt.com') fail('unexpected canonical URL source');
           if (app.approvedBaseCommitSha !== approvedBaseline) fail('approved R11 baseline mismatch');
-          if (!app.files || typeof app.files !== 'object' || Object.keys(app.files).length !== 24) fail('runtime asset pin list must contain exactly 22 files');
+          if (!app.files || typeof app.files !== 'object' || Object.keys(app.files).length !== 28) fail('runtime asset pin list must contain exactly 28 files');
           if (app.files[appPath] !== app.indexBlobSha) fail('index blob SHA does not match runtime asset pin');
           if (process.env.EVENT_NAME === 'pull_request' && process.env.PR_BASE !== 'main') fail('PR base is not main');
           if (process.env.EVENT_NAME === 'push' && process.env.REF_NAME !== 'main') fail('push target is not main');
