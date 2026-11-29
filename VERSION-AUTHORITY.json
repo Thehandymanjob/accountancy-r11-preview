@@ -4163,33 +4163,39 @@
         "docs/REPAIR_INDEX_FA.md",
         "VERSION-AUTHORITY.json"
       ],
-      "previewDevelopmentCommitSha": "pending",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
-      "previewMergeCommitSha": "pending",
+      "previewDevelopmentCommitSha": "556be9afd74b2a3837b2602a985bef0106dc1243",
+      "previewPullRequestNumber": 141,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/141",
+      "previewMergeCommitSha": "882021e2989049829effc704a798252e3db6d0a6",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": "46278683826",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46278683826",
+        "postMerge": {
+          "result": "PASS",
+          "runId": "46278721378",
+          "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46278721378"
+        }
       },
       "staticChecks": {
         "result": "PASS",
-        "details": "Initial source assertions PASS: unique Main Menu entry and app root; separate tha_vehicle_history_v1 IndexedDB with six object stores; no Accountancy storage API calls; vehicle, service, mileage, documents, reminders and photo gallery flows; Help extension loads before Help Runtime; 11-language User Guide extension loads after renderer; all 11 guide reference documents updated; Version Authority has 28 exact asset pins; Gate workflow adds node --check for the three new JavaScript modules. Final PR Gate and browser tests remain pending."
+        "details": "The R94 PR workflow ran node --check successfully on tha-vehicle-history-v1.js, tha-vehicle-help-content-v1.js and tha-vehicle-guide-extension-v1.js. The R11 Version Authority Gate validated the repository, branch, approved baseline, Build ID, canonical URL and all 28 pinned runtime assets. Source review confirmed the new database name and six stores are independent of Accountancy; the Main Menu entry, workspace root, Help script order and 11-language guide wiring are present."
       },
       "previewPagesDeployment": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": "46278720895",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46278720895",
+        "details": "Preview R94 GitHub Pages build, deploy and report-build-status jobs all completed successfully on merge commit 882021e2989049829effc704a798252e3db6d0a6."
       },
       "userSafariTest": {
         "result": "not tested",
-        "details": "Awaiting Preview R94 test on iPhone Safari: add/edit vehicle and photo; service record and invoice upload; mileage history; insurance/document upload and replacement; reminders; photo gallery; User Guide language rendering and contextual Help."
+        "details": "Awaiting user verification on iPhone Safari. Test add/edit vehicle and cover photo; service record and invoice upload; mileage history; document upload and file replacement; reminders; gallery; all User Guide languages and contextual Help."
       },
       "userApproval": {
-        "result": "pending",
-        "details": "User approved the proposed Vehicle History feature and requested implementation in Preview; Production promotion not approved."
+        "result": "approved",
+        "details": "User approved the Vehicle History proposal and instructed implementation in Preview. This approval does not authorize Production promotion."
       },
-      "productionPromotionStatus": "not authorized — Preview only",
+      "productionPromotionStatus": "not authorized — Preview only; await user Safari verification and separate explicit Production approval",
       "productionPullRequestUrl": "not applicable",
       "productionCommitSha": "not applicable",
       "previewBuildId": "THA-273-R11-PREVIEW-20261129-R94",
