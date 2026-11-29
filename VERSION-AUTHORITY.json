@@ -3968,8 +3968,8 @@
         "docs/REPAIR_HISTORY_FA.md"
       ],
       "previewDevelopmentCommitSha": "6b80736ad790498410290a33dfacaf587e545bce",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
+      "previewPullRequestNumber": 133,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/133",
       "previewMergeCommitSha": "pending",
       "versionAuthorityGate": {
         "result": "pending",
@@ -3977,8 +3977,8 @@
         "url": "pending"
       },
       "staticChecks": {
-        "result": "pending",
-        "details": "Pending V8 syntax checks, runtime assertions, manifest pin verification and R11 Version Authority Gate."
+        "result": "partial PASS",
+        "details": "Focused source assertions PASS: redundant full-guide action removed; Close retained; internal fallback retained; Help runtime cache version and R90 app identity updated. V8 compilation and complete pinned-asset verification remain pending the Version Authority workflow."
       },
       "previewPagesDeployment": {
         "result": "pending",
