@@ -1340,3 +1340,17 @@
 - Build ID: `THA-273-R11-PREVIEW-20261129-R89`؛ [آدرس Preview](https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R89).
 - تست واقعی iPhone Safari هنوز انجام نشده است؛ انتخاب زبان، باز و بسته شدن فصل‌ها، نمایش متن ترکیبی RTL/LTR و چیدمان موبایل باید توسط کاربر بررسی شود.
 - Production و داده‌های مالی/IndexedDB بدون تغییر باقی مانده‌اند.
+
+
+#### بازنگری R90 — حذف دکمه تکراری باز کردن راهنمای کامل از پنجره‌های Help
+
+- **تاریخ:** 2026-11-29
+- **نوع تغییر:** ادامه همان پرونده `HELP-GUIDE-001`؛ پرونده تکراری ایجاد نشد.
+- **علت و دامنه:** پنجره راهنمای زمینه‌ای هر کنترل در پایین خود دو اقدام داشت: `Open full User Guide` و `Close`. کاربر تأیید کرد اقدام اول تکراری و غیرضروری است.
+- **اصلاح R90:** دکمه `Open full User Guide` از تمام پنجره‌های راهنمای زمینه‌ای حذف شد؛ فقط `Close` باقی می‌ماند. متن شش‌بخشی راهنمای اختصاصی هر کنترل، شناسه‌های Help، دکمه‌های `?`، محتوای کامل ۱۲ فصل User Guide، انتخاب زبان و مسیر fallback داخلی برای مورد بدون محتوای قابل انتشار حفظ شدند.
+- **فایل‌های تغییرکرده:** `v273-isolated-test/r11-income-prefix-repair-20261114/index.html`، `v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js`، `VERSION-AUTHORITY.json`، `docs/REPAIR_INDEX_FA.md` و `docs/REPAIR_HISTORY_FA.md`.
+- **Build ID هدف:** `THA-273-R11-PREVIEW-20261129-R90`؛ **Canonical URL هدف:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R90`.
+- **Commit کد در development:** `6b80736ad790498410290a33dfacaf587e545bce`؛ commit تغییر runtime: `e4c8185153168575a4cc05f64f2a7fdd5be51ffe`.
+- **Static checks / Gate / PR / Pages:** pending؛ نتیجه فقط پس از مشاهده مستقیم ثبت خواهد شد.
+- **iPhone Safari:** not tested؛ پس از انتشار باید پنجره‌های راهنمای زمینه‌ای باز شوند، فقط Close دیده شود و بسته‌شدن پنجره و محتوای توضیحات بررسی شود.
+- **Production و داده‌ها:** Production، منطق حسابداری، IndexedDB، LocalStorage، Backup، Restore و داده‌های مالی تغییر نکرده‌اند؛ ارتقا به Production مجاز نیست.
