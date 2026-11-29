@@ -1406,3 +1406,34 @@
 
 
 - **نتیجه انتشار Preview R93:** PR #139 ادغام شد؛ commit نهایی `86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9`. Version Authority Gate پس از ادغام PASS (run `46258869808`) و GitHub Pages Build/Deploy/Report PASS (run `46258869196`). همه ۲۴ فایل پین‌شده بررسی شدند. آزمایش iPhone Safari برای چک‌باکس و Settings هنوز منتظر تأیید کاربر است؛ Production تغییر نکرده است.
+
+
+## VEH-001 — Vehicle History workspace (R94)
+
+### هدف و محدوده
+- افزودن یک فضای مستقل با نام **Vehicle History** به Main Menu برای نگهداری سوابق خودروهای شخصی/کاری.
+- هر خودرو دارای پروفایل، عکس اصلی، پلاک، سازنده، مدل، سال، VIN، نوع سوخت، رنگ و مایلج فعلی است.
+- صفحات خودرو جدا هستند: **Overview**, **Service History**, **Mileage Log**, **Documents**, **Reminders** و **Photo Gallery**.
+- Service History تاریخ، مایلج، تعمیرگاه/مکانیک، کارهای انجام‌شده، یادداشت و فاکتور/رسید عکس یا PDF را نگه می‌دارد. مایلج سرویس نیز در Mileage Log ثبت می‌شود.
+- Documents مدارک بیمه، قرارداد بیمه، MOT، V5C، قرارداد خرید، گارانتی، فاکتورها و فایل‌های تصویری/PDF را نگه می‌دارد. امکان جایگزینی فایل مدرک بدون حذف مشخصات آن وجود دارد.
+- Reminders بر اساس تاریخ و/یا مایلج برای سرویس، MOT، بیمه، Road Tax، تایر و گارانتی ثبت می‌شوند.
+- Photo Gallery عکس خودرو، تعمیرات و قطعات را نگه می‌دارد و می‌تواند عکس اصلی خودرو را تغییر دهد.
+
+### مرز داده و ایمنی
+- دیتابیس مستقل مرورگر: `tha_vehicle_history_v1` با object storeهای جدا برای vehicles، services، mileage، documents، reminders و photos.
+- فایل‌های عکس و PDF به‌صورت Blob در همان دیتابیس مستقل نگهداری می‌شوند؛ هیچ کپی یا نوشتنی به IndexedDB حسابداری انجام نمی‌شود.
+- هیچ اتصال، محاسبه یا ثبت خودکار در Accountancy، Income، Expenses، Invoices، Customers یا Projects وجود ندارد.
+- پاک‌کردن داده‌های سایت یا تعویض دستگاه می‌تواند فایل‌های محلی را از بین ببرد؛ پشتیبان‌گیری مستقل باید قبل از استفاده واقعی به‌عنوان قابلیت بعدی تکمیل و آزمایش شود.
+- هیچ دیتابیس Production، رکورد مالی، شناسه، شماره فاکتور، Backup یا Restore حسابداری تغییر نمی‌کند.
+
+### User Guide و Help
+- ورودی اصلی، فرم خودرو، زبانه‌های خودرو و اقدامات مهم دارای Help ID هستند و از موتور contextual Help موجود استفاده می‌کنند.
+- بخش کامل Vehicle History به User Guide در هر ۱۱ زبان افزوده می‌شود: en, fa, ar, ckb, kmr, tr, pl, ur, pa, prs, ps.
+- فایل‌های مرجع `docs/USER_GUIDE_*.md` نیز با توضیح‌های هم‌راستا به‌روز می‌شوند. زبان رابط برنامه همچنان انگلیسی و LTR است.
+- یادداشت کیفیت: بخش‌های قدیمی فایل Punjabi (PA) در بعضی فصل‌ها هنوز متن اردو دارند؛ این تغییر فقط بخش Vehicle History را به گورموخی نوشته و به معنای تأیید کامل ترجمه PA نیست.
+
+### تغییرات R94
+- Build هدف: `THA-273-R11-PREVIEW-20261129-R94`.
+- فایل‌های جدید: `tha-vehicle-history-v1.js`, `tha-vehicle-history.css`, `tha-vehicle-help-content-v1.js`, `tha-vehicle-guide-extension-v1.js`.
+- Version Authority Gate به ۲۸ فایل پین‌شده ارتقا می‌یابد و `node --check` برای سه فایل JavaScript جدید اجرا می‌شود.
+- وضعیت فعلی: کد و راهنما در Preview development آماده شده‌اند؛ PR، Gate، Pages deployment و iPhone Safari verification در انتظارند. Production دست‌نخورده است.
