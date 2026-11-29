@@ -117,3 +117,5 @@
 - Preview R93: شش کارت Settings، یک User Guide واحد، انتخاب زبان، چک‌باکس Help و Contact Us؛ مسیر فصل ۱۱ در ۱۱ زبان `Settings → User Guide` است.
 - Runtime Help فقط با انتخاب کاربر فعال می‌شود و در شروع برنامه خاموش است تا اسکن سراسری باعث هنگ نشود.
 - Production تا تأیید R93 در iPhone Safari دست‌نخورده می‌ماند. کیفیت Punjabi (PA) هنوز نیازمند بازنویسی گورموخی است.
+
+- **R93 وضعیت:** Preview منتشر شد؛ PR #139 Merge، Gate PASS و Pages Deploy PASS. تأیید عملکرد چک‌باکس و چیدمان Settings در iPhone Safari باقی مانده است. Production دست‌نخورده است.
