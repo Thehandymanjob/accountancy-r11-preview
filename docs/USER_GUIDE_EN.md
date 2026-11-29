@@ -523,3 +523,32 @@ Do not include passwords, full bank details or personal/customer information tha
 5. If app behaviour changes, verify the workflow before changing this guide. Then update the translations to match.
 
 6. Use plain, practical English for builders and handymen. Keep sentences short and explain each job in clear steps. Keep the exact English button and menu names. Do not shorten safety warnings.
+
+
+## Vehicle History — separate vehicle records
+
+Vehicle History is a separate area for keeping records for each vehicle. It does not connect to Accountancy and does not create income, expenses, invoices, customers or project costs.
+
+### Add a vehicle
+Open **Vehicle History** from the Main Menu and select **Add New Vehicle**. Enter the vehicle name and registration number. Add the make, model, year, VIN, fuel type, colour, current mileage and a clear cover photo. Select **Save Vehicle**.
+
+### Vehicle Overview
+Open a vehicle card to review its current mileage, last recorded service, insurance expiry and MOT expiry. Use **Edit Details** to correct the vehicle profile.
+
+### Service History
+Open **Service History** and select **Add Service**. Enter the date, mileage, garage or mechanic, work completed and notes. Attach an invoice or receipt as an image or PDF. Add the next service date or mileage when known.
+
+### Mileage Log
+Save the date and odometer reading. Earlier readings remain in the history. The current mileage is updated only when the new reading is not lower than the saved current reading.
+
+### Documents and Insurance
+Upload insurance policies, insurance contracts, MOT certificates, V5C/registration documents, purchase contracts, warranties and other files. Add issue and expiry dates, provider and policy number where relevant. Use **View / Download** to retrieve a saved file.
+
+### Reminders
+Add a reminder by date, mileage or both. Use it for servicing, MOT, insurance renewal, Road Tax, tyres or warranty dates. Select **Mark Complete** after the task is done.
+
+### Photo Gallery
+Upload photos of the vehicle, repairs and replaced parts. Use **Set as cover** to make a gallery photo the main vehicle photo.
+
+### Separate storage
+Vehicle History uses its own IndexedDB database on this device. It is separate from the Accountancy database. Keep independent backups of important vehicle documents. Clearing website data or changing devices can remove local files.
