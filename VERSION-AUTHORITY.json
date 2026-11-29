@@ -3924,15 +3924,15 @@
         "docs/USER_GUIDE_PRS.md",
         "docs/USER_GUIDE_PS.md"
       ],
-      "previewDevelopmentCommitSha": "d413df71b090344d6d147446aff933ce64a46d80",
+      "previewDevelopmentCommitSha": "c494373d2dbe76a3480775525f329d1bf80332b3",
       "previewPullRequestNumber": 131,
       "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/131",
       "previewMergeCommitSha": "pending",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending",
-        "details": "R89 Gate must validate the new app identity and all 24 pinned runtime assets."
+        "result": "PASS",
+        "runId": 46204521458,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46204521458",
+        "details": "R11 Version Authority Gate passed on PR #131 head c494373d2dbe76a3480775525f329d1bf80332b3. Repository, approved baseline, R89 identity, canonical URL, index SHA and all 24 pinned runtime assets validated."
       },
       "staticChecks": {
         "result": "PASS",
