@@ -76,3 +76,5 @@
 .tha-vh .vh-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 @media(max-width:600px){.tha-vh{padding:10px 0 24px}.tha-vh .vh-list{grid-template-columns:1fr}.tha-vh .vh-hero{padding:19px;border-radius:18px}.tha-vh .vh-panel{padding:13px;border-radius:15px}.tha-vh .vh-grid{grid-template-columns:1fr}.tha-vh .vh-field.full{grid-column:auto}.tha-vh .vh-detail-hero{grid-template-columns:90px minmax(0,1fr);gap:11px;padding:10px}.tha-vh .vh-detail-photo{width:90px;height:76px}.tha-vh .vh-detail-name{font-size:17px}.tha-vh .vh-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tha-vh .vh-stat{padding:10px}.tha-vh .vh-stat strong{font-size:15px}.tha-vh .vh-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:700px){.tha-vh .vh-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+#appLauncher[hidden]{display:none!important}
