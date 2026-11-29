@@ -1437,3 +1437,16 @@
 - فایل‌های جدید: `tha-vehicle-history-v1.js`, `tha-vehicle-history.css`, `tha-vehicle-help-content-v1.js`, `tha-vehicle-guide-extension-v1.js`.
 - Version Authority Gate به ۲۸ فایل پین‌شده ارتقا می‌یابد و `node --check` برای سه فایل JavaScript جدید اجرا می‌شود.
 - وضعیت فعلی: کد و راهنما در Preview development آماده شده‌اند؛ PR، Gate، Pages deployment و iPhone Safari verification در انتظارند. Production دست‌نخورده است.
+
+
+### نتیجه انتشار Preview R94 — 2026-11-29
+- PR #141 در Preview main ادغام شد؛ merge commit: `882021e2989049829effc704a798252e3db6d0a6`.
+- سه فایل JavaScript جدید با `node --check` بررسی شدند؛ هر سه PASS.
+- Version Authority Gate روی PR head PASS: [run 46278683826](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46278683826).
+- Version Authority Gate پس از ادغام PASS: [run 46278721378](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46278721378). تمام ۲۸ فایل runtime پین‌شده تطبیق داده شدند.
+- GitHub Pages Build، Deploy و Report Build Status همگی PASS: [run 46278720895](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46278720895).
+- Build ID: `THA-273-R11-PREVIEW-20261129-R94`؛ [آدرس Preview](https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R94).
+- دیتابیس مستقل `tha_vehicle_history_v1` و شش Object Store آن در کد تعریف شده‌اند؛ تست واقعی persistence و فایل‌ها در iPhone Safari هنوز انجام نشده است.
+- User Guide و contextual Help برای ۱۱ زبان اضافه شده‌اند؛ آزمایش واقعی نمایش و تغییر زبان در Safari pending است.
+- Production R14، دیتابیس Production و اطلاعات مالی بدون تغییر مانده‌اند. ارتقا به Production مجاز نشده است.
+- محدودیت‌های شناخته‌شده: Backup/Restore مستقل Vehicle History و اعلان‌های پس‌زمینه هنوز پیاده‌سازی نشده‌اند؛ داده‌ها و فایل‌ها فعلاً محلی به همین مرورگر/دستگاه وابسته‌اند.
