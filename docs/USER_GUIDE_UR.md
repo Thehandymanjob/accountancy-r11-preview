@@ -370,3 +370,7 @@ Insurance Policy، Insurance Contract، MOT Certificate، V5C/Registration، Pur
 
 ### الگ محفوظ کرنا
 Vehicle History اس ڈیوائس پر اپنا الگ IndexedDB ڈیٹا بیس استعمال کرتا ہے، جو Accountancy ڈیٹا بیس سے الگ ہے۔ اہم گاڑی دستاویزات کا الگ Backup رکھیں۔ Site Data صاف کرنے یا ڈیوائس بدلنے سے مقامی فائلیں ضائع ہو سکتی ہیں۔
+
+
+### Vehicle History کا بیک اپ
+گاڑیوں کی فہرست میں **Export Backup** منتخب کریں تاکہ ایک JSON فائل ڈاؤن لوڈ ہو جس میں Vehicle History کے تمام ریکارڈ اور منسلک تصاویر/PDF شامل ہوں۔ فائل محفوظ جگہ رکھیں۔ **Restore Backup** اس ڈیوائس کے تمام موجودہ Vehicle History ریکارڈ اور منسلک فائلوں کو منتخب بیک اپ سے بدل دیتا ہے۔ Accountancy کا ڈیٹا تبدیل نہیں ہوتا۔ بحالی کی تصدیق سے پہلے بیک اپ فائل چیک کریں۔
