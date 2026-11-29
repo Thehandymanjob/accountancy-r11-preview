@@ -274,7 +274,7 @@ Company Contracts & Jobs کے Payments اور Expenses اسی حصے میں رہ
 
 ### User Guide کی زبان
 
-1. **Settings → Help** کھولیں۔
+1. **Settings → User Guide** کھولیں۔
 2. **User Guide language** کھولیں۔
 3. زبان منتخب کریں اور Save confirmation کا انتظار کریں۔
 4. **User Guide** کھولیں۔

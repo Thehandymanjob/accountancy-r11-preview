@@ -270,7 +270,7 @@ Nav û navnîşana xerîdar, bihayê giştî û şertên dayînê kontrol bikin.
 PIN ya kartê an şîfreya bankê ya serhêl tu carî nenivîsin. Logo dikare heta 1 MB be; mezinahiya pêşniyarkirî 600 × 300 px e.
 
 ### Zimanê User Guide
-**Settings → Help** vekin, **User Guide language** hilbijêrin û zimanê xwe hilbijêrin. Paşê **User Guide** vekin. Ev tenê zimanê rêberê diguherîne; menu û formên sepanê bi English dimînin.
+**Settings → User Guide** vekin, **User Guide language** hilbijêrin û zimanê xwe hilbijêrin. Paşê **User Guide** vekin. Ev tenê zimanê rêberê diguherîne; menu û formên sepanê bi English dimînin.
 
 ### Software Update
 **Settings → Software Update** vekin û guherto/Build kontrol bikin. Di builda ceribandinê ya niha de **Check for Updates** û **Update Now** neçalak in. Nûkirinê bi zorê nekin.

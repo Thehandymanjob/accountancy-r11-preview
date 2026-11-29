@@ -270,7 +270,7 @@ Müşteri adını ve adresini, toplam fiyatı ve ödeme şartlarını kontrol ed
 Kart PIN'inizi veya internet bankacılığı şifrenizi asla yazmayın. Logo en fazla 1 MB olabilir; önerilen boyut 600 × 300 px'tir.
 
 ### User Guide dili
-**Settings → Help** açın, **User Guide language** seçin ve dilinizi belirleyin. Sonra **User Guide** açın. Bu yalnızca rehberin dilini değiştirir; uygulama menüleri ve formları İngilizce kalır.
+**Settings → User Guide** açın, **User Guide language** seçin ve dilinizi belirleyin. Sonra **User Guide** açın. Bu yalnızca rehberin dilini değiştirir; uygulama menüleri ve formları İngilizce kalır.
 
 ### Software Update
 **Settings → Software Update** açıp sürüm ve Build bilgisini kontrol edin. Mevcut test Build'inde **Check for Updates** ve **Update Now** devre dışıdır. Güncellemeyi zorlamayın.

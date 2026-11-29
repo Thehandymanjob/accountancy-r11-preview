@@ -428,7 +428,7 @@ The current form accepts common image formats and optimises the logo to a maximu
 
 ### Change the User Guide language
 
-1. Open **Settings → Help**.
+1. Open **Settings → User Guide**.
 2. Open **User Guide language**.
 3. Select the language you want.
 4. Wait for the saved-status message.
@@ -521,3 +521,5 @@ Do not include passwords, full bank details or personal/customer information tha
 3. Keep button labels and menu names in English so users can find them in the English app.
 4. A translation is not complete until all 12 chapters have been translated and checked against this English guide.
 5. If app behaviour changes, verify the workflow before changing this guide. Then update the translations to match.
+
+6. Use plain, practical English for builders and handymen. Keep sentences short and explain each job in clear steps. Keep the exact English button and menu names. Do not shorten safety warnings.

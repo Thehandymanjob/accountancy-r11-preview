@@ -270,7 +270,7 @@ Sprawdź nazwę i adres klienta, cenę całkowitą oraz warunki płatności. Otw
 Nigdy nie wpisuj PIN-u karty ani hasła do bankowości internetowej. Logo może mieć maksymalnie 1 MB; zalecany rozmiar to 600 × 300 px.
 
 ### Język User Guide
-Otwórz **Settings → Help**, wybierz **User Guide language** i ustaw język. Następnie otwórz **User Guide**. Zmienia się tylko język poradnika; menu i formularze aplikacji pozostają po angielsku.
+Otwórz **Settings → User Guide**, wybierz **User Guide language** i ustaw język. Następnie otwórz **User Guide**. Zmienia się tylko język poradnika; menu i formularze aplikacji pozostają po angielsku.
 
 ### Software Update
 Otwórz **Settings → Software Update** i sprawdź wersję oraz Build. W obecnej testowej wersji **Check for Updates** i **Update Now** są wyłączone. Nie wymuszaj aktualizacji.
