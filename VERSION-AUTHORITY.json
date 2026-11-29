@@ -48,7 +48,7 @@
     "stopOnAnyMismatch": true,
     "doNotChangeCanonicalUrls": true
   },
-  "note": "Preview R89 User Guide is merged and deployed to GitHub Pages in all 11 supported languages, with 12 chapters per language. Version Authority Gate and Pages deployment PASS. iPhone Safari verification remains pending. Production and financial/IndexedDB data remain untouched.",
+  "note": "Preview R90 contextual Help change is merged and deployed to GitHub Pages. Version Authority Gate and Pages deployment PASS. iPhone Safari verification remains pending. Production and financial/IndexedDB data remain untouched.",
   "operatingProcedure": {
     "purpose": "Mandatory operating procedure for every future R11 application change. Read and follow this section before any repository or app modification.",
     "repositoryRoles": {
@@ -3970,28 +3970,30 @@
       "previewDevelopmentCommitSha": "6b80736ad790498410290a33dfacaf587e545bce",
       "previewPullRequestNumber": 133,
       "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/133",
-      "previewMergeCommitSha": "pending",
+      "previewMergeCommitSha": "195c911c1e45fda3245333d813226cfae433e406",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": 46208325611,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46208325611",
+        "details": "Post-merge R11 Version Authority Gate passed on Preview main merge commit 195c911c1e45fda3245333d813226cfae433e406. Repository, R90 identity, approved baseline ancestry and all 24 pinned runtime assets validated."
       },
       "staticChecks": {
-        "result": "partial PASS",
-        "details": "Focused source assertions PASS: redundant full-guide action removed; Close retained; internal fallback retained; Help runtime cache version and R90 app identity updated. V8 compilation and complete pinned-asset verification remain pending the Version Authority workflow."
+        "result": "PASS",
+        "details": "Focused source assertions passed before merge. Post-merge Version Authority Gate validated the exact R90 identity and all 24 pinned runtime assets. No browser or iPhone Safari functional test is claimed."
       },
       "previewPagesDeployment": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": 46208325008,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46208325008",
+        "details": "GitHub Pages build, report-build-status and deploy jobs all completed successfully for Preview main merge commit 195c911c1e45fda3245333d813226cfae433e406."
       },
       "userSafariTest": {
         "result": "not tested",
-        "details": "Awaiting user verification of contextual Help dialogs on iPhone Safari after Preview deployment."
+        "details": "Awaiting user verification of contextual Help dialog on iPhone Safari and confirmation that the full 12-chapter User Guide remains accessible from Settings."
       },
       "userApproval": {
         "result": "authorized for Preview only",
-        "details": "User requested removal and instructed continuation. No Production promotion authorized."
+        "details": "User requested this Preview-only change. Safari verification and Production promotion have not been approved."
       },
       "productionPromotionStatus": "not authorized",
       "productionPullRequestUrl": "not applicable",
