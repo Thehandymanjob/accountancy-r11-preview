@@ -48,7 +48,7 @@
     "stopOnAnyMismatch": true,
     "doNotChangeCanonicalUrls": true
   },
-  "note": "Preview R89 stages the simplified 12-chapter User Guide in all 11 supported guide languages. The guide content is text-only; app data, IndexedDB, accounting workflows, backups and Production remain unchanged. Version Authority Gate, Preview Pages deployment and iPhone Safari verification are pending.",
+  "note": "Preview R89 stages the simplified 12-chapter User Guide in all 11 supported guide languages. Static checks PASS. Version Authority Gate, Preview Pages deployment and iPhone Safari verification are pending. The guide content change does not alter accounting data, IndexedDB, business workflows or Production.",
   "operatingProcedure": {
     "purpose": "Mandatory operating procedure for every future R11 application change. Read and follow this section before any repository or app modification.",
     "repositoryRoles": {
@@ -3924,7 +3924,7 @@
         "docs/USER_GUIDE_PRS.md",
         "docs/USER_GUIDE_PS.md"
       ],
-      "previewDevelopmentCommitSha": "pending",
+      "previewDevelopmentCommitSha": "d413df71b090344d6d147446aff933ce64a46d80",
       "previewPullRequestNumber": 131,
       "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/131",
       "previewMergeCommitSha": "pending",
@@ -3935,8 +3935,8 @@
         "details": "R89 Gate must validate the new app identity and all 24 pinned runtime assets."
       },
       "staticChecks": {
-        "result": "pending",
-        "details": "Pending full inline JavaScript compilation and 11-language / 12-chapter content assertions on the final PR head."
+        "result": "PASS",
+        "details": "All 9 inline JavaScript blocks compile in V8. GUIDE_CONTENT parses successfully and contains exactly 11 supported languages × 12 non-empty chapters. English tax, Restore, Factory Reset, support-message and data-safety topics are present. HTML Build ID, canonical URL and SHA pins match."
       },
       "previewPagesDeployment": {
         "result": "pending",
