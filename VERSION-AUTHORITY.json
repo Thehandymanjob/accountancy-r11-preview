@@ -4012,24 +4012,24 @@
       "previewDevelopmentCommitSha": "0d1736e1e350f9dc7ef4795ed0685ff13d7dfde8",
       "previewPullRequestNumber": "pending",
       "previewPullRequestUrl": "pending",
-      "previewMergeCommitSha": "pending",
+      "previewMergeCommitSha": "0debf15b23079df375a4b57a3874254fb731f5e4",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": "46256507526",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46256507526"
       },
       "staticChecks": {
         "result": "PASS",
-        "details": "All 9 inline JavaScript blocks compile with V8; focused assertions pass for R91 identity, embedded canonical URL, manifest/index SHA, Persian-only direction rules, and Kurdish Sorani/Kurmanji flag removal. Initial Version Authority Gate correctly blocked the stale embedded R90 canonical URL; corrected it to R91 and refreshed both SHA pins. Gate rerun pending."
+        "details": "All 9 inline JavaScript blocks compile with V8; focused assertions pass for R91 identity, embedded canonical URL, manifest/index SHA, Persian-only direction rules and Kurdish Sorani/Kurmanji flag removal. The first Gate caught an R90/R91 canonical URL mismatch; it was corrected and the subsequent PR Gate and post-merge Gate both passed, including all 24 runtime asset pins."
       },
       "previewPagesDeployment": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": "46256507169",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46256507169"
       },
       "userSafariTest": {
-        "result": "not tested",
-        "details": "Awaiting iPhone Safari verification that Persian explanatory notes and selected-language status read correctly, Arabic/other language layouts remain unchanged, and Kurdish options have no flags."
+        "result": "pending user verification",
+        "details": "R91 deployed successfully. Awaiting iPhone Safari confirmation that Persian lower explanatory text and selected-language status read correctly, Arabic/other language layouts remain unchanged, and Kurdish Sorani/Kurmanji options display without flags."
       },
       "userApproval": {
         "result": "authorized for Preview only",
