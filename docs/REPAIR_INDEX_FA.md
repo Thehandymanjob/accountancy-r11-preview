@@ -110,3 +110,10 @@
 - متن و ترجمه فصل‌ها و منطق برنامه تغییر نمی‌کنند. تغییر Preview-only است؛ Gate، Pages و آزمایش iPhone Safari باید PASS شوند.
 
 - **R92:** PR #137 ادغام شد؛ Gate پس از ادغام و GitHub Pages Deploy هر دو PASS. انتشار Preview انجام شد؛ آزمایش iPhone Safari هنوز نیازمند تأیید کاربر است.
+
+
+## R93 — Settings / User Guide
+- علت اختلاف Production R13: دو کارت Language و Help قدیمی باقی مانده بودند و چک‌باکس contextual Help و runtime آن منتقل نشده بودند.
+- Preview R93: شش کارت Settings، یک User Guide واحد، انتخاب زبان، چک‌باکس Help و Contact Us؛ مسیر فصل ۱۱ در ۱۱ زبان `Settings → User Guide` است.
+- Runtime Help فقط با انتخاب کاربر فعال می‌شود و در شروع برنامه خاموش است تا اسکن سراسری باعث هنگ نشود.
+- Production تا تأیید R93 در iPhone Safari دست‌نخورده می‌ماند. کیفیت Punjabi (PA) هنوز نیازمند بازنویسی گورموخی است.
