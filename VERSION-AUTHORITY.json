@@ -35,9 +35,9 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "701bc4d8a47f54d2a3443a8b8f7808023cf1dbd7",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "b0fc45c504a839b8e685c8093b721e93475e5a54",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history.css": "bfcebdd952c3f0515710553bebf91da2e7f90402",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js": "b778bc704ed5892c90bd84d8cc45a3e116b24154",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js": "67d72d27d0e63ef8c9083861cf35fe6657ab506c",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history.css": "a15403ca03bad5ffb4d2070f4b941c3b1ada67ea",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js": "bf13fa01650d802461989f165a8c4eaedc2ee2d3",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js": "f94431700fa497f42ea4713061bef2339541fb03",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js": "15d9c3bd7f4bbeaad67aeb387550b314ff8ec80b"
     }
   },
@@ -4174,7 +4174,7 @@
       },
       "staticChecks": {
         "result": "PASS",
-        "details": "Initial source assertions: unique Main Menu Vehicle History entry; separate app root; separate database name tha_vehicle_history_v1; six independent object stores; no calls to Accountancy storage APIs; service, mileage, document, reminder and photo flows present; Help extension loaded before Help Runtime; 11-language User Guide extension loaded after existing guide renderer; 11 guide reference documents updated; Version Authority pin count updated to 28; GitHub workflow adds node --check for all three new JavaScript modules. Full workflow and browser checks pending."
+        "details": "Initial source assertions PASS: unique Main Menu entry and app root; separate tha_vehicle_history_v1 IndexedDB with six object stores; no Accountancy storage API calls; vehicle, service, mileage, documents, reminders and photo gallery flows; Help extension loads before Help Runtime; 11-language User Guide extension loads after renderer; all 11 guide reference documents updated; Version Authority has 28 exact asset pins; Gate workflow adds node --check for the three new JavaScript modules. Final PR Gate and browser tests remain pending."
       },
       "previewPagesDeployment": {
         "result": "pending",
