@@ -1332,3 +1332,11 @@
 - **Commit توسعه / PR / Gate:** پس از تکمیل مجموعه تغییرات ثبت می‌شوند؛ Gate و Pages deployment در انتظارند.
 - **iPhone Safari:** not tested؛ پس از انتشار Preview باید انتخاب هر زبان، باز و بسته شدن فصل‌ها، جهت RTL/LTR و چیدمان موبایل بررسی شود.
 - **Production:** بدون تغییر؛ ارتقا به Production مجاز نشده است.
+
+#### نتیجه ادغام و انتشار Preview R89 — 2026-11-29
+- PR #131 با موفقیت در Preview main ادغام شد؛ merge commit: `3bd63f6a72171f2cf3ed5df57b6246d741b82afb`.
+- Version Authority Gate روی PR head و merge commit PASS شد؛ اجرای نهایی main: [46204587715](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46204587715).
+- GitHub Pages Build، Deploy و Report Build Status برای R89 موفق شدند؛ run [46204586546](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46204586546).
+- Build ID: `THA-273-R11-PREVIEW-20261129-R89`؛ [آدرس Preview](https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R89).
+- تست واقعی iPhone Safari هنوز انجام نشده است؛ انتخاب زبان، باز و بسته شدن فصل‌ها، نمایش متن ترکیبی RTL/LTR و چیدمان موبایل باید توسط کاربر بررسی شود.
+- Production و داده‌های مالی/IndexedDB بدون تغییر باقی مانده‌اند.
