@@ -4050,20 +4050,28 @@
         "docs/REPAIR_HISTORY_FA.md"
       ],
       "previewDevelopmentCommitSha": "6c247dc95229d95cfe81dfd4ce71d5a4f0131c6a",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
-      "previewMergeCommitSha": "pending",
+      "previewPullRequestNumber": 137,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/137",
+      "previewMergeCommitSha": "1425f44bc00a87973546407ee3b752a9280e47a3",
       "versionAuthorityGate": {
-        "result": "pending"
+        "result": "PASS",
+        "runId": "46257004404",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46257004404",
+        "details": "Post-merge Gate passed on Preview main commit 1425f44bc00a87973546407ee3b752a9280e47a3; all 24 pinned runtime assets validated."
       },
       "staticChecks": {
-        "result": "pending"
+        "result": "PASS",
+        "details": "Focused source checks confirm R92 Build ID and canonical URL, embedded heading marker/number/title markup, custom details marker CSS, Latin-run bdi isolation, and exact Version Authority index SHA pins. PR Gate and post-merge Gate passed."
       },
       "previewPagesDeployment": {
-        "result": "pending"
+        "result": "PASS",
+        "runId": "46257004159",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46257004159",
+        "details": "Preview GitHub Pages build, deploy and report-build-status all completed successfully on merge commit 1425f44bc00a87973546407ee3b752a9280e47a3."
       },
       "userSafariTest": {
-        "result": "pending user verification"
+        "result": "pending user verification",
+        "details": "R92 deployed. Awaiting user confirmation on iPhone Safari that chapter number/title/arrow order is stable and English words inside Persian steps read left-to-right."
       },
       "userApproval": {
         "result": "authorized for Preview only",
