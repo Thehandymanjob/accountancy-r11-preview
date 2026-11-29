@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-PREVIEW-20261129-R93",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R93",
-    "indexBlobSha": "55b917b0f6e1dbf8580db386dd3c5ae22494ef4b",
+    "buildId": "THA-273-R11-PREVIEW-20261129-R94",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R94",
+    "indexBlobSha": "08f71d13c836fae9eb9dd9102c4b01083bf9e9ac",
     "approvedBaseCommitSha": "6e335a7c84fdf4b372c9fe5d07276b6e40df9b88",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,11 +30,15 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "55b917b0f6e1dbf8580db386dd3c5ae22494ef4b",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "08f71d13c836fae9eb9dd9102c4b01083bf9e9ac",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "964b1ca647c373b2168d33fe31e1b90507734751",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "701bc4d8a47f54d2a3443a8b8f7808023cf1dbd7",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "b0fc45c504a839b8e685c8093b721e93475e5a54"
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "b0fc45c504a839b8e685c8093b721e93475e5a54",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history.css": "bfcebdd952c3f0515710553bebf91da2e7f90402",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js": "b778bc704ed5892c90bd84d8cc45a3e116b24154",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js": "67d72d27d0e63ef8c9083861cf35fe6657ab506c",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js": "15d9c3bd7f4bbeaad67aeb387550b314ff8ec80b"
     }
   },
   "rules": {
@@ -4132,6 +4136,82 @@
         "details": "User requested deep comparison and implementation. Production remains untouched until Preview R93 is tested and user explicitly approves promotion."
       },
       "productionPromotionStatus": "not authorized — Preview R93 deployed; awaiting iPhone Safari verification and explicit Production approval"
+    },
+    {
+      "changeId": "THA-2026-11-29-VEHICLE-HISTORY-001",
+      "dateStarted": "2026-11-29",
+      "purpose": "Add a visually organised Vehicle History workspace to the Preview Main Menu with its own IndexedDB database, vehicle profiles, service and mileage history, documents/insurance, reminders, photo gallery, and full 11-language User Guide/contextual Help integration.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history.css",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js",
+        ".github/workflows/r11-version-authority.yml",
+        "docs/USER_GUIDE_AR.md",
+        "docs/USER_GUIDE_CKB.md",
+        "docs/USER_GUIDE_EN.md",
+        "docs/USER_GUIDE_FA.md",
+        "docs/USER_GUIDE_KMR.md",
+        "docs/USER_GUIDE_PA.md",
+        "docs/USER_GUIDE_PL.md",
+        "docs/USER_GUIDE_PRS.md",
+        "docs/USER_GUIDE_PS.md",
+        "docs/USER_GUIDE_TR.md",
+        "docs/USER_GUIDE_UR.md",
+        "docs/REPAIR_HISTORY_FA.md",
+        "docs/REPAIR_INDEX_FA.md",
+        "VERSION-AUTHORITY.json"
+      ],
+      "previewDevelopmentCommitSha": "pending",
+      "previewPullRequestNumber": "pending",
+      "previewPullRequestUrl": "pending",
+      "previewMergeCommitSha": "pending",
+      "versionAuthorityGate": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "staticChecks": {
+        "result": "PASS",
+        "details": "Initial source assertions: unique Main Menu Vehicle History entry; separate app root; separate database name tha_vehicle_history_v1; six independent object stores; no calls to Accountancy storage APIs; service, mileage, document, reminder and photo flows present; Help extension loaded before Help Runtime; 11-language User Guide extension loaded after existing guide renderer; 11 guide reference documents updated; Version Authority pin count updated to 28; GitHub workflow adds node --check for all three new JavaScript modules. Full workflow and browser checks pending."
+      },
+      "previewPagesDeployment": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "userSafariTest": {
+        "result": "not tested",
+        "details": "Awaiting Preview R94 test on iPhone Safari: add/edit vehicle and photo; service record and invoice upload; mileage history; insurance/document upload and replacement; reminders; photo gallery; User Guide language rendering and contextual Help."
+      },
+      "userApproval": {
+        "result": "pending",
+        "details": "User approved the proposed Vehicle History feature and requested implementation in Preview; Production promotion not approved."
+      },
+      "productionPromotionStatus": "not authorized — Preview only",
+      "productionPullRequestUrl": "not applicable",
+      "productionCommitSha": "not applicable",
+      "previewBuildId": "THA-273-R11-PREVIEW-20261129-R94",
+      "previewCanonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R94",
+      "storageIsolation": {
+        "result": "designed",
+        "database": "tha_vehicle_history_v1",
+        "stores": [
+          "vehicles",
+          "services",
+          "mileage",
+          "documents",
+          "reminders",
+          "photos"
+        ],
+        "accountancyDatabaseTouched": false
+      },
+      "limitations": [
+        "Vehicle History data and attachments are stored locally in this browser/device. Independent export/restore backup workflow is a follow-up before relying on this as the only copy of important documents.",
+        "No automatic reminder notifications or background push notifications are implemented; reminders are saved and shown inside the workspace.",
+        "Existing Punjabi (PA) guide chapters still contain Urdu-script passages outside the new Vehicle History section."
+      ]
     }
   ],
   "history": [
