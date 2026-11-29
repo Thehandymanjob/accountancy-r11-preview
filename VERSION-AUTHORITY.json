@@ -4103,9 +4103,9 @@
         "docs/REPAIR_INDEX_FA.md"
       ],
       "previewSourceBuild": "THA-273-R11-PREVIEW-20261129-R92",
-      "previewDevelopmentCommitSha": "pending",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
+      "previewDevelopmentCommitSha": "93c1ef26d349ce68268a4e13eeb8378f880aa6bc",
+      "previewPullRequestNumber": 139,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/139",
       "previewMergeCommitSha": "pending",
       "versionAuthorityGate": {
         "result": "pending"
