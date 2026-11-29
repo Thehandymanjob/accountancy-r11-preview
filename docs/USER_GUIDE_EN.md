@@ -552,3 +552,7 @@ Upload photos of the vehicle, repairs and replaced parts. Use **Set as cover** t
 
 ### Separate storage
 Vehicle History uses its own IndexedDB database on this device. It is separate from the Accountancy database. Keep independent backups of important vehicle documents. Clearing website data or changing devices can remove local files.
+
+
+### Vehicle History Backup
+On the vehicle list, select **Export Backup** to download one JSON file containing all Vehicle History records and attached photos/PDFs. Keep the file in a safe location. **Restore Backup** replaces all current Vehicle History records and attachments on this device with the selected backup. It does not change Accountancy data. Check the backup file before confirming restore.
