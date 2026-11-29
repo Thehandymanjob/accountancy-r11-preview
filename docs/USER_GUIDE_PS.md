@@ -338,3 +338,32 @@ Date range او Filters وګورئ. د Preview ټولې پاڼې وګورئ. ک�
 ## د ژباړې قاعده
 
 د ټولو Button، Menu او Field نومونه په انګلیسي ساتل شوي، څو په اپلېکېشن کې یې پیدا کول اسانه وي. پښتو متن یوازې د هرې برخې موخه او د کارولو طریقه بیانوي.
+
+
+## Vehicle History — د موټرو جلا ریکارډ
+
+**Vehicle History** د هر موټر د جلا ریکارډ لپاره دی. دا له **Accountancy** سره تړاو نه لري او عاید، لګښت، Invoice، Customer یا Project Cost نه جوړوي.
+
+### موټر زیاتول
+له **Main Menu** څخه **Vehicle History** پرانیزئ او **Add New Vehicle** وټاکئ. د موټر نوم او د ثبت شمېره ولیکئ. Make، Model، Year، VIN، Fuel، Colour، اوسنی Mileage او روښانه Cover Photo ورزیات کړئ. **Save Vehicle** وټاکئ.
+
+### د موټر لنډیز
+د موټر کارت پرانیزئ چې اوسنی Mileage، وروستی Service، د Insurance د پای نېټه او د MOT د پای نېټه وګورئ. د معلوماتو د سمولو لپاره **Edit Details** وکاروئ.
+
+### د سرویس تاریخچه
+**Service History** پرانیزئ او **Add Service** وټاکئ. نېټه، Mileage، Garage یا Mechanic، ترسره شوي کارونه او Notes ولیکئ. Invoice یا Receipt د عکس یا PDF په توګه ورسره ونښلوئ. که معلوم وي د راتلونکي Service نېټه یا Mileage هم ولیکئ.
+
+### Mileage Log
+نېټه او Odometer Reading خوندي کړئ. پخوانۍ لوستنې په تاریخچه کې پاتې کېږي. اوسنی Mileage یوازې هغه وخت بدلېږي چې نوې لوستنه له خوندي شوې اوسني لوستنې کمه نه وي.
+
+### اسناد او بیمه
+Insurance Policy، Insurance Contract، MOT Certificate، V5C/Registration، Purchase Contract، Warranty او نور فایلونه پورته کړئ. که اړین وي Issue Date، Expiry Date، Provider او Policy Number ولیکئ. د فایل د پرانیستلو یا ښکته کولو لپاره **View / Download** وکاروئ.
+
+### یادونې
+د نېټې، Mileage یا دواړو له مخې یادونه جوړه کړئ. د Service، MOT، Insurance Renewal، Road Tax، Tyres او Warranty لپاره یې وکاروئ. د کار له بشپړېدو وروسته **Mark Complete** وټاکئ.
+
+### د انځورونو ګالري
+د موټر، ترمیم او بدل شوو پرزو انځورونه پورته کړئ. د ګالري انځور د اصلي انځور جوړولو لپاره **Set as cover** وکاروئ.
+
+### جلا زېرمه
+Vehicle History په همدې وسیله کې خپل جلا IndexedDB ډیټابېس کاروي او د Accountancy ډیټابېس څخه بېل دی. د مهمو اسنادو جلا Backup وساتئ. د Site Data پاکول یا د وسیلې بدلول کېدای شي محلي فایلونه له منځه یوسي.
