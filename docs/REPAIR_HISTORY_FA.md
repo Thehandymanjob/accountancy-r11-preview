@@ -1378,3 +1378,5 @@
 - **Build هدف:** THA-273-R11-PREVIEW-20261129-R92؛ **Canonical URL:** https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R92.
 - **وضعیت:** اصلاح در شاخه development ثبت شد؛ بررسی V8/ایستا، Version Authority Gate، انتشار Pages و تست iPhone Safari هنوز باید انجام شوند.
 - **ایمنی:** فقط رندر HTML راهنما و مستندات Preview تغییر می‌کنند؛ منطق حسابداری، IndexedDB، LocalStorage، سوابق مالی، Backup، Restore و Production دست‌نخورده‌اند.
+
+- **نتیجه نهایی انتشار R92:** PR #137 ادغام شد؛ commit نهایی Preview main برابر `1425f44bc00a87973546407ee3b752a9280e47a3` است. Version Authority Gate پس از ادغام PASS (run 46257004404) و GitHub Pages Build/Deploy/Report PASS (run 46257004159). تمام ۲۴ فایل پین‌شده اعتبارسنجی شدند. تست واقعی iPhone Safari هنوز منتظر تأیید کاربر است.
