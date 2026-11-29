@@ -274,7 +274,7 @@ Work Package د **Base scope** یا **Additional work / variation** ډول لر�
 
 ### د User Guide ژبه
 
-1. **Settings → Help** پرانیزئ.
+1. **Settings → User Guide** پرانیزئ.
 2. **User Guide language** وټاکئ.
 3. ژبه وټاکئ او د Save پیغام ته انتظار وکړئ.
 4. **User Guide** پرانیزئ.
