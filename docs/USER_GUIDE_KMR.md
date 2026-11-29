@@ -347,3 +347,7 @@ Wêneyên wesayîtê, tamîran û parçeyên hatine guhertin bar bike. **Set as 
 
 ### Hilanîna cuda
 Vehicle History database-a xwe ya IndexedDB li ser vê cîhazê bikar tîne û ji database-a Accountancy cuda ye. Ji bo belgeyên girîng backup-a cuda bigire. Paqijkirina daneyên malperê an guhertina cîhazê dikare pelên herêmî winda bike.
+
+
+### Backup-a Vehicle History
+Ji lîsteya wesayîtan **Export Backup** hilbijêre da ku pelekî JSON dakêşî ku hemû tomarên Vehicle History û wêne/PDF-ên pêvekirî dihewîne. Pelê li cîhekî ewle bihêle. **Restore Backup** hemû tomar û pelên Vehicle History yên niha li ser vê cîhazê bi backup-a hilbijartî diguherîne. Daneyên Accountancy naguherin. Berî pejirandinê pelê backup kontrol bike.

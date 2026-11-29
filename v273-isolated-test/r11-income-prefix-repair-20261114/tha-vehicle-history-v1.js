@@ -81,7 +81,7 @@ async function render(){
  const root=$('vehicleHistoryApp');if(!root)return;
  const seq=++renderSequence;clearUrls();root.hidden=false;
  try{
-  if(state.page==='list'){const vehicles=await listVehicles();if(seq!==renderSequence)return;root.innerHTML=shell(topbar('closeVehicleHistory()','Main Menu')+'<div class="vh-hero">'+pageHeader('Vehicle History','Keep every vehicle, service, mileage reading and important document in one organised place — separate from Accountancy.')+'<span class="vh-count">🚘 '+vehicles.length+' '+(vehicles.length===1?'vehicle':'vehicles')+'</span></div><div class="vh-toolbar"><div><h2 style="margin:0;color:#142b4a">My Vehicles</h2><p class="vh-muted" style="margin:3px 0 0">Select a vehicle to view its complete history.</p></div><button class="vh-primary" type="button" onclick="vhNewVehicle()" data-help-id="THA-HLP-0141">＋ Add New Vehicle</button></div>'+(vehicles.length?'<div class="vh-list">'+vehicles.map(v=>'<article class="vh-card">'+(v.photoBlob?'<img class="vh-card-photo" src="'+urlFor(v.photoBlob)+'" alt="'+esc(v.name)+'">':'<div class="vh-card-photo-placeholder">🚘</div>')+'<div class="vh-card-body"><h3 class="vh-card-title">'+esc(v.name||v.make+' '+v.model)+'</h3><div class="vh-reg">'+esc(v.registration||'NO REGISTRATION')+'</div><div class="vh-mileage">'+fmtMiles(v.currentMileage)+'</div><div class="vh-muted">'+esc([v.year,v.make,v.model].filter(Boolean).join(' · '))+'</div><div class="vh-chip-row"><span class="vh-chip">Service records kept separately</span></div></div><button class="vh-card-open" type="button" onclick="vhOpenVehicle(\''+esc(v.id)+'\')" data-help-id="THA-HLP-0143">Open Vehicle →</button></article>').join('')+'</div>':'<div class="vh-empty"><div class="vh-empty-icon">🚘</div><strong>No vehicles added yet</strong>Add your first vehicle to start keeping its service and document history.<div style="margin-top:16px"><button class="vh-primary" onclick="vhNewVehicle()" data-help-id="THA-HLP-0141">＋ Add Your First Vehicle</button></div></div>')+'<div class="vh-note" style="margin-top:16px">🔒 Vehicle History uses its own local database. It does not create or change Accountancy income, expenses, invoices or customer records.</div>');helpAttach();return;}
+  if(state.page==='list'){const vehicles=await listVehicles();if(seq!==renderSequence)return;root.innerHTML=shell(topbar('closeVehicleHistory()','Main Menu')+'<div class="vh-hero">'+pageHeader('Vehicle History','Keep every vehicle, service, mileage reading and important document in one organised place — separate from Accountancy.')+'<span class="vh-count">🚘 '+vehicles.length+' '+(vehicles.length===1?'vehicle':'vehicles')+'</span></div><div class="vh-toolbar"><div><h2 style="margin:0;color:#142b4a">My Vehicles</h2><p class="vh-muted" style="margin:3px 0 0">Select a vehicle to view its complete history.</p></div><div class="vh-form-actions" style="margin:0"><button class="vh-secondary" type="button" onclick="vhExportBackup()" data-help-id="THA-HLP-0150">Export Backup</button><label class="vh-secondary" data-help-id="THA-HLP-0150" style="display:inline-flex;align-items:center">Restore Backup<input type="file" accept=".json,application/json" hidden onchange="vhRestoreBackup(this.files[0]);this.value=\'\'"></label><button class="vh-primary" type="button" onclick="vhNewVehicle()" data-help-id="THA-HLP-0141">＋ Add New Vehicle</button></div></div>'+(vehicles.length?'<div class="vh-list">'+vehicles.map(v=>'<article class="vh-card">'+(v.photoBlob?'<img class="vh-card-photo" src="'+urlFor(v.photoBlob)+'" alt="'+esc(v.name)+'">':'<div class="vh-card-photo-placeholder">🚘</div>')+'<div class="vh-card-body"><h3 class="vh-card-title">'+esc(v.name||v.make+' '+v.model)+'</h3><div class="vh-reg">'+esc(v.registration||'NO REGISTRATION')+'</div><div class="vh-mileage">'+fmtMiles(v.currentMileage)+'</div><div class="vh-muted">'+esc([v.year,v.make,v.model].filter(Boolean).join(' · '))+'</div><div class="vh-chip-row"><span class="vh-chip">Service records kept separately</span></div></div><button class="vh-card-open" type="button" onclick="vhOpenVehicle(\''+esc(v.id)+'\')" data-help-id="THA-HLP-0143">Open Vehicle →</button></article>').join('')+'</div>':'<div class="vh-empty"><div class="vh-empty-icon">🚘</div><strong>No vehicles added yet</strong>Add your first vehicle to start keeping its service and document history.<div style="margin-top:16px"><button class="vh-primary" onclick="vhNewVehicle()" data-help-id="THA-HLP-0141">＋ Add Your First Vehicle</button></div></div>')+'<div class="vh-note" style="margin-top:16px">🔒 Vehicle History uses its own local database. It does not create or change Accountancy income, expenses, invoices or customer records.</div>');helpAttach();return;}
   if(state.page==='form'){root.innerHTML=shell(topbar('vhCancelVehicleForm()','Back')+pageHeader(state.editingId?'Edit Vehicle':'Add New Vehicle','Enter the vehicle details. You can add or replace the main photo here.')+vehicleFormMarkup());helpAttach();return;}
   if(state.page==='detail'){const data=await bundle(state.vehicleId);if(seq!==renderSequence)return;root.innerHTML=shell(topbar('vhBackToList()','All Vehicles')+detailHeader(data.vehicle)+tabsMarkup()+renderTab(data));helpAttach();return;}
  }catch(error){if(seq!==renderSequence)return;root.innerHTML=shell(topbar('closeVehicleHistory()','Main Menu')+'<div class="vh-alert"><strong>Vehicle History could not load.</strong><p>'+esc(error.message||error)+'</p><button class="vh-secondary" onclick="renderVehicleHistory()">Try Again</button></div>');}
@@ -189,5 +189,59 @@ window.vhUploadPhotos=async function(files){
 };
 window.vhSetCover=async function(id){try{const p=await getOne('photos',id),v=await getOne('vehicles',state.vehicleId);if(!p||!v)return;v.photoBlob=p.blob;v.photoName=p.name;v.photoType=p.type;v.updatedAt=new Date().toISOString();await putOne('vehicles',v);await render();}catch(e){alert('Cover photo could not be updated: '+e.message);}};
 window.vhDownloadFile=async function(store,id){try{const item=await getOne(store,id);if(!item||!item.blob)throw new Error('The saved file could not be found.');const url=URL.createObjectURL(item.blob),a=document.createElement('a');a.href=url;a.download=item.name||item.title||'vehicle-document';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}catch(e){alert('File could not be opened: '+e.message);}};
-window.THAVehicleHistoryV1=Object.freeze({database:DB_NAME,version:DB_VERSION,open:openDB,list:listVehicles,getBundle:bundle,stores:STORE_NAMES.slice(),isolated:true});
+async function blobToDataUrl(blob){
+ return await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result||''));reader.onerror=()=>reject(reader.error||new Error('A file could not be read for backup.'));reader.readAsDataURL(blob);});
+}
+async function serialiseBackupRecord(record){
+ const out={...record};
+ for(const key of ['blob','photoBlob'])if(out[key] instanceof Blob)out[key]={__thaVehicleBlob:true,dataUrl:await blobToDataUrl(out[key]),type:out[key].type||'application/octet-stream'};
+ return out;
+}
+function restoreBackupBlob(value){
+ if(!value||value.__thaVehicleBlob!==true||typeof value.dataUrl!=='string'||!value.dataUrl.startsWith('data:'))throw new Error('The backup contains an invalid file attachment.');
+ const comma=value.dataUrl.indexOf(','),header=value.dataUrl.slice(0,comma),base64=value.dataUrl.slice(comma+1);
+ if(comma<0||!header.includes(';base64'))throw new Error('The backup file attachment is not valid base64 data.');
+ const raw=atob(base64),bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+ return new Blob([bytes],{type:value.type||header.slice(5).split(';')[0]||'application/octet-stream'});
+}
+function deserialiseBackupRecord(record){
+ const out={...record};
+ for(const key of ['blob','photoBlob'])if(out[key]&&out[key].__thaVehicleBlob===true)out[key]=restoreBackupBlob(out[key]);
+ return out;
+}
+window.vhExportBackup=async function(){
+ try{
+  const stores={};
+  for(const name of STORE_NAMES){const rows=await getAll(name);stores[name]=await Promise.all(rows.map(serialiseBackupRecord));}
+  const pkg={format:'tha-vehicle-history-backup-v1',schemaVersion:1,createdAt:new Date().toISOString(),database:DB_NAME,stores};
+  const blob=new Blob([JSON.stringify(pkg)],{type:'application/json'});
+  const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download='Vehicle-History-Backup-'+today()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+  alert('Vehicle History backup file created. Save it in a safe location. This backup contains only Vehicle History records and attachments.');
+ }catch(e){alert('Vehicle History backup could not be created: '+e.message);}
+};
+window.vhRestoreBackup=async function(file){
+ if(!file)return;
+ try{
+  const text=await file.text(),pkg=JSON.parse(text);
+  if(!pkg||pkg.format!=='tha-vehicle-history-backup-v1'||pkg.schemaVersion!==1||!pkg.stores)throw new Error('This is not a supported Vehicle History backup file.');
+  const stores={};
+  for(const name of STORE_NAMES){if(!Array.isArray(pkg.stores[name]))throw new Error('The backup is missing the '+name+' records.');stores[name]=pkg.stores[name].map(deserialiseBackupRecord);}
+  const vehicleIds=new Set(stores.vehicles.map(v=>v.id));
+  if(vehicleIds.size!==stores.vehicles.length||stores.vehicles.some(v=>typeof v.id!=='string'||!v.id))throw new Error('The backup contains duplicate or invalid vehicle IDs.');
+  for(const name of STORE_NAMES.slice(1)){
+   const ids=new Set();
+   for(const row of stores[name]){if(!row||typeof row.id!=='string'||!row.id||ids.has(row.id)||!vehicleIds.has(row.vehicleId))throw new Error('The '+name+' records contain duplicate IDs or refer to a missing vehicle.');ids.add(row.id);}
+  }
+  if(!confirm('Restore this Vehicle History backup? This replaces all current Vehicle History vehicles, records and attachments on this device. Accountancy data is not changed.'))return;
+  const db=await openDB();
+  await new Promise((resolve,reject)=>{
+   const tx=db.transaction(STORE_NAMES,'readwrite');
+   for(const name of STORE_NAMES){const store=tx.objectStore(name);store.clear();stores[name].forEach(row=>store.put(row));}
+   tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error||new Error('Vehicle History restore failed.'));tx.onabort=()=>reject(tx.error||new Error('Vehicle History restore was cancelled.'));
+  });
+  state.page='list';state.vehicleId=null;state.tab='overview';await render();
+  alert('Vehicle History backup restored successfully. Accountancy data was not changed.');
+ }catch(e){alert('Vehicle History backup could not be restored: '+e.message);}
+};
+window.THAVehicleHistoryV1=Object.freeze({version:'R95',database:DB_NAME,version:DB_VERSION,open:openDB,list:listVehicles,getBundle:bundle,stores:STORE_NAMES.slice(),isolated:true});
 })();

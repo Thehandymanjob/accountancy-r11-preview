@@ -26,7 +26,8 @@ const purposes={
  'THA-HLP-0146':['Upload and view insurance, contracts, MOT certificates and PDFs.','بیمه، قرارداد، گواهی MOT و فایل‌های PDF را بارگذاری و مشاهده کنید.','ارفع واعرض التأمين والعقود وشهادات MOT وملفات PDF.','بیمە، گرێبەست، بڕوانامەی MOT و PDF باربکە و ببینە.','Belge, peyman, sertîfîkaya MOT û pelên PDF bar bike û bibîne.','Sigorta, sözleşme, MOT belgesi ve PDF dosyalarını yükleyip görüntüleyin.','Przesyłaj i przeglądaj ubezpieczenie, umowy, MOT i pliki PDF.','انشورنس، معاہدے، MOT سرٹیفکیٹ اور PDF اپ لوڈ اور دیکھیں۔','Insurance, Contract, MOT Certificate ਅਤੇ PDF ਅੱਪਲੋਡ ਕਰਕੇ ਵੇਖੋ।','اسناد بیمه، قرارداد، گواهی MOT و PDF را بارگذاری و مشاهده کنید.','د بیمې، قرارداد، MOT سند او PDF فایلونه پورته او وګورئ.'],
  'THA-HLP-0147':['Set date or mileage reminders for maintenance and renewals.','برای سرویس و تمدیدها بر اساس تاریخ یا مایلج یادآوری بسازید.','أنشئ تذكيرات للصيانة والتجديد حسب التاريخ أو قراءة العداد.','بۆ چاککردنەوە و نوێکردنەوە بە پێی بەروار یان مایلەج بیرخستنەوە دابنێ.','Ji bo servîs û nûkirinan li gorî dîrok an odometerê bîranîn çêke.','Bakım ve yenilemeler için tarihe veya kilometreye göre hatırlatıcı ekleyin.','Ustaw przypomnienia serwisowe i odnowienia według daty lub przebiegu.','سروس اور تجدید کے لیے تاریخ یا مائلیج کے مطابق یاددہانی بنائیں۔','ਸਰਵਿਸ ਅਤੇ ਨਵੀਨੀਕਰਨ ਲਈ ਤਾਰੀਖ ਜਾਂ ਮਾਈਲੇਜ ਅਨੁਸਾਰ ਯਾਦ ਦਿਹਾਨੀ ਬਣਾਓ।','برای سرویس و تمدیدها بر اساس تاریخ یا مایلج یادآوری بسازید.','د ساتنې او نوي کولو لپاره د نېټې یا مایلج له مخې یادونه جوړه کړئ.'],
  'THA-HLP-0148':['Keep repair and vehicle photos in this vehicle gallery.','عکس‌های خودرو و تعمیرات را در گالری همین خودرو نگه دارید.','احتفظ بصور المركبة والإصلاحات في معرض هذه المركبة.','وێنەی ئۆتۆمبێل و چاککردنەوەکان لەم گەلەرییەدا هەڵبگرە.','Wêneyên wesayît û tamîran di vê galeriyê de bihêle.','Araç ve onarım fotoğraflarını bu aracın galerisinde saklayın.','Przechowuj zdjęcia pojazdu i napraw w galerii tego pojazdu.','گاڑی اور مرمت کی تصاویر اسی گاڑی کی گیلری میں رکھیں۔','ਗੱਡੀ ਅਤੇ ਮੁਰੰਮਤ ਦੀਆਂ ਫੋਟੋਆਂ ਇਸ ਗੱਡੀ ਦੀ Gallery ਵਿੱਚ ਰੱਖੋ।','عکس‌های موتر و تعمیرات را در گالری همین موتر نگه دارید.','د موټر او ترمیم عکسونه په همدې ګالري کې وساتئ.'],
- 'THA-HLP-0149':['Return to the previous vehicle page or Main Menu.','به صفحه قبلی خودرو یا Main Menu برگردید.','ارجع إلى صفحة المركبة السابقة أو Main Menu.','بۆ پەڕەی پێشووی ئۆتۆمبێل یان Main Menu بگەڕێوە.','Vegere rûpela berê ya wesayîtê an Main Menu.','Önceki araç sayfasına veya Main Menu ekranına dönün.','Wróć do poprzedniej strony pojazdu lub Main Menu.','پچھلے گاڑی صفحے یا Main Menu پر واپس جائیں۔','ਪਿਛਲੇ ਵਾਹਨ ਪੰਨੇ ਜਾਂ Main Menu ਵੱਲ ਵਾਪਸ ਜਾਓ۔','به صفحه قبلی موتر یا Main Menu برگردید.','بېرته د موټر مخکینۍ پاڼې یا Main Menu ته لاړ شئ.']
+ 'THA-HLP-0149':['Return to the previous vehicle page or Main Menu.','به صفحه قبلی خودرو یا Main Menu برگردید.','ارجع إلى صفحة المركبة السابقة أو Main Menu.','بۆ پەڕەی پێشووی ئۆتۆمبێل یان Main Menu بگەڕێوە.','Vegere rûpela berê ya wesayîtê an Main Menu.','Önceki araç sayfasına veya Main Menu ekranına dönün.','Wróć do poprzedniej strony pojazdu lub Main Menu.','پچھلے گاڑی صفحے یا Main Menu پر واپس جائیں۔','ਪਿਛਲੇ ਵਾਹਨ ਪੰਨੇ ਜਾਂ Main Menu ਵੱਲ ਵਾਪਸ ਜਾਓ۔','به صفحه قبلی موتر یا Main Menu برگردید.','بېرته د موټر مخکینۍ پاڼې یا Main Menu ته لاړ شئ.'],
+ 'THA-HLP-0150':['Export a separate backup or restore only Vehicle History records and attachments.','از سوابق و فایل‌های Vehicle History نسخه پشتیبان جداگانه بگیرید یا فقط همین بخش را بازیابی کنید.','صدّر نسخة احتياطية مستقلة أو استعد سجلات ومرفقات Vehicle History فقط.','Backup ـێکی جیاواز هەناردە بکە یان تەنها تۆمار و هاوپێچەکانی Vehicle History بگەڕێنەوە.','Backup-a cuda derxe an tenê tomar û pelên Vehicle History vegerîne.','Ayrı bir yedek dışa aktarın veya yalnızca Vehicle History kayıtlarını ve dosyalarını geri yükleyin.','Wyeksportuj osobną kopię zapasową lub przywróć tylko dane i pliki Vehicle History.','الگ بیک اپ بنائیں یا صرف Vehicle History کے ریکارڈ اور فائلیں بحال کریں۔','ਵੱਖਰਾ Backup Export ਕਰੋ ਜਾਂ ਸਿਰਫ਼ Vehicle History ਦੇ ਰਿਕਾਰਡ ਅਤੇ ਫਾਈਲਾਂ Restore ਕਰੋ।','یک Backup جداگانه صادر کنید یا تنها سوابق و فایل‌های Vehicle History را بازیابی کنید.','جلا Backup صادر کړئ یا یوازې د Vehicle History ریکارډونه او فایلونه بېرته راوباسئ.']
 };
 const labels={
  'THA-HLP-0140':'🚘 Vehicle History',
@@ -38,7 +39,8 @@ const labels={
  'THA-HLP-0146':'Documents & Insurance',
  'THA-HLP-0147':'Reminders',
  'THA-HLP-0148':'Photo Gallery',
- 'THA-HLP-0149':'Back Navigation'
+ 'THA-HLP-0149':'Back Navigation',
+ 'THA-HLP-0150':'Vehicle History Backup & Restore'
 };
 Object.keys(labels).forEach((id,index)=>{
  const translations={};
@@ -49,5 +51,5 @@ Object.keys(labels).forEach((id,index)=>{
  payload.entries[id]={help_id:id,audit_ref:'VEHICLE-001',label:labels[id],status:'CONTENT_COMPLETE',translations,handler_or_behavior:'Vehicle History independent IndexedDB workspace'};
 });
 payload.meta.entryCount=Object.keys(payload.entries).length;
-window.THAVehicleHelpContentV1=Object.freeze({version:'R94',entryIds:Object.keys(labels),languages:langs.slice()});
+window.THAVehicleHelpContentV1=Object.freeze({version:'R95',entryIds:Object.keys(labels),languages:langs.slice()});
 })();

@@ -347,3 +347,7 @@ Araç, onarım ve değiştirilen parçaların fotoğraflarını yükleyin. Galer
 
 ### Ayrı depolama
 Vehicle History bu cihazda kendi bağımsız IndexedDB veritabanını kullanır ve Accountancy veritabanından ayrıdır. Önemli araç belgelerinin ayrı yedeğini saklayın. Site verileri silinirse veya cihaz değişirse yerel dosyalar kaybolabilir.
+
+
+### Vehicle History Yedekleme
+Araç listesinde **Export Backup** seçerek tüm Vehicle History kayıtlarını ve ekli fotoğraf/PDF dosyalarını içeren bir JSON dosyası indirin. Dosyayı güvenli bir yerde saklayın. **Restore Backup**, bu cihazdaki mevcut Vehicle History kayıtlarını ve eklerini seçilen yedekle değiştirir. Accountancy verileri değişmez. Geri yüklemeyi onaylamadan önce yedek dosyasını kontrol edin.

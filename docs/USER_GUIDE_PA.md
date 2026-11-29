@@ -367,3 +367,7 @@ Insurance Policy, Insurance Contract, MOT Certificate, V5C/Registration, Purchas
 
 ### ਵੱਖਰੀ ਸਟੋਰੇਜ
 Vehicle History ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਆਪਣਾ ਵੱਖਰਾ IndexedDB ਡਾਟਾਬੇਸ ਵਰਤਦਾ ਹੈ ਅਤੇ Accountancy ਡਾਟਾਬੇਸ ਤੋਂ ਅਲੱਗ ਹੈ। ਜ਼ਰੂਰੀ ਦਸਤਾਵੇਜ਼ਾਂ ਦਾ ਵੱਖਰਾ Backup ਰੱਖੋ। Site Data ਮਿਟਾਉਣ ਜਾਂ ਡਿਵਾਈਸ ਬਦਲਣ ਨਾਲ ਲੋਕਲ ਫਾਈਲਾਂ ਗੁੰਮ ਹੋ ਸਕਦੀਆਂ ਹਨ।
+
+
+### Vehicle History Backup
+ਗੱਡੀਆਂ ਦੀ ਸੂਚੀ ਵਿੱਚ **Export Backup** ਚੁਣੋ ਤਾਂ ਜੋ ਇੱਕ JSON ਫਾਈਲ ਡਾਊਨਲੋਡ ਹੋਵੇ ਜਿਸ ਵਿੱਚ Vehicle History ਦੇ ਸਾਰੇ ਰਿਕਾਰਡ ਅਤੇ ਨਾਲ ਲੱਗੀਆਂ ਫੋਟੋਆਂ/PDF ਹੋਣ। ਫਾਈਲ ਨੂੰ ਸੁਰੱਖਿਅਤ ਥਾਂ ਰੱਖੋ। **Restore Backup** ਇਸ ਡਿਵਾਈਸ ਦੇ ਸਾਰੇ ਮੌਜੂਦਾ Vehicle History ਰਿਕਾਰਡ ਅਤੇ ਫਾਈਲਾਂ ਨੂੰ ਚੁਣੇ ਹੋਏ Backup ਨਾਲ ਬਦਲਦਾ ਹੈ। Accountancy ਡਾਟਾ ਨਹੀਂ ਬਦਲਦਾ। Restore ਦੀ ਪੁਸ਼ਟੀ ਤੋਂ ਪਹਿਲਾਂ Backup ਫਾਈਲ ਜਾਂਚੋ।

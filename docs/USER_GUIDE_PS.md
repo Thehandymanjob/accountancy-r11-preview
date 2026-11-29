@@ -367,3 +367,7 @@ Insurance Policy، Insurance Contract، MOT Certificate، V5C/Registration، Pur
 
 ### جلا زېرمه
 Vehicle History په همدې وسیله کې خپل جلا IndexedDB ډیټابېس کاروي او د Accountancy ډیټابېس څخه بېل دی. د مهمو اسنادو جلا Backup وساتئ. د Site Data پاکول یا د وسیلې بدلول کېدای شي محلي فایلونه له منځه یوسي.
+
+
+### د Vehicle History Backup
+د موټرو په لېست کې **Export Backup** وټاکئ چې یو JSON فایل ښکته شي او د Vehicle History ټول ریکارډونه او نښلول شوي عکسونه/PDF پکې وي. فایل په خوندي ځای کې وساتئ. **Restore Backup** په دې وسیله کې د Vehicle History ټول اوسني ریکارډونه او فایلونه له ټاکل شوي Backup سره بدلوي. د Accountancy معلومات نه بدلېږي. د Restore له تایید مخکې Backup فایل وګورئ.

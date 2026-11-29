@@ -347,3 +347,7 @@ Przesyłaj zdjęcia pojazdu, napraw i wymienionych części. Wybierz **Set as co
 
 ### Oddzielne przechowywanie
 Vehicle History używa własnej, oddzielnej bazy IndexedDB na tym urządzeniu. Jest ona niezależna od bazy Accountancy. Ważne dokumenty pojazdu przechowuj także w osobnej kopii zapasowej. Wyczyszczenie danych witryny lub zmiana urządzenia może usunąć lokalne pliki.
+
+
+### Kopia zapasowa Vehicle History
+Na liście pojazdów wybierz **Export Backup**, aby pobrać jeden plik JSON zawierający wszystkie wpisy Vehicle History oraz dołączone zdjęcia i pliki PDF. Przechowuj plik w bezpiecznym miejscu. **Restore Backup** zastępuje wszystkie obecne dane i załączniki Vehicle History na tym urządzeniu wybraną kopią. Dane Accountancy nie są zmieniane. Sprawdź plik kopii przed potwierdzeniem przywracania.

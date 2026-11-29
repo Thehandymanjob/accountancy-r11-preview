@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-PREVIEW-20261129-R94",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R94",
-    "indexBlobSha": "08f71d13c836fae9eb9dd9102c4b01083bf9e9ac",
+    "buildId": "THA-273-R11-PREVIEW-20261129-R95",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R95",
+    "indexBlobSha": "d42735ec6b12b073d1e1242087631d65fc2e2924",
     "approvedBaseCommitSha": "6e335a7c84fdf4b372c9fe5d07276b6e40df9b88",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,15 +30,15 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "08f71d13c836fae9eb9dd9102c4b01083bf9e9ac",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "d42735ec6b12b073d1e1242087631d65fc2e2924",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "964b1ca647c373b2168d33fe31e1b90507734751",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "701bc4d8a47f54d2a3443a8b8f7808023cf1dbd7",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "b0fc45c504a839b8e685c8093b721e93475e5a54",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history.css": "a15403ca03bad5ffb4d2070f4b941c3b1ada67ea",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js": "bf13fa01650d802461989f165a8c4eaedc2ee2d3",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js": "f94431700fa497f42ea4713061bef2339541fb03",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js": "15d9c3bd7f4bbeaad67aeb387550b314ff8ec80b"
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js": "3315983fe4583c315e741e3aee065d15faa41405",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js": "9408edc11d03d20a12d8bc1c937eb0e435f5922a",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js": "33c0920dc4d025f1fbd58f480a46eef373d4d228"
     }
   },
   "rules": {
@@ -4217,6 +4217,79 @@
         "Vehicle History data and attachments are stored locally in this browser/device. Independent export/restore backup workflow is a follow-up before relying on this as the only copy of important documents.",
         "No automatic reminder notifications or background push notifications are implemented; reminders are saved and shown inside the workspace.",
         "Existing Punjabi (PA) guide chapters still contain Urdu-script passages outside the new Vehicle History section."
+      ]
+    },
+    {
+      "changeId": "THA-2026-11-29-VEHICLE-HISTORY-BACKUP-001",
+      "dateStarted": "2026-11-29",
+      "purpose": "Add independent JSON export and restore for Vehicle History, including all six stores and image/PDF Blob attachments, with strict validation and an explicit restore confirmation scoped only to the Vehicle History database.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js",
+        "docs/USER_GUIDE_AR.md",
+        "docs/USER_GUIDE_CKB.md",
+        "docs/USER_GUIDE_EN.md",
+        "docs/USER_GUIDE_FA.md",
+        "docs/USER_GUIDE_KMR.md",
+        "docs/USER_GUIDE_PA.md",
+        "docs/USER_GUIDE_PL.md",
+        "docs/USER_GUIDE_PRS.md",
+        "docs/USER_GUIDE_PS.md",
+        "docs/USER_GUIDE_TR.md",
+        "docs/USER_GUIDE_UR.md",
+        "VERSION-AUTHORITY.json",
+        "docs/REPAIR_HISTORY_FA.md",
+        "docs/REPAIR_INDEX_FA.md"
+      ],
+      "previewDevelopmentCommitSha": "pending",
+      "previewPullRequestNumber": "pending",
+      "previewPullRequestUrl": "pending",
+      "previewMergeCommitSha": "pending",
+      "versionAuthorityGate": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "staticChecks": {
+        "result": "pending",
+        "details": "PR Gate previously found an inline quote error in the Restore Backup file input handler. The handler has been corrected; rerun node --check for all three modules and the full 28-asset Version Authority Gate before merge."
+      },
+      "previewPagesDeployment": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "userSafariTest": {
+        "result": "not tested",
+        "details": "R95 requires iPhone Safari testing of Export Backup, file saved to Files, Restore Backup confirmation, and verification that only Vehicle History data is replaced and all photos/PDF attachments remain readable."
+      },
+      "userApproval": {
+        "result": "approved for Preview implementation",
+        "details": "This is an addition to the user-approved Vehicle History Preview implementation. Production promotion remains unauthorized."
+      },
+      "productionPromotionStatus": "not authorized — Preview only",
+      "productionPullRequestUrl": "not applicable",
+      "productionCommitSha": "not applicable",
+      "previewBuildId": "THA-273-R11-PREVIEW-20261129-R95",
+      "previewCanonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R95",
+      "backupFormat": "tha-vehicle-history-backup-v1",
+      "restoreScope": {
+        "database": "tha_vehicle_history_v1",
+        "stores": [
+          "vehicles",
+          "services",
+          "mileage",
+          "documents",
+          "reminders",
+          "photos"
+        ],
+        "accountancyTouched": false
+      },
+      "limitations": [
+        "Backup JSON contains base64-encoded attachments and can be large for many high-resolution photos or PDFs.",
+        "Background notifications are not implemented; reminders are shown inside Vehicle History."
       ]
     }
   ],
