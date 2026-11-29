@@ -318,3 +318,32 @@ Rûpel, bişkoka ku we hilbijart, gavên berî çewtiyê, dîrok/dem, peyama ras
 4. Hemû 12 beş li gorî mastera English rast bin.
 5. Hişyarîyên Backup, Restore, Factory Reset û qeydkirina pereyan qet kêm nekin.
 6. Heke tevgera sepanê diguhere, pêşî wê di sepanê de kontrol bikin û paşê rêberê nû bikin.
+
+
+## Vehicle History — tomarên cuda yên wesayîtê
+
+**Vehicle History** ji bo tomarkirina her wesayîtê bi awayekî cuda ye. Ev beş bi **Accountancy** ve girêdayî nîne û di Accountancy de dahat, lêçûn, fatûre, tomara xerîdar an lêçûna projeyê çênake.
+
+### Wesayîtekê zêde bike
+Ji **Main Menu** **Vehicle History** veke û **Add New Vehicle** hilbijêre. Navê wesayîtê û jimara qeydkirinê binivîse. Çêker, model, sal, VIN, cureyê sotemeniyê, reng, mileage ya niha û wêneyekî zelal zêde bike. **Save Vehicle** hilbijêre.
+
+### Kurteya wesayîtê
+Karta wesayîtê veke da ku mileage ya niha, servîsa dawî, dawiya bîmeyê û dawiya MOT bibînî. Ji bo rastkirina agahiyan **Edit Details** bikar bîne.
+
+### Dîroka servîsê
+**Service History** veke û **Add Service** hilbijêre. Dîrok, mileage, garaj an mekanîk, karê hatî kirin û notan binivîse. Fatûre an receipt wekî wêne an PDF pêve bike. Heke dizanî dîrok an mileage ya servîsa din jî zêde bike.
+
+### Tomara mileage
+Dîrok û xwendina odometerê tomar bike. Tomarên berê dimînin. Mileage ya niha tenê dema ku nirxa nû kêmtir nebe tê nûkirin.
+
+### Belge û bîme
+Polîsên bîmeyê, peymanên bîmeyê, sertîfîkayên MOT, belgeyên V5C/qeydkirinê, peymanên kirînê, garantî û pelên din bar bike. Dîroka destpêk û dawî, pêşkêşker û jimara polîsê binivîse. **View / Download** ji bo vekirin an daxistinê bikar bîne.
+
+### Bîranîn
+Bîranînek li gorî dîrok, mileage an her duyan zêde bike. Ji bo servîs, MOT, nûkirina bîmeyê, baca rê, lastîk û garantî bikar bîne. Piştî temamkirina kar **Mark Complete** hilbijêre.
+
+### Galeriya wêneyan
+Wêneyên wesayîtê, tamîran û parçeyên hatine guhertin bar bike. **Set as cover** bikar bîne da ku wêneyek bibe wêneya sereke.
+
+### Hilanîna cuda
+Vehicle History database-a xwe ya IndexedDB li ser vê cîhazê bikar tîne û ji database-a Accountancy cuda ye. Ji bo belgeyên girîng backup-a cuda bigire. Paqijkirina daneyên malperê an guhertina cîhazê dikare pelên herêmî winda bike.
