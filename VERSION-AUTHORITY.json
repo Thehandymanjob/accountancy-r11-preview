@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-PREVIEW-20261129-R90",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R90",
-    "indexBlobSha": "90198aa4e61f709ba1473531f959ab3fc2ee78bf",
+    "buildId": "THA-273-R11-PREVIEW-20261129-R91",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R91",
+    "indexBlobSha": "4cda6a7721b87d6cdb8b5aab9de35f1a5b2b4bde",
     "approvedBaseCommitSha": "6e335a7c84fdf4b372c9fe5d07276b6e40df9b88",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,7 +30,7 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "90198aa4e61f709ba1473531f959ab3fc2ee78bf",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "4cda6a7721b87d6cdb8b5aab9de35f1a5b2b4bde",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "964b1ca647c373b2168d33fe31e1b90507734751",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "701bc4d8a47f54d2a3443a8b8f7808023cf1dbd7",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
@@ -48,7 +48,7 @@
     "stopOnAnyMismatch": true,
     "doNotChangeCanonicalUrls": true
   },
-  "note": "Preview R90 contextual Help change is merged and deployed to GitHub Pages. Version Authority Gate and Pages deployment PASS. iPhone Safari verification remains pending. Production and financial/IndexedDB data remain untouched.",
+  "note": "Preview R91 contains a Persian-only User Guide explanatory-text direction correction and removes flags from Kurdish Sorani and Kurmanji language options. Version Authority Gate and Pages deployment are pending. iPhone Safari verification pending. Production and financial/IndexedDB data remain untouched.",
   "operatingProcedure": {
     "purpose": "Mandatory operating procedure for every future R11 application change. Read and follow this section before any repository or app modification.",
     "repositoryRoles": {
@@ -3994,6 +3994,46 @@
       "userApproval": {
         "result": "authorized for Preview only",
         "details": "User requested this Preview-only change. Safari verification and Production promotion have not been approved."
+      },
+      "productionPromotionStatus": "not authorized",
+      "productionPullRequestUrl": "not applicable",
+      "productionCommitSha": "not applicable"
+    },
+    {
+      "changeId": "THA-2026-11-29-PERSIAN-GUIDE-BIDI-KURDISH-FLAGS-001",
+      "dateStarted": "2026-11-29",
+      "purpose": "Correct mixed Persian/English direction in the User Guide's lower explanatory/status text only, and remove representative flags from Kurdish Sorani and Kurmanji language options.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "VERSION-AUTHORITY.json",
+        "docs/REPAIR_INDEX_FA.md",
+        "docs/REPAIR_HISTORY_FA.md"
+      ],
+      "previewDevelopmentCommitSha": "b1227198eec4f5ca657f75036c9084f9ceb0f0e1",
+      "previewPullRequestNumber": "pending",
+      "previewPullRequestUrl": "pending",
+      "previewMergeCommitSha": "pending",
+      "versionAuthorityGate": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "staticChecks": {
+        "result": "pending",
+        "details": "Pending full inline JavaScript syntax validation, source assertions, index SHA/manifest pin verification and complete 24-asset Version Authority Gate."
+      },
+      "previewPagesDeployment": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "userSafariTest": {
+        "result": "not tested",
+        "details": "Awaiting iPhone Safari verification that Persian explanatory notes and selected-language status read correctly, Arabic/other language layouts remain unchanged, and Kurdish options have no flags."
+      },
+      "userApproval": {
+        "result": "authorized for Preview only",
+        "details": "User reported the Persian-only lower explanatory text alignment issue and requested removal of flags from Kurdish languages; user instructed continuation. Production promotion not authorized."
       },
       "productionPromotionStatus": "not authorized",
       "productionPullRequestUrl": "not applicable",
