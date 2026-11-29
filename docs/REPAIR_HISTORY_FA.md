@@ -1313,4 +1313,22 @@
 - **مرز تغییر:** فقط متن نمایشی ۱۱ گزینه در عنصر `#appLanguageSelect` تغییر کرده است؛ کدهای زبان، محتوای ترجمه، منطق ذخیره و بازیابی انتخاب، زبان پیش‌فرض انگلیسی، چیدمان RTL متن راهنما و زبان رابط اصلی تغییر نکرده‌اند.
 - **ایمنی داده:** هیچ داده حسابداری، IndexedDB، مشتری، فاکتور، پروژه، Backup یا Restore دست‌کاری نشده است؛ Production بدون تغییر است.
 - **Build هدف:** `THA-273-R11-PREVIEW-20261128-R88`؛ **Canonical URL:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R88`.
-- **وضعیت:** تغییر سورس در development انجام شد؛ بررسی ایستا، Version Authority Gate، ادغام، Pages deployment و تست iPhone Safari هنوز pending هستند.
+- **وضعیت:** PR #130 در Preview main ادغام شد؛ Version Authority Gate PASS (run 46176588992)؛ بررسی ایستا PASS. Pages deployment و تست iPhone Safari هنوز pending هستند.
+
+- **نتیجه انتشار سورس:** PR #130 با موفقیت در Preview main ادغام شد؛ merge commit: `c15b6ad2f494f36e93769b205b9bd7364ccb528b`.
+- **Version Authority Gate:** PASS؛ run [46176588992](https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46176588992). تمام ۲۴ فایل پین‌شده و هویت R88 تأیید شدند.
+- **Pages / iPhone Safari:** deployment هنوز مستقلاً تأیید نشده و تست واقعی Safari در انتظار بررسی کاربر است.
+
+#### بازنگری R89 — انتشار محتوای ساده‌شده User Guide در ۱۱ زبان
+
+- **تاریخ:** 2026-11-29
+- **نوع تغییر:** ادامه همان پرونده HELP-GUIDE-001؛ شناسه پرونده جدید ایجاد نشد.
+- **علت و دامنه:** بازنویسی ساده انگلیسی و ترجمه‌های موجود فقط در فایل‌های `docs/USER_GUIDE_*.md` ثبت شده بود؛ متن واقعی راهنمای داخل برنامه همچنان در `GUIDE_CONTENT` فایل `index.html` قرار داشت و با فایل‌های مستندات همگام نبود.
+- **اقدام:** محتوای ۱۲ فصل از Master انگلیسی و ۱۰ فایل ترجمه موجود به آرایه `GUIDE_CONTENT` داخل HTML منتقل شد. متن‌های ویرایشی و قواعد ترجمه که خارج از ۱۲ فصل بودند، از محتوای داخل برنامه حذف شدند. زبان‌ها و کدهای موجود حفظ شدند: en, fa, ar, ckb, kmr, tr, pl, ur, pa, prs, ps.
+- **مرز تغییر:** فقط متن و عنوان فصل‌های User Guide و شناسه Build/Canonical URL برای Preview تغییر کردند. منطق ذخیره زبان، کنترل‌های راهنما، حسابداری، IndexedDB، مشتریان، فاکتورها، پروژه‌ها، قراردادها، Backup، Restore و Factory Reset تغییر نکردند.
+- **Build هدف:** `THA-273-R11-PREVIEW-20261129-R89`؛ **Canonical URL:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R89`.
+- **اعتبارسنجی اولیه:** ۱۱ زبان، هر کدام ۱۲ فصل؛ ۹ بلوک inline JavaScript و بلوک GUIDE_CONTENT با V8 syntax compilation بدون خطا. این بررسی ایستا است و نمایش واقعی در مرورگر را ثابت نمی‌کند.
+- **فایل‌های تغییرکرده:** `v273-isolated-test/r11-income-prefix-repair-20261114/index.html`، `VERSION-AUTHORITY.json`، ۱۱ فایل `docs/USER_GUIDE_*.md`، `docs/REPAIR_INDEX_FA.md` و `docs/REPAIR_HISTORY_FA.md`.
+- **Commit توسعه / PR / Gate:** پس از تکمیل مجموعه تغییرات ثبت می‌شوند؛ Gate و Pages deployment در انتظارند.
+- **iPhone Safari:** not tested؛ پس از انتشار Preview باید انتخاب هر زبان، باز و بسته شدن فصل‌ها، جهت RTL/LTR و چیدمان موبایل بررسی شود.
+- **Production:** بدون تغییر؛ ارتقا به Production مجاز نشده است.

@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-PREVIEW-20261128-R88",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R88",
-    "indexBlobSha": "6bba2593c9c5e95314bfdeb912712fa4c60718e0",
+    "buildId": "THA-273-R11-PREVIEW-20261129-R89",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R89",
+    "indexBlobSha": "70b40a53f1e145f4c690b1b23684b092656aaf99",
     "approvedBaseCommitSha": "6e335a7c84fdf4b372c9fe5d07276b6e40df9b88",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,7 +30,7 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "6bba2593c9c5e95314bfdeb912712fa4c60718e0",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "70b40a53f1e145f4c690b1b23684b092656aaf99",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "964b1ca647c373b2168d33fe31e1b90507734751",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "701bc4d8a47f54d2a3443a8b8f7808023cf1dbd7",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
@@ -48,7 +48,7 @@
     "stopOnAnyMismatch": true,
     "doNotChangeCanonicalUrls": true
   },
-  "note": "Preview R87 was merged to Preview main after the R11 Version Authority Gate passed. The app includes contextual Help on all three Business Workspace cards and a one-time migration of the legacy Persian User Guide preference to English. Pages deployment and iPhone Safari verification remain pending/not verified. Production and financial records remain untouched.",
+  "note": "Preview R89 stages the simplified 12-chapter User Guide in all 11 supported guide languages. Static checks PASS. Version Authority Gate, Preview Pages deployment and iPhone Safari verification are pending. The guide content change does not alter accounting data, IndexedDB, business workflows or Production.",
   "operatingProcedure": {
     "purpose": "Mandatory operating procedure for every future R11 application change. Read and follow this section before any repository or app modification.",
     "repositoryRoles": {
@@ -3871,18 +3871,72 @@
         "docs/REPAIR_INDEX_FA.md",
         "docs/REPAIR_HISTORY_FA.md"
       ],
-      "previewDevelopmentCommitSha": "9fff2b082b2c86b03d73cac5e255f47c223cb48d",
-      "previewPullRequestNumber": "pending",
-      "previewPullRequestUrl": "pending",
-      "previewMergeCommitSha": "pending",
+      "previewDevelopmentCommitSha": "6d2620074ce8cc306ab9f9bd80c4e7b3e2edc2cc",
+      "previewPullRequestNumber": 130,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/130",
+      "previewMergeCommitSha": "c15b6ad2f494f36e93769b205b9bd7364ccb528b",
       "versionAuthorityGate": {
-        "result": "pending",
-        "runId": "pending",
-        "url": "pending"
+        "result": "PASS",
+        "runId": 46176588992,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46176588992",
+        "details": "R11 Version Authority Gate passed on PR #130 head; repository, approved baseline, R88 identity, canonical URL and all 24 pinned runtime assets validated."
       },
       "staticChecks": {
+        "result": "PASS",
+        "details": "All 9 inline JavaScript blocks compiled in V8; all 11 language options have flags and unique existing language codes; HTML Build ID/canonical URL and manifest SHA pins match."
+      },
+      "previewPagesDeployment": {
         "result": "pending",
-        "details": "Pending exact source assertions, HTML/JavaScript syntax checks, and Version Authority Gate."
+        "runId": "pending",
+        "url": "pending",
+        "details": "Waiting for independent evidence of GitHub Pages deployment for merge commit c15b6ad2f494f36e93769b205b9bd7364ccb528b."
+      },
+      "userSafariTest": {
+        "result": "not tested",
+        "details": "Awaiting user verification of all flags in the live R88 Preview on iPhone Safari."
+      },
+      "userApproval": {
+        "result": "authorized for Preview only",
+        "details": "User requested the remaining language flags; no Production promotion was authorized."
+      },
+      "productionPromotionStatus": "not authorized",
+      "productionPullRequestUrl": "not applicable",
+      "productionCommitSha": "not applicable"
+    },
+    {
+      "changeId": "THA-2026-11-29-USER-GUIDE-PLAIN-LANGUAGE-R89",
+      "dateStarted": "2026-11-29",
+      "purpose": "Replace the embedded User Guide content in the Preview app with the simplified 12-chapter English master and the 10 existing translations; exclude editorial/translation-rule sections from the in-app chapters. Bump Preview identity to R89.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "VERSION-AUTHORITY.json",
+        "docs/REPAIR_INDEX_FA.md",
+        "docs/REPAIR_HISTORY_FA.md",
+        "docs/USER_GUIDE_EN.md",
+        "docs/USER_GUIDE_FA.md",
+        "docs/USER_GUIDE_AR.md",
+        "docs/USER_GUIDE_CKB.md",
+        "docs/USER_GUIDE_KMR.md",
+        "docs/USER_GUIDE_TR.md",
+        "docs/USER_GUIDE_PL.md",
+        "docs/USER_GUIDE_UR.md",
+        "docs/USER_GUIDE_PA.md",
+        "docs/USER_GUIDE_PRS.md",
+        "docs/USER_GUIDE_PS.md"
+      ],
+      "previewDevelopmentCommitSha": "c494373d2dbe76a3480775525f329d1bf80332b3",
+      "previewPullRequestNumber": 131,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/131",
+      "previewMergeCommitSha": "pending",
+      "versionAuthorityGate": {
+        "result": "PASS",
+        "runId": 46204521458,
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46204521458",
+        "details": "R11 Version Authority Gate passed on PR #131 head c494373d2dbe76a3480775525f329d1bf80332b3. Repository, approved baseline, R89 identity, canonical URL, index SHA and all 24 pinned runtime assets validated."
+      },
+      "staticChecks": {
+        "result": "PASS",
+        "details": "All 9 inline JavaScript blocks compile in V8. GUIDE_CONTENT parses successfully and contains exactly 11 supported languages × 12 non-empty chapters. English tax, Restore, Factory Reset, support-message and data-safety topics are present. HTML Build ID, canonical URL and SHA pins match."
       },
       "previewPagesDeployment": {
         "result": "pending",
@@ -3891,11 +3945,11 @@
       },
       "userSafariTest": {
         "result": "not tested",
-        "details": "Awaiting user verification of all flags and language selection in iPhone Safari."
+        "details": "After Preview Pages deployment, user must verify language selection, chapter expansion/collapse, RTL/LTR rendering and mobile layout in iPhone Safari."
       },
       "userApproval": {
         "result": "authorized for Preview only",
-        "details": "User requested the remaining language flags; no Production promotion was authorized."
+        "details": "User instructed continuation to Preview. No Production promotion is authorized."
       },
       "productionPromotionStatus": "not authorized",
       "productionPullRequestUrl": "not applicable",
