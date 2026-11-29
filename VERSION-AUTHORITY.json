@@ -36,7 +36,7 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "b0fc45c504a839b8e685c8093b721e93475e5a54",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history.css": "a15403ca03bad5ffb4d2070f4b941c3b1ada67ea",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js": "f62f06c4afb8756a4b87a9ab95ae6b192beab83f",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js": "3315983fe4583c315e741e3aee065d15faa41405",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js": "9408edc11d03d20a12d8bc1c937eb0e435f5922a",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js": "33c0920dc4d025f1fbd58f480a46eef373d4d228"
     }
@@ -4254,7 +4254,7 @@
       },
       "staticChecks": {
         "result": "pending",
-        "details": "Pending PR workflow: node --check all new JavaScript modules; verify 28 runtime pins, backup serialization/deserialization, all six object stores, restore confirmation and no Accountancy database writes."
+        "details": "PR Gate previously found an inline quote error in the Restore Backup file input handler. The handler has been corrected; rerun node --check for all three modules and the full 28-asset Version Authority Gate before merge."
       },
       "previewPagesDeployment": {
         "result": "pending",
