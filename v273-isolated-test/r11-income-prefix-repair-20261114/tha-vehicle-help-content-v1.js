@@ -51,5 +51,5 @@ Object.keys(labels).forEach((id,index)=>{
  payload.entries[id]={help_id:id,audit_ref:'VEHICLE-001',label:labels[id],status:'CONTENT_COMPLETE',translations,handler_or_behavior:'Vehicle History independent IndexedDB workspace'};
 });
 payload.meta.entryCount=Object.keys(payload.entries).length;
-window.THAVehicleHelpContentV1=Object.freeze({version:'R94',entryIds:Object.keys(labels),languages:langs.slice()});
+window.THAVehicleHelpContentV1=Object.freeze({version:'R95',entryIds:Object.keys(labels),languages:langs.slice()});
 })();
