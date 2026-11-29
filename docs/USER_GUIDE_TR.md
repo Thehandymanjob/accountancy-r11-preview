@@ -318,3 +318,32 @@ Sayfa adını, bastığınız düğmeyi, hatadan önce yaptığınız adımları
 4. On iki bölümün tamamı İngilizce ana belgeyle uyumlu olmalıdır.
 5. Backup, Restore, Factory Reset ve ödeme kayıtlarıyla ilgili uyarıları kısaltmayın veya değiştirmeyin.
 6. Uygulama davranışı değişirse önce uygulamada doğrulayın, sonra rehberi güncelleyin.
+
+
+## Vehicle History — araç kayıtlarını ayrı tutun
+
+**Vehicle History**, her araç için ayrı kayıt tutmak içindir. **Accountancy** ile bağlantılı değildir; gelir, gider, fatura, müşteri veya proje maliyeti oluşturmaz.
+
+### Araç ekleme
+**Main Menu** üzerinden **Vehicle History** bölümünü açın ve **Add New Vehicle** seçin. Araç adını ve plakasını girin. Marka, model, yıl, VIN, yakıt türü, renk, mevcut kilometre/mil ve net bir kapak fotoğrafı ekleyin. **Save Vehicle** seçin.
+
+### Araç özeti
+Aracın kartını açarak mevcut kilometreyi, son servis kaydını, sigorta bitişini ve MOT bitişini görün. Bilgileri düzeltmek için **Edit Details** kullanın.
+
+### Servis geçmişi
+**Service History** bölümünü açın ve **Add Service** seçin. Tarihi, kilometreyi, servisi veya tamirciyi, yapılan işleri ve notları girin. Fatura veya fişi fotoğraf ya da PDF olarak ekleyin. Biliniyorsa sonraki servis tarihini veya kilometre hedefini de girin.
+
+### Kilometre kaydı
+Tarihi ve kilometre göstergesini kaydedin. Eski okumalar geçmişte kalır. Mevcut kilometre yalnızca yeni değer kayıtlı mevcut değerden düşük değilse güncellenir.
+
+### Belgeler ve sigorta
+Sigorta poliçesi, sigorta sözleşmesi, MOT belgesi, V5C/kayıt belgesi, satın alma sözleşmesi, garanti ve diğer dosyaları yükleyin. Gerekirse düzenleme ve bitiş tarihini, sigorta şirketini ve poliçe numarasını girin. Dosyayı açmak veya indirmek için **View / Download** kullanın.
+
+### Hatırlatmalar
+Tarihe, kilometreye veya ikisine göre hatırlatma ekleyin. Servis, MOT, sigorta yenileme, Road Tax, lastik ve garanti için kullanın. İş tamamlanınca **Mark Complete** seçin.
+
+### Fotoğraf galerisi
+Araç, onarım ve değiştirilen parçaların fotoğraflarını yükleyin. Galerideki bir fotoğrafı ana fotoğraf yapmak için **Set as cover** seçin.
+
+### Ayrı depolama
+Vehicle History bu cihazda kendi bağımsız IndexedDB veritabanını kullanır ve Accountancy veritabanından ayrıdır. Önemli araç belgelerinin ayrı yedeğini saklayın. Site verileri silinirse veya cihaz değişirse yerel dosyalar kaybolabilir.
