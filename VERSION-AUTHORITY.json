@@ -4106,25 +4106,32 @@
       "previewDevelopmentCommitSha": "8468d0c0c28cf5f13edbd27ed046aab7c81c2390",
       "previewPullRequestNumber": 139,
       "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/139",
-      "previewMergeCommitSha": "pending",
+      "previewMergeCommitSha": "86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9",
       "versionAuthorityGate": {
-        "result": "pending"
+        "result": "PASS",
+        "runId": "46258869808",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46258869808",
+        "details": "Post-merge Version Authority Gate passed on Preview main merge commit 86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9; all 24 pinned runtime assets validated."
       },
       "staticChecks": {
         "result": "PASS",
         "details": "R93 source assertions pass: embedded Build ID and canonical URL match manifest; indexBlobSha and runtime pin match exact HTML blob; six Settings shortcuts; no legacy Language/Help cards or panels; one language selector; one contextual-help checkbox; Help content/runtime R48/R72 loaded; 12 guide chapters; 11 embedded language paths and all 11 reference documents use Settings → User Guide. Runtime remains opt-in and off at startup. Punjabi (PA) remains flagged for a separate full language-quality rewrite because later chapters contain Urdu script."
       },
       "previewPagesDeployment": {
-        "result": "pending"
+        "result": "PASS",
+        "runId": "46258869196",
+        "url": "https://github.com/Thehandymanjob/accountancy-r11-preview/actions/runs/46258869196",
+        "details": "Preview GitHub Pages build, report-build-status and deploy jobs all completed successfully on merge commit 86f2c54272d5a7bf5e5f2ce9312e8b75a93f49a9."
       },
       "userSafariTest": {
-        "result": "pending user verification"
+        "result": "pending user verification",
+        "details": "R93 is deployed to Preview. Verify Settings shows only six shortcuts, User Guide contains the help checkbox, checkbox on/off adds/removes ? icons without freezing or slowing the app, language selection works, and all 12 chapters display correctly. Production remains unchanged."
       },
       "userApproval": {
         "result": "authorized for Preview only",
         "details": "User requested deep comparison and implementation. Production remains untouched until Preview R93 is tested and user explicitly approves promotion."
       },
-      "productionPromotionStatus": "not authorized — Preview-first"
+      "productionPromotionStatus": "not authorized — Preview R93 deployed; awaiting iPhone Safari verification and explicit Production approval"
     }
   ],
   "history": [
