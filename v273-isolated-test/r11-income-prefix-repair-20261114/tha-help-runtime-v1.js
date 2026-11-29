@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  if (window.THAHelpRuntime && window.THAHelpRuntime.version === 'R70') return;
+  if (window.THAHelpRuntime && window.THAHelpRuntime.version === 'R72') return;
   const payload = window.THAHelpContentV1;
   if (!payload || !payload.entries) {
     console.error('[THA Help] Content bundle is missing; contextual help was not started.');
@@ -194,11 +194,9 @@
       addText(section,'h3',labels[field]);addText(section,'p',translation[field]);card.appendChild(section);
     });
     const actions=document.createElement('div');actions.className='tha-help-actions';
-    const fullGuide=document.createElement('button');fullGuide.type='button';fullGuide.className='tha-help-secondary';
-    fullGuide.textContent=lang==='fa'?'باز کردن راهنمای کامل':'Open full User Guide';fullGuide.addEventListener('click',openFullGuide);
-    const close=document.createElement('button');close.type='button';close.className='tha-help-primary';
+        const close=document.createElement('button');close.type='button';close.className='tha-help-primary';
     close.textContent=lang==='fa'?'بستن':'Close';close.addEventListener('click',closeHelp);
-    actions.append(fullGuide,close);card.appendChild(actions);
+    actions.append(close);card.appendChild(actions);
     overlay.hidden=false;overlay.setAttribute('aria-hidden','false');card.focus();
     return true;
   }
@@ -402,7 +400,7 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialise,{once:true});
   else initialise();
   window.THAHelpRuntime=Object.freeze({
-    version:'R71',open:openHelp,openFullGuide,attach:activateRoots,setEnabled:setHelpIconsEnabled,isEnabled:helpIconsEnabled,
+    version:'R72',open:openHelp,openFullGuide,attach:activateRoots,setEnabled:setHelpIconsEnabled,isEnabled:helpIconsEnabled,
     getLastHelpId:()=>lastHelpId,getPublishableCount:()=>Object.keys(payload.entries).length
   });
 })();

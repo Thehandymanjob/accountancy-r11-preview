@@ -6,9 +6,9 @@
   "app": {
     "path": "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
     "version": "273",
-    "buildId": "THA-273-R11-PREVIEW-20261129-R89",
-    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R89",
-    "indexBlobSha": "70b40a53f1e145f4c690b1b23684b092656aaf99",
+    "buildId": "THA-273-R11-PREVIEW-20261129-R90",
+    "canonicalUrl": "https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R90",
+    "indexBlobSha": "90198aa4e61f709ba1473531f959ab3fc2ee78bf",
     "approvedBaseCommitSha": "6e335a7c84fdf4b372c9fe5d07276b6e40df9b88",
     "files": {
       "v273-isolated-test/v264-fresh/app-storage-v264.js": "821097eb15cc5bfd4d3be658699873b11de40f4d",
@@ -30,11 +30,11 @@
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-192.png": "872877c34456a6c7cf9e25d178904463e1a9437b",
       "v273-isolated-test/r11-income-prefix-repair-20261114/icon-512.png": "aa5e3a983a37942d5541220d8179d8e96eeb57d2",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v264-ui-domain-gateway.js": "f1603e78d79192ea95f90fad6f859fcd7d369ef5",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "70b40a53f1e145f4c690b1b23684b092656aaf99",
+      "v273-isolated-test/r11-income-prefix-repair-20261114/index.html": "90198aa4e61f709ba1473531f959ab3fc2ee78bf",
       "v273-isolated-test/r11-income-prefix-repair-20261114/v273-legacy-reset.js": "964b1ca647c373b2168d33fe31e1b90507734751",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-print-engine.js": "701bc4d8a47f54d2a3443a8b8f7808023cf1dbd7",
       "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-content-v1.js": "b92d68bfbade3857a603702d07e6ca0a23ccfff9",
-      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "d677e779ef2bb7f990a33bd9bab5f4a61052fbe4"
+      "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js": "b0fc45c504a839b8e685c8093b721e93475e5a54"
     }
   },
   "rules": {
@@ -3951,6 +3951,47 @@
       "userApproval": {
         "result": "authorized for Preview only",
         "details": "User instructed continuation to Preview. No Production promotion is authorized."
+      },
+      "productionPromotionStatus": "not authorized",
+      "productionPullRequestUrl": "not applicable",
+      "productionCommitSha": "not applicable"
+    },
+    {
+      "changeId": "THA-2026-11-29-HELP-GUIDE-REMOVE-FULL-GUIDE-BUTTON-001",
+      "dateStarted": "2026-11-29",
+      "purpose": "Remove the redundant Open full User Guide action from every contextual Help dialog; retain the contextual explanation and Close action. Keep the full 12-chapter User Guide and all help content unchanged.",
+      "changedFiles": [
+        "v273-isolated-test/r11-income-prefix-repair-20261114/index.html",
+        "v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js",
+        "VERSION-AUTHORITY.json",
+        "docs/REPAIR_INDEX_FA.md",
+        "docs/REPAIR_HISTORY_FA.md"
+      ],
+      "previewDevelopmentCommitSha": "6b80736ad790498410290a33dfacaf587e545bce",
+      "previewPullRequestNumber": 133,
+      "previewPullRequestUrl": "https://github.com/Thehandymanjob/accountancy-r11-preview/pull/133",
+      "previewMergeCommitSha": "pending",
+      "versionAuthorityGate": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "staticChecks": {
+        "result": "partial PASS",
+        "details": "Focused source assertions PASS: redundant full-guide action removed; Close retained; internal fallback retained; Help runtime cache version and R90 app identity updated. V8 compilation and complete pinned-asset verification remain pending the Version Authority workflow."
+      },
+      "previewPagesDeployment": {
+        "result": "pending",
+        "runId": "pending",
+        "url": "pending"
+      },
+      "userSafariTest": {
+        "result": "not tested",
+        "details": "Awaiting user verification of contextual Help dialogs on iPhone Safari after Preview deployment."
+      },
+      "userApproval": {
+        "result": "authorized for Preview only",
+        "details": "User requested removal and instructed continuation. No Production promotion authorized."
       },
       "productionPromotionStatus": "not authorized",
       "productionPullRequestUrl": "not applicable",
