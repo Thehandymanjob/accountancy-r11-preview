@@ -14,16 +14,17 @@ jobs:
     name: R11 Version Authority Gate
     runs-on: ubuntu-latest
     steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - name: Validate Vehicle History JavaScript syntax
         run: |
           set -euo pipefail
           node --check v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-history-v1.js
           node --check v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-help-content-v1.js
           node --check v273-isolated-test/r11-income-prefix-repair-20261114/tha-vehicle-guide-extension-v1.js
-      - name: Check out repository history
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: Validate approved R11 identity and every local runtime asset
         env:
