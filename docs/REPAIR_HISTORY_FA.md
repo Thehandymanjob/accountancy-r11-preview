@@ -1351,6 +1351,7 @@
 - **فایل‌های تغییرکرده:** `v273-isolated-test/r11-income-prefix-repair-20261114/index.html`، `v273-isolated-test/r11-income-prefix-repair-20261114/tha-help-runtime-v1.js`، `VERSION-AUTHORITY.json`، `docs/REPAIR_INDEX_FA.md` و `docs/REPAIR_HISTORY_FA.md`.
 - **Build ID هدف:** `THA-273-R11-PREVIEW-20261129-R90`؛ **Canonical URL هدف:** `https://thehandymanjob.github.io/accountancy-r11-preview/v273-isolated-test/r11-income-prefix-repair-20261114/?build=R90`.
 - **Commit کد در development:** `6b80736ad790498410290a33dfacaf587e545bce`؛ commit تغییر runtime: `e4c8185153168575a4cc05f64f2a7fdd5be51ffe`.
-- **Static checks / Gate / PR / Pages:** pending؛ نتیجه فقط پس از مشاهده مستقیم ثبت خواهد شد.
+- **PR:** #133 — https://github.com/Thehandymanjob/accountancy-r11-preview/pull/133؛ باز و در انتظار Gate.
+- **Static checks / Gate / Pages:** بررسی‌های تکمیلی و نتیجه Gate/Deploy pending؛ نتیجه فقط پس از مشاهده مستقیم ثبت خواهد شد.
 - **iPhone Safari:** not tested؛ پس از انتشار باید پنجره‌های راهنمای زمینه‌ای باز شوند، فقط Close دیده شود و بسته‌شدن پنجره و محتوای توضیحات بررسی شود.
 - **Production و داده‌ها:** Production، منطق حسابداری، IndexedDB، LocalStorage، Backup، Restore و داده‌های مالی تغییر نکرده‌اند؛ ارتقا به Production مجاز نیست.
