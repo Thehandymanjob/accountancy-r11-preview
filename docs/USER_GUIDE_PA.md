@@ -338,3 +338,32 @@ Screen/Workspace، مسئلے سے پہلے کیے گئے Steps، Date/Time، ع
 ## ترجمے کا اصول
 
 تمام Button، Menu اور Field names انگریزی میں رکھے گئے ہیں تاکہ انہیں App میں پہچاننا آسان ہو۔ پنجابی متن صرف ہر حصے کا مقصد اور استعمال سمجھاتا ہے۔
+
+
+## Vehicle History — ਵਾਹਨਾਂ ਦਾ ਵੱਖਰਾ ਰਿਕਾਰਡ
+
+**Vehicle History** ਹਰ ਗੱਡੀ ਦਾ ਵੱਖਰਾ ਰਿਕਾਰਡ ਰੱਖਣ ਲਈ ਹੈ। ਇਸ ਦਾ **Accountancy** ਨਾਲ ਕੋਈ ਸੰਬੰਧ ਨਹੀਂ ਅਤੇ ਇਹ ਆਮਦਨ, ਖਰਚਾ, Invoice, Customer ਜਾਂ Project Cost ਨਹੀਂ ਬਣਾਉਂਦਾ।
+
+### ਗੱਡੀ ਜੋੜੋ
+**Main Menu** ਤੋਂ **Vehicle History** ਖੋਲ੍ਹੋ ਅਤੇ **Add New Vehicle** ਚੁਣੋ। ਗੱਡੀ ਦਾ ਨਾਮ ਅਤੇ Registration Number ਭਰੋ। Make, Model, Year, VIN, Fuel Type, Colour, ਮੌਜੂਦਾ Mileage ਅਤੇ ਸਾਫ਼ Cover Photo ਜੋੜੋ। **Save Vehicle** ਚੁਣੋ।
+
+### ਗੱਡੀ ਦਾ ਸਾਰ
+ਗੱਡੀ ਦਾ ਕਾਰਡ ਖੋਲ੍ਹ ਕੇ ਮੌਜੂਦਾ Mileage, ਆਖ਼ਰੀ Service, Insurance ਦੀ ਮਿਆਦ ਅਤੇ MOT ਦੀ ਮਿਆਦ ਵੇਖੋ। ਵੇਰਵੇ ਠੀਕ ਕਰਨ ਲਈ **Edit Details** ਵਰਤੋ।
+
+### ਸਰਵਿਸ ਇਤਿਹਾਸ
+**Service History** ਖੋਲ੍ਹੋ ਅਤੇ **Add Service** ਚੁਣੋ। ਤਾਰੀਖ, Mileage, Garage ਜਾਂ Mechanic, ਕੀਤੇ ਕੰਮ ਅਤੇ Notes ਭਰੋ। Invoice ਜਾਂ Receipt ਨੂੰ ਫੋਟੋ ਜਾਂ PDF ਵਜੋਂ ਜੋੜੋ। ਅਗਲੀ Service ਦੀ ਤਾਰੀਖ ਜਾਂ Mileage ਪਤਾ ਹੋਵੇ ਤਾਂ ਉਹ ਵੀ ਭਰੋ।
+
+### Mileage Log
+ਤਾਰੀਖ ਅਤੇ Odometer Reading ਸੰਭਾਲੋ। ਪੁਰਾਣੀਆਂ Reading ਇਤਿਹਾਸ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ। ਮੌਜੂਦਾ Mileage ਸਿਰਫ਼ ਉਦੋਂ ਬਦਲੇਗਾ ਜਦੋਂ ਨਵੀਂ Reading ਪਹਿਲਾਂ ਸੰਭਾਲੀ Reading ਤੋਂ ਘੱਟ ਨਾ ਹੋਵੇ।
+
+### ਦਸਤਾਵੇਜ਼ ਅਤੇ ਬੀਮਾ
+Insurance Policy, Insurance Contract, MOT Certificate, V5C/Registration, Purchase Contract, Warranty ਅਤੇ ਹੋਰ ਫਾਈਲਾਂ ਅੱਪਲੋਡ ਕਰੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ Issue Date, Expiry Date, Provider ਅਤੇ Policy Number ਭਰੋ। ਫਾਈਲ ਖੋਲ੍ਹਣ ਜਾਂ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ **View / Download** ਵਰਤੋ।
+
+### ਯਾਦ ਦਿਹਾਨੀਆਂ
+ਤਾਰੀਖ, Mileage ਜਾਂ ਦੋਹਾਂ ਦੇ ਅਨੁਸਾਰ Reminder ਬਣਾਓ। Service, MOT, Insurance Renewal, Road Tax, Tyres ਅਤੇ Warranty ਲਈ ਵਰਤੋ। ਕੰਮ ਪੂਰਾ ਹੋਣ ’ਤੇ **Mark Complete** ਕਰੋ।
+
+### ਫੋਟੋ ਗੈਲਰੀ
+ਗੱਡੀ, ਮੁਰੰਮਤ ਅਤੇ ਬਦਲੇ ਹੋਏ ਪੁਰਜ਼ਿਆਂ ਦੀਆਂ ਫੋਟੋਆਂ ਅੱਪਲੋਡ ਕਰੋ। ਗੈਲਰੀ ਦੀ ਫੋਟੋ ਨੂੰ ਮੁੱਖ ਫੋਟੋ ਬਣਾਉਣ ਲਈ **Set as cover** ਵਰਤੋ।
+
+### ਵੱਖਰੀ ਸਟੋਰੇਜ
+Vehicle History ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਆਪਣਾ ਵੱਖਰਾ IndexedDB ਡਾਟਾਬੇਸ ਵਰਤਦਾ ਹੈ ਅਤੇ Accountancy ਡਾਟਾਬੇਸ ਤੋਂ ਅਲੱਗ ਹੈ। ਜ਼ਰੂਰੀ ਦਸਤਾਵੇਜ਼ਾਂ ਦਾ ਵੱਖਰਾ Backup ਰੱਖੋ। Site Data ਮਿਟਾਉਣ ਜਾਂ ਡਿਵਾਈਸ ਬਦਲਣ ਨਾਲ ਲੋਕਲ ਫਾਈਲਾਂ ਗੁੰਮ ਹੋ ਸਕਦੀਆਂ ਹਨ।

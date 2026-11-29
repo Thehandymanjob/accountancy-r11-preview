@@ -318,3 +318,32 @@ Zapisz nazwę strony, użyty przycisk, kroki przed błędem, datę i godzinę, d
 4. Wszystkie 12 rozdziałów muszą zgadzać się z angielskim dokumentem głównym.
 5. Nie skracaj ani nie zmieniaj ostrzeżeń dotyczących Backup, Restore, Factory Reset i zapisywania płatności.
 6. Jeśli działanie aplikacji się zmieni, najpierw sprawdź je w aplikacji, a dopiero potem popraw poradnik.
+
+
+## Vehicle History — osobna historia każdego pojazdu
+
+**Vehicle History** służy do prowadzenia osobnych zapisów dla każdego pojazdu. Nie łączy się z **Accountancy** i nie tworzy przychodów, kosztów, faktur, klientów ani kosztów projektów.
+
+### Dodawanie pojazdu
+Otwórz **Vehicle History** z **Main Menu** i wybierz **Add New Vehicle**. Wpisz nazwę pojazdu i numer rejestracyjny. Dodaj markę, model, rok, VIN, rodzaj paliwa, kolor, aktualny przebieg i wyraźne zdjęcie główne. Wybierz **Save Vehicle**.
+
+### Podsumowanie pojazdu
+Otwórz kartę pojazdu, aby zobaczyć aktualny przebieg, ostatni zapis serwisu, datę końca ubezpieczenia i MOT. Użyj **Edit Details**, aby poprawić dane.
+
+### Historia serwisowa
+Otwórz **Service History** i wybierz **Add Service**. Wpisz datę, przebieg, warsztat lub mechanika, wykonane prace i notatki. Dołącz fakturę lub paragon jako zdjęcie albo PDF. Jeśli znasz termin lub przebieg następnego serwisu, również go wpisz.
+
+### Dziennik przebiegu
+Zapisuj datę i odczyt licznika. Wcześniejsze odczyty pozostają w historii. Aktualny przebieg zmienia się tylko wtedy, gdy nowy odczyt nie jest niższy od zapisanego.
+
+### Dokumenty i ubezpieczenie
+Przesyłaj polisy, umowy ubezpieczenia, certyfikaty MOT, dokumenty V5C/rejestracyjne, umowy zakupu, gwarancje i inne pliki. W razie potrzeby wpisz datę wydania i wygaśnięcia, ubezpieczyciela oraz numer polisy. Użyj **View / Download**, aby otworzyć lub pobrać plik.
+
+### Przypomnienia
+Dodaj przypomnienie według daty, przebiegu lub obu wartości. Używaj go dla serwisu, MOT, odnowienia ubezpieczenia, Road Tax, opon i gwarancji. Po wykonaniu zadania wybierz **Mark Complete**.
+
+### Galeria zdjęć
+Przesyłaj zdjęcia pojazdu, napraw i wymienionych części. Wybierz **Set as cover**, aby ustawić zdjęcie z galerii jako główne.
+
+### Oddzielne przechowywanie
+Vehicle History używa własnej, oddzielnej bazy IndexedDB na tym urządzeniu. Jest ona niezależna od bazy Accountancy. Ważne dokumenty pojazdu przechowuj także w osobnej kopii zapasowej. Wyczyszczenie danych witryny lub zmiana urządzenia może usunąć lokalne pliki.
